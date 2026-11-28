@@ -1,0 +1,126 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\schrodmap01.mp4",
+  "duration": 178,
+  "frames": 5340,
+  "fps": 30,
+  "silent": true,
+  "ending": "standalone",
+  "scenes": [
+    {
+      "id": "01",
+      "frames": 330,
+      "sha256": "42b270fba37c5c60d1b45e21c83ba82fbf6fc8cce906cccfce05c27a940114c5"
+    },
+    {
+      "id": "02",
+      "frames": 390,
+      "sha256": "33e52fdd02bf7b795fba36ce9fb9c726cec3484506fe95506679c20a7a94522f"
+    },
+    {
+      "id": "03",
+      "frames": 330,
+      "sha256": "49a4ec94a6436b848a8106c2f988aa81b9dfeb3c6cc5d028c900df131c7d8a06"
+    },
+    {
+      "id": "04",
+      "frames": 510,
+      "sha256": "687904d004333b7115be129b4e5f950f8a0ae6d2c798f733ce7afaccd72b332a"
+    },
+    {
+      "id": "05",
+      "frames": 780,
+      "sha256": "18a58a609ce82a5ca02f354a3838fb31e7ca6f109877fc0ececb16eb850dff98"
+    },
+    {
+      "id": "06",
+      "frames": 510,
+      "sha256": "53909ccf98c912da5a5deabdb7ccd7367d98624870d10baa71ffaf724f4d8609"
+    },
+    {
+      "id": "07",
+      "frames": 450,
+      "sha256": "97fe16adde2d0fe58415f519a477aa8dd2682dd9e743e8c2f8a4271313113484"
+    },
+    {
+      "id": "08",
+      "frames": 630,
+      "sha256": "4c81b1d23ae31bb21828c6907c2d6186f27df247500f271be6aa925160d130f3"
+    },
+    {
+      "id": "09",
+      "frames": 780,
+      "sha256": "e8a5f96f1626a039ae8c9fc6a173e71be14b006620fcf325f33a568d87b196f7"
+    },
+    {
+      "id": "10",
+      "frames": 420,
+      "sha256": "23b49cb4e7e272a788681fce911de4815ad4acbe638f2c49c6bb0fcaaf4c4841"
+    },
+    {
+      "id": "11",
+      "frames": 210,
+      "sha256": "3aed75c2fcaddf81bb7aa8e7dc07871e21f9ecc5dd3169c9220ced072a450de9"
+    }
+  ],
+  "stream": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1088,
+    "coded_height": 1920,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 4,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 2734080,
+    "duration": "178.000000",
+    "bit_rate": "229228",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "5340",
+    "nb_read_frames": "5340",
+    "extradata_size": 47,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.101 libx264"
+    }
+  }
+}
