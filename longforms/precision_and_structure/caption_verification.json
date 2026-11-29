@@ -1,0 +1,18 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\precision_and_structure_591s_animated_captioned.mp4",
+  "duration": 591,
+  "frames": 17730,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "chapters": 10,
+  "captions": 87,
+  "max_lines": 2,
+  "font_size": 38,
+  "source_sha256": "ad5c884458108a7c8999ed7b1ab5784e28d56142723490976d32acddb8b784d7",
+  "captions_sha256": "3fe478b67ee518788af464f38f4546f0490e96f2704be4c9bedd16904389ecde",
+  "silent": true,
+  "filter": "scale=1696:954:flags=lanczos,pad=1920:1080:112:0:color=0x0F141D,ass=longforms/precision_and_structure/captions.ass"
+}

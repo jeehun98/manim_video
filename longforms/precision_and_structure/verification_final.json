@@ -1,0 +1,401 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\precision_and_structure_591s_animated_final.mp4",
+  "silent": true,
+  "sentence_end_times": [
+    6,
+    14,
+    19,
+    29,
+    38,
+    48,
+    57,
+    64,
+    68,
+    74,
+    81,
+    89,
+    94,
+    102,
+    113,
+    119,
+    126,
+    131,
+    138,
+    147,
+    154,
+    161,
+    171,
+    176,
+    180,
+    186,
+    193,
+    197,
+    202,
+    208,
+    219,
+    226,
+    232,
+    242,
+    247,
+    253,
+    257,
+    266,
+    271,
+    278,
+    283,
+    289,
+    297,
+    302,
+    309,
+    316,
+    322,
+    327,
+    331,
+    338,
+    345,
+    351,
+    354,
+    360,
+    366,
+    370,
+    377,
+    382,
+    389,
+    398,
+    405,
+    412,
+    419,
+    425,
+    430,
+    437,
+    446,
+    454,
+    456,
+    462,
+    469,
+    476,
+    483,
+    488,
+    496,
+    503,
+    510,
+    517,
+    524,
+    532,
+    541,
+    547,
+    553,
+    562,
+    570,
+    582,
+    591
+  ],
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1088,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 4,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 9077760,
+    "duration": "591.000000",
+    "bit_rate": "259646",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "17730",
+    "nb_read_frames": "17730",
+    "extradata_size": 47,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler"
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "01",
+      "sha256": "e9c9362f475637ae785c2edd3889f0137f9ee529a78d82b2fd48518060ad6a31",
+      "frames": 420,
+      "duration": 14.0
+    },
+    {
+      "scene_id": "02",
+      "sha256": "96da31318d7e662f21fa0ed1ed6df9e928868919ecc9cb144427c2be01bf7046",
+      "frames": 720,
+      "duration": 24.0
+    },
+    {
+      "scene_id": "03",
+      "sha256": "10f9e7fe422b74129b59c34e02803527bb4815f03b5ad3a5112ba75a5eadd04c",
+      "frames": 570,
+      "duration": 19.0
+    },
+    {
+      "scene_id": "04",
+      "sha256": "daf4a59a24fb51152417b5e356de471eed73b486766c98fcad7e86ad9f128bb3",
+      "frames": 210,
+      "duration": 7.0
+    },
+    {
+      "scene_id": "05",
+      "sha256": "21d4644938f991cc8bc3da785db2e2deeb11e12f049078a8dd483b5c63e6a515",
+      "frames": 300,
+      "duration": 10.0
+    },
+    {
+      "scene_id": "06",
+      "sha256": "f7810c4e8aa9253845d51fb8e57ae79caaeafc1f5fbde0c678008c7b83bafece",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "scene_id": "07",
+      "sha256": "bdf1f2857f522fe80c0d809134f192b99db82203feb822fa9061132a96a65918",
+      "frames": 390,
+      "duration": 13.0
+    },
+    {
+      "scene_id": "08",
+      "sha256": "f09fd54a60ca8961b9a7cd5f4e1a13f6d369adb722fb38b291625a74fee93e0e",
+      "frames": 720,
+      "duration": 24.0
+    },
+    {
+      "scene_id": "09",
+      "sha256": "fa8b01258ba49202a396dfd1e01854e4555ba8605a039e99c992f5bcc9ef7939",
+      "frames": 150,
+      "duration": 5.0
+    },
+    {
+      "scene_id": "10",
+      "sha256": "e574222639e8ee4ecadaf6e5d3e750d10f2ca3d5f3ab8b4f1de409c26d6b58dd",
+      "frames": 690,
+      "duration": 23.0
+    },
+    {
+      "scene_id": "11",
+      "sha256": "676a403e7ff13c0d8216f8368e9c762f010ad7867be1eb4827a274e7f119286e",
+      "frames": 510,
+      "duration": 17.0
+    },
+    {
+      "scene_id": "12",
+      "sha256": "816c5af03eb7e308672c582c2b1a7b9989d7ce40f6aa4fdb2606329f9625fb97",
+      "frames": 660,
+      "duration": 22.0
+    },
+    {
+      "scene_id": "13",
+      "sha256": "878b7878da2368042e15d8640e83df903e5cbed618a1bb672f84a7492a0c4fa9",
+      "frames": 780,
+      "duration": 26.0
+    },
+    {
+      "scene_id": "14",
+      "sha256": "5ac53cfa93bd62bc5b8c423fea27906bcc7a42ba0a2ebb3ee14c0124da1a0c2b",
+      "frames": 690,
+      "duration": 23.0
+    },
+    {
+      "scene_id": "15",
+      "sha256": "52cb40cc583204bac656e3ffd1a06c0bda975d257eab86311d1c7a54bb9186b6",
+      "frames": 150,
+      "duration": 5.0
+    },
+    {
+      "scene_id": "16",
+      "sha256": "b525a0effac42e9a5e86bcfafaf33ccc8b07a5098915a80c7ba9939af71c4862",
+      "frames": 720,
+      "duration": 24.0
+    },
+    {
+      "scene_id": "17",
+      "sha256": "039aa2f90a57461f1f49fdcf79df4a4aaf0287de416a3dfa5a4de28385d41c75",
+      "frames": 360,
+      "duration": 12.0
+    },
+    {
+      "scene_id": "18",
+      "sha256": "4987c6e724969aa7db896e5fc2fef45e8b89bcc8045698382ea288975b4ff271",
+      "frames": 570,
+      "duration": 19.0
+    },
+    {
+      "scene_id": "19",
+      "sha256": "5bc98ed562c880604f8cc41ab398ed4426009ecea680c4600462150f18091430",
+      "frames": 210,
+      "duration": 7.0
+    },
+    {
+      "scene_id": "20",
+      "sha256": "5f79ea14ee1aa110c0bbe7a6f100262bd35f669f38b36fa24e7afec35575903e",
+      "frames": 390,
+      "duration": 13.0
+    },
+    {
+      "scene_id": "21",
+      "sha256": "394d3f998c30d618d2bdaed56821ab678748f8e0560946bba7a880b3acb9b59a",
+      "frames": 480,
+      "duration": 16.0
+    },
+    {
+      "scene_id": "22",
+      "sha256": "88f6a17e5e0e664c17e03a6c322c833bf229c2312c2c6ea3579d42f4b096d593",
+      "frames": 390,
+      "duration": 13.0
+    },
+    {
+      "scene_id": "23",
+      "sha256": "0100853d8426731da9d082c5db069837a6716b7d0a52ebc7480932f40109dd36",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "scene_id": "24",
+      "sha256": "ecdc9546e333c767337e830285d6d048801be7ad6cdb7f3e5efb5ed927b4fb35",
+      "frames": 330,
+      "duration": 11.0
+    },
+    {
+      "scene_id": "25",
+      "sha256": "d14e45fda427a73b70e3e233dca8299234c7fd80576623a4e97153600721bb39",
+      "frames": 360,
+      "duration": 12.0
+    },
+    {
+      "scene_id": "26",
+      "sha256": "2b8ea0ee211049452d6bf393453991fe8a5216ff11f712b9b7c3ef9623ea733b",
+      "frames": 270,
+      "duration": 9.0
+    },
+    {
+      "scene_id": "27",
+      "sha256": "49365cf224cd48073d1defabb733bc498d82da5fab00ea0def6908d8e0fa26e4",
+      "frames": 630,
+      "duration": 21.0
+    },
+    {
+      "scene_id": "28",
+      "sha256": "b49ca6475d007fb63a5dcb24f2ff09a7471bcb224f275aadc594ff8213ece485",
+      "frames": 180,
+      "duration": 6.0
+    },
+    {
+      "scene_id": "29",
+      "sha256": "c6ebe172626296a26f89a3c5d49b9dc6b63154a92e429f89fe11e69489eee480",
+      "frames": 360,
+      "duration": 12.0
+    },
+    {
+      "scene_id": "30",
+      "sha256": "6d2b5a6fff8efb7fb1f41c0ed803dfa78520b5bc6f15eee68998549e529e58db",
+      "frames": 270,
+      "duration": 9.0
+    },
+    {
+      "scene_id": "31",
+      "sha256": "3102b6b5ec3f4faf6aefb91161061c3d25f519de738966d380022e6a58b5deb2",
+      "frames": 480,
+      "duration": 16.0
+    },
+    {
+      "scene_id": "32",
+      "sha256": "b689e291d97d0a4bae0a34928459ecf5edbd49119dd54a8557ad86321a335c7a",
+      "frames": 420,
+      "duration": 14.0
+    },
+    {
+      "scene_id": "33",
+      "sha256": "4a21beea8959eb61a1ac820796a3e94711c8587cd306c8a88e08946bd9206215",
+      "frames": 600,
+      "duration": 20.0
+    },
+    {
+      "scene_id": "34",
+      "sha256": "571b05d53118f543283ed8247ef6ec046946e6c4cf364e19e5ccb8d52615a152",
+      "frames": 210,
+      "duration": 7.0
+    },
+    {
+      "scene_id": "35",
+      "sha256": "20693aaadf853ef91ef6e4e8e1ba0f4b26b1c2073c56b4843124a3b2f3a1b1ee",
+      "frames": 420,
+      "duration": 14.0
+    },
+    {
+      "scene_id": "36",
+      "sha256": "cf20aa32747ba639066a8975221ff977598d6f18b81eff75aec687c1d0d78675",
+      "frames": 210,
+      "duration": 7.0
+    },
+    {
+      "scene_id": "37",
+      "sha256": "d689ac036fb4c8e1179e0e70fc575d4ea8841b47a0e7635ca3c2a743d8b4f506",
+      "frames": 510,
+      "duration": 17.0
+    },
+    {
+      "scene_id": "38",
+      "sha256": "cf43e57c6afe6fabb6970824c13dbe7ed1cfbfa96c3d16d47940a01e2b03bd13",
+      "frames": 630,
+      "duration": 21.0
+    },
+    {
+      "scene_id": "39",
+      "sha256": "4d5295700033dfe21f0a8cbb6fb0435d7e9a5a71f45db827f3badc781dba6823",
+      "frames": 240,
+      "duration": 8.0
+    },
+    {
+      "scene_id": "40",
+      "sha256": "2c3c52e77c261b760f7af8049dafd334c2b0d26951413dd605c2d0765c6a23d7",
+      "frames": 360,
+      "duration": 12.0
+    },
+    {
+      "scene_id": "41",
+      "sha256": "3ed734da0ac21e4c91b1df0febb2c57a6a9874adf52beff83324bfdcd598ed42",
+      "frames": 270,
+      "duration": 9.0
+    }
+  ]
+}

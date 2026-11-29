@@ -1,0 +1,29 @@
+{
+  "scene": 27,
+  "start": 398,
+  "end": 419,
+  "events": [
+    {
+      "start": 398.0,
+      "end": 405.0,
+      "explanation": "왼쪽에서 소수점 자릿수를 하나씩 증가"
+    },
+    {
+      "start": 405.0,
+      "end": 412.0,
+      "explanation": "오른쪽에서 반복 함수로 다음 유리수 생성"
+    },
+    {
+      "start": 412.0,
+      "end": 416.0,
+      "explanation": "자릿값 10^-n과 함수 합성 T^n의 다른 기준"
+    },
+    {
+      "start": 416.0,
+      "end": 419.0,
+      "explanation": "반복의 수렴 성질도 정밀도 판단에 필요"
+    }
+  ],
+  "animated_seconds": 21.0,
+  "duration": 21
+}

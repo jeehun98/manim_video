@@ -1,0 +1,29 @@
+{
+  "scene": 7,
+  "start": 89,
+  "end": 102,
+  "events": [
+    {
+      "start": 89.0,
+      "end": 92.0,
+      "explanation": "복소평면의 단위원 구성"
+    },
+    {
+      "start": 92.0,
+      "end": 94.0,
+      "explanation": "실수·허수 좌표와 회전을 연결"
+    },
+    {
+      "start": 94.0,
+      "end": 100.0,
+      "explanation": "각도가 증가하며 점이 단위원 반대편으로 회전"
+    },
+    {
+      "start": 100.0,
+      "end": 102.0,
+      "explanation": "반 바퀴 회전의 목표 상태 확인"
+    }
+  ],
+  "animated_seconds": 13.0,
+  "duration": 13
+}

@@ -1,0 +1,39 @@
+{
+  "scene": 19,
+  "start": 302,
+  "end": 309,
+  "events": [
+    {
+      "start": 302.0,
+      "end": 303.0,
+      "explanation": "긴 변에서 같은 정사각형 1개를 분리"
+    },
+    {
+      "start": 303.0,
+      "end": 304.0,
+      "explanation": "남은 직사각형을 90° 회전하고 짧은 변을 1로 정규화"
+    },
+    {
+      "start": 304.0,
+      "end": 305.0,
+      "explanation": "긴 변에서 같은 정사각형 1개를 분리"
+    },
+    {
+      "start": 305.0,
+      "end": 306.0,
+      "explanation": "남은 직사각형을 90° 회전하고 짧은 변을 1로 정규화"
+    },
+    {
+      "start": 306.0,
+      "end": 307.5,
+      "explanation": "긴 변에서 같은 정사각형 2개를 분리"
+    },
+    {
+      "start": 307.5,
+      "end": 309.0,
+      "explanation": "남은 직사각형을 90° 회전하고 짧은 변을 1로 정규화"
+    }
+  ],
+  "animated_seconds": 7.0,
+  "duration": 7
+}

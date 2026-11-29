@@ -1,0 +1,44 @@
+{
+  "scene": 13,
+  "start": 193,
+  "end": 219,
+  "events": [
+    {
+      "start": 193.0,
+      "end": 197.0,
+      "explanation": "두 적분 방식의 시작"
+    },
+    {
+      "start": 197.0,
+      "end": 200.0,
+      "explanation": "오래된 x와 v로 두 값을 계산하는 Explicit Euler"
+    },
+    {
+      "start": 200.0,
+      "end": 202.0,
+      "explanation": "갱신한 v를 다음 x에 쓰는 의존 관계"
+    },
+    {
+      "start": 202.0,
+      "end": 202.5,
+      "explanation": "다음 설명 대상으로 전환"
+    },
+    {
+      "start": 202.5,
+      "end": 208.0,
+      "explanation": "Explicit Euler 궤적이 원 바깥으로 성장"
+    },
+    {
+      "start": 208.0,
+      "end": 214.0,
+      "explanation": "같은 step에서 심플렉틱 궤적은 제한된 영역 유지"
+    },
+    {
+      "start": 214.0,
+      "end": 219.0,
+      "explanation": "동일 h = 0.15와 100 step의 실제 계산 결과 비교"
+    }
+  ],
+  "animated_seconds": 26.0,
+  "duration": 26
+}

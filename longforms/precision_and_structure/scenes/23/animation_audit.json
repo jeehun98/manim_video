@@ -1,0 +1,29 @@
+{
+  "scene": 23,
+  "start": 351,
+  "end": 366,
+  "events": [
+    {
+      "start": 351.0,
+      "end": 354.0,
+      "explanation": "공통된 2차방정식 형태"
+    },
+    {
+      "start": 354.0,
+      "end": 360.0,
+      "explanation": "유리수 계수·무리수 해와 기존 세 예시 대응"
+    },
+    {
+      "start": 360.0,
+      "end": 363.0,
+      "explanation": "√7로 예시를 확장하고 반복 부분을 드러냄"
+    },
+    {
+      "start": 363.0,
+      "end": 366.0,
+      "explanation": "반복 계수와 라그랑주 정리의 대응"
+    }
+  ],
+  "animated_seconds": 15.0,
+  "duration": 15
+}

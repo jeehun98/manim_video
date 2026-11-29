@@ -1,0 +1,19 @@
+{
+  "scene": 28,
+  "start": 419,
+  "end": 425,
+  "events": [
+    {
+      "start": 419.0,
+      "end": 422.0,
+      "explanation": "수의 근사 옆에 두 물질의 배열 문제를 놓음"
+    },
+    {
+      "start": 422.0,
+      "end": 425.0,
+      "explanation": "수의 반복과 배열의 반복 사이의 관계를 질문"
+    }
+  ],
+  "animated_seconds": 6.0,
+  "duration": 6
+}

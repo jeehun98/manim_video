@@ -1,0 +1,19 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\precision_and_structure_591s_with_audio.mp4",
+  "source_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\precision_and_structure_591s_animated_captioned.mp4",
+  "source_audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\정밀도.mp3",
+  "source_audio_sha256": "2b48479bbe3c779d41528e870c3ea37048f9126e462abec8ec4c9ef9ae90784e",
+  "format_duration": 591.152086,
+  "video_duration": 591.0,
+  "audio_duration": 591.152086,
+  "audio_source_duration": 591.152086,
+  "video_packet_sha256": "SHA256=0b5536fc7087b0963d1582b4b7211e89e0d0ef75f755310c511e746bf1d76671",
+  "start_waveform_correlation": 0.9999835689038893,
+  "video_frames": 17730,
+  "chapters": 10,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_sample_rate": "44100",
+  "audio_channels": 1,
+  "narration_preserved_in_full": true
+}
