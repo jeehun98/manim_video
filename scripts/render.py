@@ -348,6 +348,8 @@ EPISODES["mult01"] = ("episodes/mult01_error_parity/scene.py", "MultiplicationEr
 
 EPISODES["circle01"] = ("episodes/circle01_shared_dynamics/scene.py", "CircleGeometry")
 
+EPISODES["schrodmap01"] = ("episodes/schrodmap01_mathematical_world/scene.py", "MathWorld")
+
 def main():
     p = argparse.ArgumentParser()
     quantum_projects = {
@@ -414,6 +416,11 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
+    if a.episode == "schrodmap01":
+        command = [sys.executable, str(ROOT / "episodes/schrodmap01_mathematical_world/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
     if a.episode == "detsum01":
         command = [sys.executable, str(ROOT / "episodes/detsum01_birth_to_algorithm/build.py")]
         if a.preview: command.append("--preview")
