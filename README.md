@@ -2491,3 +2491,14 @@ python scripts/render.py normal01
 python scripts/render.py unity01 --preview
 python scripts/render.py unity01
 ```
+
+### 황금비 쇼츠
+
+[제작 콘티](episodes/golden01_fixed_point/brief.md) · [대본](episodes/golden01_fixed_point/narration.md)
+
+```powershell
+.\.venv\Scripts\python.exe scripts/render.py golden01 --preview
+.\.venv\Scripts\python.exe scripts/render.py golden01
+```
+
+최종 영상은 178초, 1080×1920, 60fps이며 자막이 포함된 무음 영상이다.

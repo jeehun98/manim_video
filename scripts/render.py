@@ -266,6 +266,7 @@ EPISODES["nnmath14"] = ("episodes/nnmath14_hessian_flat_directions/scene.py", "N
 
 
 EPISODES["discover01"] = ("episodes/discover01_prime_count/scene.py", "PrimeCountDiscovery")
+EPISODES["golden01"] = ("episodes/golden01_fixed_point/scene.py", "GoldenRatioShort")
 EPISODES["discover02"] = ("episodes/discover02_euler_product/scene.py", "EulerProductDiscovery")
 EPISODES["discover03"] = ("episodes/discover03_prime_waves/scene.py", "PrimeWavesDiscovery")
 EPISODES["discover04"] = ("episodes/discover04_spacing_patterns/scene.py", "SpacingPatternsDiscovery")
@@ -862,7 +863,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     env = os.environ.copy()
-    if a.episode == "solitary01":
+    if a.episode in ("solitary01", "golden01"):
         tex_bin = ROOT / ".tools/TinyTeX/TinyTeX/bin/windows"
         if tex_bin.is_dir():
             env["PATH"] = str(tex_bin) + os.pathsep + env.get("PATH", "")
