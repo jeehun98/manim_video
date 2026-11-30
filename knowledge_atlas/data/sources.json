@@ -203,5 +203,69 @@
     "path": "longforms/precision_and_structure/master_script.md",
     "locator": "0–591초",
     "notes": "확인한 제작 대본. 수치적 정밀도·예측 정확도·구조 보존을 구별하며 일반적인 우월성은 주장하지 않는다."
+  },
+  {
+    "id": "src-pi-transcendence",
+    "title": "Euler 공식과 원주율의 초월성",
+    "kind": "repository",
+    "path": "episodes/transcendental01_euler_pi/narration.md",
+    "locator": "0–173초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-transcendental-01",
+    "title": "초월수 — 다항식과 대수적 관계",
+    "kind": "repository",
+    "path": "longforms/transcendental_numbers/chapter_01/narration.md",
+    "locator": "63–196초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-transcendental-02",
+    "title": "대부분의 실수는 왜 초월수일까?",
+    "kind": "repository",
+    "path": "longforms/transcendental_numbers/chapter_02/narration.md",
+    "locator": "0–268초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-transcendental-03",
+    "title": "너무 정확하게 근사할 수 있는 수",
+    "kind": "repository",
+    "path": "longforms/transcendental_numbers/chapter_03/narration.md",
+    "locator": "0–185초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-transcendental-04",
+    "title": "지수함수로 원주율의 초월성을 증명하다",
+    "kind": "repository",
+    "path": "longforms/transcendental_numbers/chapter_04/narration.md",
+    "locator": "12–148초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-transcendental-05",
+    "title": "초월수가 만드는 연산 공간",
+    "kind": "repository",
+    "path": "longforms/transcendental_numbers/chapter_05/narration.md",
+    "locator": "25–192초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-algebraic-relations",
+    "title": "수의 값을 몰라도 계산할 수 있다?",
+    "kind": "repository",
+    "path": "longforms/algebraic_numbers/chapter_01/narration.md",
+    "locator": "00:00–02:52",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "src-radical-operation",
+    "title": "근호, 새로운 수를 만들어 내는 연산",
+    "kind": "repository",
+    "path": "longforms/algebraic_numbers/radical_short/narration.md",
+    "locator": "0–170초",
+    "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
   }
 ]
