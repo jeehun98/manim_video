@@ -1,0 +1,29 @@
+{
+  "scene": 39,
+  "start": 562,
+  "end": 570,
+  "events": [
+    {
+      "start": 562.0,
+      "end": 564.0,
+      "explanation": "깊이 3: 비율·층 수·계산 구조를 함께 갱신"
+    },
+    {
+      "start": 564.0,
+      "end": 566.0,
+      "explanation": "깊이 4: 비율·층 수·계산 구조를 함께 갱신"
+    },
+    {
+      "start": 566.0,
+      "end": 568.0,
+      "explanation": "깊이 5: 비율·층 수·계산 구조를 함께 갱신"
+    },
+    {
+      "start": 568.0,
+      "end": 570.0,
+      "explanation": "깊이 6: 비율·층 수·계산 구조를 함께 갱신"
+    }
+  ],
+  "animated_seconds": 8.0,
+  "duration": 8
+}

@@ -1,0 +1,49 @@
+{
+  "scene": 8,
+  "start": 102,
+  "end": 126,
+  "events": [
+    {
+      "start": 102.0,
+      "end": 105.0,
+      "explanation": "π 근처의 초기 각도와 목표 위치"
+    },
+    {
+      "start": 105.0,
+      "end": 109.0,
+      "explanation": "현재 위치에서 −1까지의 회전 잔차"
+    },
+    {
+      "start": 109.0,
+      "end": 111.0,
+      "explanation": "잔차로 뉴턴 보정하여 목표 위치에 접근"
+    },
+    {
+      "start": 111.0,
+      "end": 113.0,
+      "explanation": "잔차로 뉴턴 보정하여 목표 위치에 접근"
+    },
+    {
+      "start": 113.0,
+      "end": 116.0,
+      "explanation": "잔차로 뉴턴 보정하여 목표 위치에 접근"
+    },
+    {
+      "start": 116.0,
+      "end": 119.0,
+      "explanation": "두 오차의 의미를 구별"
+    },
+    {
+      "start": 119.0,
+      "end": 123.0,
+      "explanation": "작아져 보이지 않는 잔차를 별도 확대 도식으로 표시"
+    },
+    {
+      "start": 123.0,
+      "end": 126.0,
+      "explanation": "잔차 크기의 감소를 확대 도식으로 해석"
+    }
+  ],
+  "animated_seconds": 24.0,
+  "duration": 24
+}

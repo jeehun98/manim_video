@@ -1,0 +1,29 @@
+{
+  "scene": 35,
+  "start": 503,
+  "end": 517,
+  "events": [
+    {
+      "start": 503.0,
+      "end": 506.0,
+      "explanation": "배열의 A·B를 서로 다른 굴절률의 층으로 확장"
+    },
+    {
+      "start": 506.0,
+      "end": 510.0,
+      "explanation": "빛이 왼쪽에서 오른쪽으로 층을 통과하는 개념도"
+    },
+    {
+      "start": 510.0,
+      "end": 513.0,
+      "explanation": "각 층에서 상태 벡터에 전달행렬을 적용"
+    },
+    {
+      "start": 513.0,
+      "end": 517.0,
+      "explanation": "통과 순서가 역순으로 쌓이는 전체 행렬 곱"
+    }
+  ],
+  "animated_seconds": 14.0,
+  "duration": 14
+}

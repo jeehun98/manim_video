@@ -74,3 +74,21 @@ li {
   .filters { grid-template-columns: 1fr; }
   li { grid-template-columns: 1fr; gap: 2px; }
 }
+
+.concept-entry{display:block;padding:0}
+.concept-record summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:18px;padding:12px 0;cursor:pointer;list-style:none}
+.concept-record summary::-webkit-details-marker{display:none}
+.concept-record summary:hover{background:#f0f1eb}
+.coverage{display:block;color:#6c7469;font-size:.75rem;margin-top:6px}
+.open-label{display:inline-block;color:#315940;margin-left:12px}
+.concept-record[open] .open-label{font-weight:600}
+.record-body{padding:18px 20px 24px;background:#f0f2ec;border-top:1px solid #dce0d5;margin-bottom:12px}
+.record-note,.not-recorded{color:#626b5e;font-size:.8125rem;line-height:1.7}
+.record-fields{display:grid;grid-template-columns:85px minmax(0,1fr);gap:8px 14px;margin:18px 0;font-size:.875rem}
+.record-fields dt{color:#626b5e}.record-fields dd{margin:0;overflow-wrap:anywhere}
+.record-body h3{font-size:.875rem;margin:22px 0 9px;color:#315940;font-weight:600}
+.record-list li{display:block;padding:9px 0;border-bottom:1px solid #dce0d5;font-size:.875rem}
+.source-item span,.source-item code,.connection-item span+span{display:block;color:#626b5e;font-size:.8125rem;margin-top:4px}
+.source-item strong{font-weight:500}a{color:#315940;text-underline-offset:3px}
+.record-formula{overflow-x:auto;padding:8px 0}.record-body code{font-size:.8125rem;overflow-wrap:anywhere}
+@media(max-width:560px){.concept-record summary{grid-template-columns:1fr;gap:4px}.record-body{padding:14px}.record-fields{grid-template-columns:65px minmax(0,1fr)}}

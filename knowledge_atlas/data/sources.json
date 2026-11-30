@@ -179,5 +179,29 @@
     "kind": "repository",
     "path": "episodes/fta01_complex_roots/narration.md",
     "locator": "복소수에서의 다항식의 근"
+  },
+  {
+    "id": "src-golden-fixed-point",
+    "title": "황금비, 변화 속에서도 유지되는 구조",
+    "kind": "repository",
+    "path": "episodes/golden01_fixed_point/narration.md",
+    "locator": "0–178초",
+    "notes": "대본에서 다룬 개념의 출처. 영상 제작 완료나 외부 문헌 검증을 의미하지 않는다."
+  },
+  {
+    "id": "src-schrodinger-map",
+    "title": "슈뢰딩거 방정식에서 발견하는 수학적 세계",
+    "kind": "repository",
+    "path": "episodes/schrodmap01_mathematical_world/narration.md",
+    "locator": "0–178초",
+    "notes": "대본에서 다룬 개념의 출처. 관계의 엄밀한 조건은 별도 문헌 검토가 필요하다."
+  },
+  {
+    "id": "src-precision-structure",
+    "title": "정밀도와 구조를 고려하는 수의 근사",
+    "kind": "repository",
+    "path": "longforms/precision_and_structure/master_script.md",
+    "locator": "0–591초",
+    "notes": "확인한 제작 대본. 수치적 정밀도·예측 정확도·구조 보존을 구별하며 일반적인 우월성은 주장하지 않는다."
   }
 ]

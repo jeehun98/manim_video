@@ -1,0 +1,34 @@
+{
+  "scene": 33,
+  "start": 476,
+  "end": 496,
+  "events": [
+    {
+      "start": 476.0,
+      "end": 480.0,
+      "explanation": "두 배열에 동일한 개수 비율을 고정"
+    },
+    {
+      "start": 480.0,
+      "end": 483.0,
+      "explanation": "같은 A 13개와 B 8개의 두 배열"
+    },
+    {
+      "start": 483.0,
+      "end": 488.0,
+      "explanation": "비율만으로는 순서를 결정할 수 없음"
+    },
+    {
+      "start": 488.0,
+      "end": 492.0,
+      "explanation": "A·B 개수를 바꾸지 않고 Fibonacci 순서로 재배열"
+    },
+    {
+      "start": 492.0,
+      "end": 496.0,
+      "explanation": "생성 규칙이 정한 공간적 순서를 추적"
+    }
+  ],
+  "animated_seconds": 20.0,
+  "duration": 20
+}

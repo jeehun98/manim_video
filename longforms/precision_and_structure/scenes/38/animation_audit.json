@@ -1,0 +1,29 @@
+{
+  "scene": 38,
+  "start": 541,
+  "end": 562,
+  "events": [
+    {
+      "start": 541.0,
+      "end": 547.0,
+      "explanation": "수치 거리와 반복 구조의 두 계산 문제"
+    },
+    {
+      "start": 547.0,
+      "end": 553.0,
+      "explanation": "원의 둘레에서는 π의 수치 오차가 결과에 반영"
+    },
+    {
+      "start": 553.0,
+      "end": 558.0,
+      "explanation": "반복 문제에서는 깊이가 증가하며 배열 구조도 생성"
+    },
+    {
+      "start": 558.0,
+      "end": 562.0,
+      "explanation": "문제별로 필요한 정보와 근사 기준을 선택"
+    }
+  ],
+  "animated_seconds": 21.0,
+  "duration": 21
+}

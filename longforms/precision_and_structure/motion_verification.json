@@ -1,0 +1,497 @@
+{
+  "source": "rendered scene clips, title region excluded",
+  "scenes": [
+    {
+      "scene": "01",
+      "samples": 28,
+      "active_pair_fraction": 0.8148148148148148,
+      "active_pairs_by_third": [
+        7,
+        6,
+        9
+      ],
+      "explanatory_events": 7,
+      "sha256": "bf0b3f2c1a6b54f778c5bb3060662edf0b9f0fcaed336be7a75ea43fd8f8ed99"
+    },
+    {
+      "scene": "02",
+      "samples": 48,
+      "active_pair_fraction": 0.7446808510638298,
+      "active_pairs_by_third": [
+        11,
+        15,
+        9
+      ],
+      "explanatory_events": 8,
+      "sha256": "5bb092af3114971a6321d021b22fb3c28acddc8aae25aa9bbb5f8d85862c63b9"
+    },
+    {
+      "scene": "03",
+      "samples": 38,
+      "active_pair_fraction": 0.8378378378378378,
+      "active_pairs_by_third": [
+        8,
+        12,
+        11
+      ],
+      "explanatory_events": 8,
+      "sha256": "6f0ddb63d1e47f57126baeea42155daf9f80846177b9de1c53dea301b32e29a2"
+    },
+    {
+      "scene": "04",
+      "samples": 14,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        5,
+        4,
+        4
+      ],
+      "explanatory_events": 3,
+      "sha256": "7908a4e9e7e0e08064cdbc60f0e8f7925514ee08fc76df877dc26c69c700a589"
+    },
+    {
+      "scene": "05",
+      "samples": 20,
+      "active_pair_fraction": 0.9473684210526315,
+      "active_pairs_by_third": [
+        7,
+        6,
+        5
+      ],
+      "explanatory_events": 4,
+      "sha256": "9776e0c679f94ad98f0daec5f60f353fb9f768625385d7d972caf01944431861"
+    },
+    {
+      "scene": "06",
+      "samples": 30,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        10,
+        10,
+        9
+      ],
+      "explanatory_events": 6,
+      "sha256": "6d41c5d1b97d57a70ea63a76deacba1f6497a19bc913f1fd19551ff6b658da81"
+    },
+    {
+      "scene": "07",
+      "samples": 26,
+      "active_pair_fraction": 0.92,
+      "active_pairs_by_third": [
+        7,
+        8,
+        8
+      ],
+      "explanatory_events": 4,
+      "sha256": "9807dc43d35e2ec935116b1059038dc7c4d5b7863705fc4e4ca595a7524f5233"
+    },
+    {
+      "scene": "08",
+      "samples": 48,
+      "active_pair_fraction": 0.8085106382978723,
+      "active_pairs_by_third": [
+        12,
+        11,
+        15
+      ],
+      "explanatory_events": 8,
+      "sha256": "c58a0d80bd72849c251322e72aff94971ab38b6eb813b2f15fce66c72905a135"
+    },
+    {
+      "scene": "09",
+      "samples": 10,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        3,
+        3,
+        3
+      ],
+      "explanatory_events": 4,
+      "sha256": "88d29bd3b76d8315b46d6f06748262ea23d28db32536ae77f1cfc22252cc9c52"
+    },
+    {
+      "scene": "10",
+      "samples": 46,
+      "active_pair_fraction": 0.8666666666666667,
+      "active_pairs_by_third": [
+        13,
+        13,
+        13
+      ],
+      "explanatory_events": 7,
+      "sha256": "5879b5ed27910e7efcd2d0f8327190eb17bfbf75a8e5beee8d106c334fa7c8dd"
+    },
+    {
+      "scene": "11",
+      "samples": 34,
+      "active_pair_fraction": 0.8484848484848485,
+      "active_pairs_by_third": [
+        6,
+        11,
+        11
+      ],
+      "explanatory_events": 5,
+      "sha256": "ce58922a664986b00615b2272cd84fdcde88b45130ecaf36f0baf56ce07da0ad"
+    },
+    {
+      "scene": "12",
+      "samples": 44,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        15,
+        14,
+        14
+      ],
+      "explanatory_events": 5,
+      "sha256": "d018628b020ee4227b4e5899c3ae191b61ab9fd799bcfe52ac33855210d872fe"
+    },
+    {
+      "scene": "13",
+      "samples": 52,
+      "active_pair_fraction": 0.8431372549019608,
+      "active_pairs_by_third": [
+        9,
+        17,
+        17
+      ],
+      "explanatory_events": 7,
+      "sha256": "c6583048cfe45fec3dbf67edb0f9778c30e58c4abaccad4f99d65a3d8547b0b5"
+    },
+    {
+      "scene": "14",
+      "samples": 46,
+      "active_pair_fraction": 0.8666666666666667,
+      "active_pairs_by_third": [
+        14,
+        10,
+        15
+      ],
+      "explanatory_events": 4,
+      "sha256": "50d1133f8305d7db1210cab3eae9ce076b2095a21d65c98d556e1ab49814a2b0"
+    },
+    {
+      "scene": "15",
+      "samples": 10,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        3,
+        3,
+        3
+      ],
+      "explanatory_events": 2,
+      "sha256": "73907349d2bc1b4525378dbcd06f619313fe690b602e34e2af73002682a13d07"
+    },
+    {
+      "scene": "16",
+      "samples": 48,
+      "active_pair_fraction": 0.574468085106383,
+      "active_pairs_by_third": [
+        8,
+        9,
+        10
+      ],
+      "explanatory_events": 5,
+      "sha256": "e06f408321dbf4de03a2674acf2aa41bb8480e0a795b1858c43d8508b89b27a5"
+    },
+    {
+      "scene": "17",
+      "samples": 24,
+      "active_pair_fraction": 0.782608695652174,
+      "active_pairs_by_third": [
+        6,
+        5,
+        7
+      ],
+      "explanatory_events": 3,
+      "sha256": "2396983452cfc9ae20bc2327e4638ccf01fc3dc0e2aa458f9790b05cdc70fa1a"
+    },
+    {
+      "scene": "18",
+      "samples": 38,
+      "active_pair_fraction": 0.8108108108108109,
+      "active_pairs_by_third": [
+        10,
+        9,
+        11
+      ],
+      "explanatory_events": 6,
+      "sha256": "40f9c7e86e75e786d1a2fb8cfba449ec71fc03102286355143fcbb411056ed4d"
+    },
+    {
+      "scene": "19",
+      "samples": 14,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        5,
+        4,
+        4
+      ],
+      "explanatory_events": 6,
+      "sha256": "d4169c057482f4226461cf651dfdc7b36af611b940d3ad6fa2518ce6f0248fea"
+    },
+    {
+      "scene": "20",
+      "samples": 26,
+      "active_pair_fraction": 0.88,
+      "active_pairs_by_third": [
+        7,
+        7,
+        8
+      ],
+      "explanatory_events": 6,
+      "sha256": "d19783db53bc1c8e3d32c9d5eb7a33717db3350284f3e092e21c247b7f79199f"
+    },
+    {
+      "scene": "21",
+      "samples": 32,
+      "active_pair_fraction": 0.967741935483871,
+      "active_pairs_by_third": [
+        11,
+        10,
+        9
+      ],
+      "explanatory_events": 6,
+      "sha256": "d044627963f25d99838937013f3bba933fd926cd48c108702ebbdea93cce9b9b"
+    },
+    {
+      "scene": "22",
+      "samples": 26,
+      "active_pair_fraction": 0.88,
+      "active_pairs_by_third": [
+        6,
+        8,
+        8
+      ],
+      "explanatory_events": 4,
+      "sha256": "5b1e73ea853e836604b0e6c922dd39441b7a8f99646135651f983a093e8e1881"
+    },
+    {
+      "scene": "23",
+      "samples": 30,
+      "active_pair_fraction": 0.5862068965517241,
+      "active_pairs_by_third": [
+        4,
+        5,
+        8
+      ],
+      "explanatory_events": 4,
+      "sha256": "5665430ee085818c9de416cc794fafb21dceb1b57ccc29e4ea6432db98d397c7"
+    },
+    {
+      "scene": "24",
+      "samples": 22,
+      "active_pair_fraction": 0.9047619047619048,
+      "active_pairs_by_third": [
+        6,
+        6,
+        7
+      ],
+      "explanatory_events": 4,
+      "sha256": "4fc2814a865f622f52be6c9cc4c0ef6e8dcd8651570ebae7faf8811348dffd8f"
+    },
+    {
+      "scene": "25",
+      "samples": 24,
+      "active_pair_fraction": 0.8695652173913043,
+      "active_pairs_by_third": [
+        8,
+        5,
+        7
+      ],
+      "explanatory_events": 3,
+      "sha256": "74134094fa6e9cb24cfdbcafa5a32fa5a3db727e275a51cf40a97c71cddd2e50"
+    },
+    {
+      "scene": "26",
+      "samples": 18,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        6,
+        6,
+        5
+      ],
+      "explanatory_events": 3,
+      "sha256": "d68774d55e31d175b5bb0122c787a60e8d9d39cf93f16d0e6339a800cf001316"
+    },
+    {
+      "scene": "27",
+      "samples": 42,
+      "active_pair_fraction": 0.6829268292682927,
+      "active_pairs_by_third": [
+        8,
+        7,
+        13
+      ],
+      "explanatory_events": 4,
+      "sha256": "4075c6a7bf4afb0dade1d1e7f7dcaaf5911b87242ec49041296dee5e4bc0bc46"
+    },
+    {
+      "scene": "28",
+      "samples": 12,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        4,
+        4,
+        3
+      ],
+      "explanatory_events": 2,
+      "sha256": "0a82cfdfe66b531153b7d46c698c5a4cfcb109056269d9d52fd0224ca7f71a10"
+    },
+    {
+      "scene": "29",
+      "samples": 24,
+      "active_pair_fraction": 0.8260869565217391,
+      "active_pairs_by_third": [
+        5,
+        7,
+        7
+      ],
+      "explanatory_events": 3,
+      "sha256": "4bf5392f4da5bc2d1d66e3fcdc8b1983bbae9c15c698e6528aa1a97ea742b159"
+    },
+    {
+      "scene": "30",
+      "samples": 18,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        6,
+        6,
+        5
+      ],
+      "explanatory_events": 6,
+      "sha256": "dd1114b41c22e939c6a789502f343d77c25915b76a10a09393efaff3797b451e"
+    },
+    {
+      "scene": "31",
+      "samples": 32,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        11,
+        10,
+        10
+      ],
+      "explanatory_events": 8,
+      "sha256": "312150816c441f529b002076d54654f92ecefbf6c96a02d10199dfcfcf8aa6d2"
+    },
+    {
+      "scene": "32",
+      "samples": 28,
+      "active_pair_fraction": 0.9259259259259259,
+      "active_pairs_by_third": [
+        7,
+        9,
+        9
+      ],
+      "explanatory_events": 4,
+      "sha256": "b8ec4bf392aa5ca6b6081e090524dfb0680f0c2b7e0206d354401d2671caeb30"
+    },
+    {
+      "scene": "33",
+      "samples": 40,
+      "active_pair_fraction": 0.9230769230769231,
+      "active_pairs_by_third": [
+        11,
+        12,
+        13
+      ],
+      "explanatory_events": 5,
+      "sha256": "274959a47b225832229d0a525f2b3ac6f5fe0913fd1fb62e9f1cdaaae4eafe21"
+    },
+    {
+      "scene": "34",
+      "samples": 14,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        5,
+        4,
+        4
+      ],
+      "explanatory_events": 3,
+      "sha256": "8b7977e3555dad1c1024fb9ed6e5093ab0e72008611a059e59265bf20523137e"
+    },
+    {
+      "scene": "35",
+      "samples": 28,
+      "active_pair_fraction": 0.9629629629629629,
+      "active_pairs_by_third": [
+        8,
+        9,
+        9
+      ],
+      "explanatory_events": 4,
+      "sha256": "358e60eb375baa47c1f53b0ad135a3bb64ea5717467ff5d8e6930d330f7dc074"
+    },
+    {
+      "scene": "36",
+      "samples": 14,
+      "active_pair_fraction": 0.9230769230769231,
+      "active_pairs_by_third": [
+        4,
+        4,
+        4
+      ],
+      "explanatory_events": 3,
+      "sha256": "01f3eb973491c23113815510339a5394c7a54e4af8a90ad69356a42e2a33bba6"
+    },
+    {
+      "scene": "37",
+      "samples": 34,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        11,
+        11,
+        11
+      ],
+      "explanatory_events": 8,
+      "sha256": "6f56a9b638158a0e5fa3b5d5d71b03ccb2afcab825767b7728fd2d10bdf06fee"
+    },
+    {
+      "scene": "38",
+      "samples": 42,
+      "active_pair_fraction": 0.8536585365853658,
+      "active_pairs_by_third": [
+        9,
+        13,
+        13
+      ],
+      "explanatory_events": 4,
+      "sha256": "ab25eccb237d68f39ccb571e5dfdc542221bd25c9647a2bdc5c8c5ce2d71072a"
+    },
+    {
+      "scene": "39",
+      "samples": 16,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        5,
+        5,
+        5
+      ],
+      "explanatory_events": 4,
+      "sha256": "6843642a49b1ea65a662a95afb0522d5db0a2bdd4035c8ee7192c4ac5160f20d"
+    },
+    {
+      "scene": "40",
+      "samples": 24,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        8,
+        8,
+        7
+      ],
+      "explanatory_events": 3,
+      "sha256": "01058e17e0041be487139d539dc2ae5ff59573f3807a60aaecbf9b956dd8333e"
+    },
+    {
+      "scene": "41",
+      "samples": 18,
+      "active_pair_fraction": 1.0,
+      "active_pairs_by_third": [
+        6,
+        6,
+        5
+      ],
+      "explanatory_events": 3,
+      "sha256": "5f68cb9dcd25b126466799bb371827ec45b63b65e7f38dbb477f71a3e4182242"
+    }
+  ]
+}

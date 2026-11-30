@@ -1,5 +1,5 @@
 import {defineConfig} from 'vite';
-import {readFileSync, realpathSync} from 'node:fs';
+import {readFileSync, realpathSync, existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 // Only explicitly referenced text files can be read; no general repository mount.
@@ -7,7 +7,7 @@ function repositoryFiles(server) {
   server.middlewares.use('/repository/', (req,res) => {
     try {
       const requested=decodeURIComponent((req.url||'').split('?')[0]).replace(/^\//,'');
-      const allowed=['sources','contents'].flatMap(k=>JSON.parse(readFileSync(new URL(`./data/${k}.json`,import.meta.url),'utf8')).map(s=>s.path).filter(Boolean));
+      const allowed=['sources','contents'].flatMap(k=>(existsSync(new URL(`./data/${k}.json`,import.meta.url))?JSON.parse(readFileSync(new URL(`./data/${k}.json`,import.meta.url),'utf8')):[]).map(s=>s.path).filter(Boolean));
       if(!allowed.includes(requested)) {res.statusCode=404;res.end('Not found');return;}
       const root=realpathSync(fileURLToPath(new URL('../',import.meta.url)));
       const target=realpathSync(path.resolve(root,requested));

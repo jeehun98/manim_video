@@ -1,0 +1,19 @@
+{
+  "scene": 15,
+  "start": 242,
+  "end": 247,
+  "events": [
+    {
+      "start": 242.0,
+      "end": 244.0,
+      "explanation": "근사·오차·구조의 세 기준"
+    },
+    {
+      "start": 244.0,
+      "end": 247.0,
+      "explanation": "같은 질문을 무리수의 구조로 이동"
+    }
+  ],
+  "animated_seconds": 5.0,
+  "duration": 5
+}

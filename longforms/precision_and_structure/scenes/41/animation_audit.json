@@ -1,0 +1,24 @@
+{
+  "scene": 41,
+  "start": 582,
+  "end": 591,
+  "events": [
+    {
+      "start": 582.0,
+      "end": 585.0,
+      "explanation": "많은 자릿수를 가진 하나의 수"
+    },
+    {
+      "start": 585.0,
+      "end": 588.0,
+      "explanation": "같은 수를 반복되는 기하학적 구조로 표현"
+    },
+    {
+      "start": 588.0,
+      "end": 591.0,
+      "explanation": "문제를 설명하는 수의 표현으로 내레이션을 마무리"
+    }
+  ],
+  "animated_seconds": 9.0,
+  "duration": 9
+}

@@ -1,0 +1,29 @@
+{
+  "scene": 22,
+  "start": 338,
+  "end": 351,
+  "events": [
+    {
+      "start": 338.0,
+      "end": 341.0,
+      "explanation": "긴 변 a와 짧은 변 b의 직사각형"
+    },
+    {
+      "start": 341.0,
+      "end": 345.0,
+      "explanation": "b 크기의 정사각형 3개와 나머지 r로 분해"
+    },
+    {
+      "start": 345.0,
+      "end": 348.0,
+      "explanation": "정사각형 개수가 연분수의 정수 부분 q"
+    },
+    {
+      "start": 348.0,
+      "end": 351.0,
+      "explanation": "회전한 나머지의 비율 b/r가 다음 분모가 됨"
+    }
+  ],
+  "animated_seconds": 13.0,
+  "duration": 13
+}

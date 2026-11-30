@@ -1,0 +1,44 @@
+{
+  "scene": 10,
+  "start": 131,
+  "end": 154,
+  "events": [
+    {
+      "start": 131.0,
+      "end": 134.0,
+      "explanation": "행성 간 항법의 계산 대상"
+    },
+    {
+      "start": 134.0,
+      "end": 138.0,
+      "explanation": "우주선 경로와 소수점 아래 15자리"
+    },
+    {
+      "start": 138.0,
+      "end": 139.0,
+      "explanation": "다음 설명 대상으로 전환"
+    },
+    {
+      "start": 139.0,
+      "end": 142.0,
+      "explanation": "서로 다른 확대 화면의 두 규모"
+    },
+    {
+      "start": 142.0,
+      "end": 147.0,
+      "explanation": "우주 규모 원 둘레에도 충분한 유한 자릿수"
+    },
+    {
+      "start": 147.0,
+      "end": 151.0,
+      "explanation": "반지름이 수치 오차를 결과로 증폭하는 관계"
+    },
+    {
+      "start": 151.0,
+      "end": 154.0,
+      "explanation": "문제의 규모와 허용 오차가 정밀도를 결정"
+    }
+  ],
+  "animated_seconds": 23.0,
+  "duration": 23
+}

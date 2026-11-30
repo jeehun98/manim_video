@@ -1,0 +1,49 @@
+{
+  "scene": 3,
+  "start": 38,
+  "end": 57,
+  "events": [
+    {
+      "start": 38.0,
+      "end": 39.0,
+      "explanation": "관측 데이터의 좌표와 조건"
+    },
+    {
+      "start": 39.0,
+      "end": 43.0,
+      "explanation": "노이즈를 가진 관측값을 순차 표시"
+    },
+    {
+      "start": 43.0,
+      "end": 46.0,
+      "explanation": "작은 데이터 변동까지 따라가는 함수"
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "explanation": "전체 경향과 관측 오차를 분리"
+    },
+    {
+      "start": 48.0,
+      "end": 49.0,
+      "explanation": "다음 설명 대상으로 전환"
+    },
+    {
+      "start": 49.0,
+      "end": 51.0,
+      "explanation": "같은 16 bit의 두 표현 방식"
+    },
+    {
+      "start": 51.0,
+      "end": 54.0,
+      "explanation": "지수 영역이 담당하는 표현 범위"
+    },
+    {
+      "start": 54.0,
+      "end": 57.0,
+      "explanation": "지수·가수 배분의 차이를 비교"
+    }
+  ],
+  "animated_seconds": 19.0,
+  "duration": 19
+}

@@ -1,0 +1,24 @@
+{
+  "scene": 26,
+  "start": 389,
+  "end": 398,
+  "events": [
+    {
+      "start": 389.0,
+      "end": 392.0,
+      "explanation": "φ와 √2의 서로 다른 반복 함수"
+    },
+    {
+      "start": 392.0,
+      "end": 396.0,
+      "explanation": "같은 반복 깊이에서 실제 로그 오차를 비교"
+    },
+    {
+      "start": 396.0,
+      "end": 398.0,
+      "explanation": "각 고정점에서 도함수 크기가 다른 수렴 속도를 결정"
+    }
+  ],
+  "animated_seconds": 9.0,
+  "duration": 9
+}

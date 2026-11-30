@@ -275,7 +275,10 @@
     "tags": [
       "공통 아이디어"
     ],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": [
       "표현을 바꾸면서 무엇이 보존되고 무엇이 단순해지는가?"
@@ -357,7 +360,8 @@
     ],
     "sourceIds": [
       "ref-killip-visan-kdv",
-      "src-kdv-notes"
+      "src-kdv-notes",
+      "src-schrodinger-map"
     ],
     "learningStatus": "unassessed",
     "questions": [
@@ -422,7 +426,8 @@
     ],
     "sourceIds": [
       "ref-ggkm-kdv",
-      "src-kdv-notes"
+      "src-kdv-notes",
+      "src-schrodinger-map"
     ],
     "learningStatus": "unassessed",
     "questions": [
@@ -443,7 +448,9 @@
     "domain": "파동과 물리",
     "description": "교란의 공간적 전파",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -457,7 +464,9 @@
     "domain": "파동과 물리",
     "description": "평형 상태 주변의 반복 운동",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -597,7 +606,9 @@
     "domain": "파동과 물리",
     "description": "해의 선형결합도 해가 되는 성질",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -879,7 +890,9 @@
     "domain": "미분방정식",
     "description": "양자 상태의 변화를 기술",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1230,7 +1243,9 @@
     "domain": "해석학",
     "description": "함수를 주파수 표현으로 변환",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1244,7 +1259,9 @@
     "domain": "해석학",
     "description": "연산자의 스펙트럼과 관련 구조 연구",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1342,7 +1359,9 @@
     "domain": "해석학",
     "description": "운동에너지와 퍼텐셜 항을 포함한 미분연산자",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1356,7 +1375,9 @@
     "domain": "해석학",
     "description": "고유벡터에 대한 연산자의 배율",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1622,7 +1643,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "특정 변환이나 운동에서도 유지되는 양",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-golden-fixed-point"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1636,7 +1659,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "시간 발전에도 변하지 않는 물리량",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1650,7 +1675,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "특정 양의 보존을 나타내는 법칙",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1692,7 +1719,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "계의 시간 발전을 생성하는 함수 또는 연산자",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1706,7 +1735,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "해밀턴 구조에 의해 발전하는 동역학계",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1720,7 +1751,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "충분한 보존 구조를 통해 특별한 해석이 가능한 계",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1790,7 +1823,9 @@
     "domain": "보존 법칙과 적분가능계",
     "description": "산란 정보로부터 원래 대상을 복원하는 문제",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -1860,7 +1895,9 @@
     "domain": "공통 아이디어",
     "description": "변환이나 발전에도 특정 구조가 유지되는 성질",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2029,7 +2066,9 @@
     "domain": "선형대수",
     "description": "선형변환을 적용하면 자기 자신의 스칼라배가 되는 영이 아닌 벡터",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2257,7 +2296,9 @@
     "domain": "통계학",
     "description": "확률분포로 가중한 확률변수의 평균",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2814,7 +2855,8 @@
     "description": "유클리드 평면에서 원의 둘레를 지름으로 나눈 상수",
     "tags": [],
     "sourceIds": [
-      "src-pi-circle"
+      "src-pi-circle",
+      "src-precision-structure"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -2960,7 +3002,9 @@
     "description": "두 정수의 비로 나타낼 수 없는 실수",
     "tags": [],
     "sourceIds": [
-      "src-pi-normal"
+      "src-pi-normal",
+      "src-golden-fixed-point",
+      "src-precision-structure"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -3072,7 +3116,8 @@
     "description": "실수 a와 b를 써서 a+bi로 나타내는 수",
     "tags": [],
     "sourceIds": [
-      "src-complex-rotation"
+      "src-complex-rotation",
+      "src-schrodinger-map"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -3104,7 +3149,8 @@
     "description": "가로축에 실수부, 세로축에 허수부를 놓아 복소수를 나타내는 평면",
     "tags": [],
     "sourceIds": [
-      "src-complex-rotation"
+      "src-complex-rotation",
+      "src-precision-structure"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -3168,7 +3214,8 @@
     "description": "실수 θ에 대해 exp(iθ)=cos θ+i sin θ가 성립한다는 항등식",
     "tags": [],
     "sourceIds": [
-      "src-pi-analysis"
+      "src-pi-analysis",
+      "src-precision-structure"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -3456,6 +3503,520 @@
     "description": "양의 정수 n에 대해 n제곱이 1이 되는 복소수",
     "tags": [],
     "sourceIds": [],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "fibonacci-sequence",
+    "name": "피보나치 수열",
+    "aliases": [
+      "Fibonacci Sequence"
+    ],
+    "type": "Concept",
+    "domain": "이산수학과 조합론",
+    "description": "앞선 두 항의 합으로 다음 항을 정의하는 수열. 연속 항의 비율과 치환 배열의 개수 변화에 등장한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "golden-ratio",
+    "name": "황금비",
+    "aliases": [
+      "Golden Ratio",
+      "Phi"
+    ],
+    "type": "Concept",
+    "domain": "수와 정수론",
+    "description": "양의 수 중 φ=1+1/φ를 만족하는 값 (1+√5)/2. 반복 사상과 직사각형의 비율로 표현할 수 있다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "continued-fraction",
+    "name": "연분수",
+    "aliases": [
+      "Continued Fraction"
+    ],
+    "type": "Concept",
+    "domain": "수와 정수론",
+    "description": "역수와 정수 부분을 중첩하여 수를 표현하는 방식. 직사각형에서 정사각형을 제거하는 과정과 연결해 해석할 수 있다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "fixed-point",
+    "name": "고정점",
+    "aliases": [
+      "Fixed Point"
+    ],
+    "type": "Concept",
+    "domain": "동역학계",
+    "description": "주어진 사상 f에 대해 f(x)=x를 만족하는 점. 고정점의 존재와 반복의 수렴은 구별해야 한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "fixed-point-iteration",
+    "name": "고정점 반복법",
+    "aliases": [
+      "Fixed-point Iteration"
+    ],
+    "type": "Method",
+    "domain": "수치해석",
+    "description": "xₙ₊₁=f(xₙ)을 반복해 고정점을 근사하는 방법. 수렴 여부는 사상과 초기값에 의존한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "self-similarity",
+    "name": "자기유사성",
+    "aliases": [
+      "Self-similarity"
+    ],
+    "type": "Concept",
+    "domain": "기하와 위상",
+    "description": "부분을 확대·축소했을 때 전체와 같은 형태가 나타나는 성질. 황금비 직사각형의 반복 분할이 사례다.",
+    "tags": [],
+    "sourceIds": [
+      "src-golden-fixed-point",
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "quadratic-irrational",
+    "name": "이차 무리수",
+    "aliases": [
+      "Quadratic Irrational"
+    ],
+    "type": "Concept",
+    "domain": "수와 정수론",
+    "description": "유리수 계수의 이차방정식의 해이면서 유리수가 아닌 실수. 단순 연분수의 궁극적 주기성과 관련된다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "periodic-continued-fraction",
+    "name": "주기적 연분수",
+    "aliases": [
+      "Periodic Continued Fraction",
+      "Eventually Periodic Continued Fraction"
+    ],
+    "type": "Concept",
+    "domain": "수와 정수론",
+    "description": "단순 연분수의 계수열이 처음부터 또는 유한한 앞부분 이후에 반복되는 표현. 순수 주기성과 궁극적 주기성을 구별한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "numerical-precision",
+    "name": "수치 정밀도",
+    "aliases": [
+      "Numerical Precision",
+      "Precision"
+    ],
+    "type": "Concept",
+    "domain": "수치해석",
+    "description": "수를 표현·계산하는 데 사용하는 유효 자릿수나 비트 수. 실제 과제의 예측 정확도와는 다른 기준이다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "quantization",
+    "name": "양자화",
+    "aliases": [
+      "Quantization",
+      "Neural Network Quantization"
+    ],
+    "type": "Method",
+    "domain": "인공지능과 수치계산",
+    "description": "신경망의 가중치·활성값 등을 제한된 이산 값으로 나타내는 수치 표현 방법. 양자역학의 양자화와 구별한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "low-precision-computation",
+    "name": "저정밀 연산",
+    "aliases": [
+      "Low-precision Computation",
+      "Low Precision Arithmetic"
+    ],
+    "type": "Method",
+    "domain": "인공지능과 수치계산",
+    "description": "제한된 비트 수의 수치 표현과 연산을 사용하는 접근. 효율과 오차, 과제 성능 사이의 영향을 함께 살핀다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "approximation-error",
+    "name": "근사 오차",
+    "aliases": [
+      "Approximation Error"
+    ],
+    "type": "Concept",
+    "domain": "수치해석",
+    "description": "근사한 값이나 해와 기준 대상 사이의 차이. 크기뿐 아니라 누적 양상과 보존할 구조도 고려할 수 있다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "error-tolerance",
+    "name": "허용 오차",
+    "aliases": [
+      "Error Tolerance"
+    ],
+    "type": "Concept",
+    "domain": "수치해석",
+    "description": "문제의 목적과 측정·계산 조건에 따라 받아들일 수 있는 오차의 범위. 필요한 정밀도를 정하는 기준이 된다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "chudnovsky-algorithm",
+    "name": "추드노프스키 알고리즘",
+    "aliases": [
+      "Chudnovsky Algorithm",
+      "Chudnovsky Series"
+    ],
+    "type": "Method",
+    "domain": "수치해석",
+    "description": "빠르게 수렴하는 급수를 이용하여 원주율을 고정밀로 계산하는 방법. 회전을 직접 모사하는 근사와 구별된다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "forward-euler-method",
+    "name": "전진 오일러 방법",
+    "aliases": [
+      "Forward Euler Method",
+      "Explicit Euler Method"
+    ],
+    "type": "Method",
+    "domain": "수치해석",
+    "description": "현재 상태에서의 변화율로 다음 시간 단계의 상태를 계산하는 1차 명시적 시간 적분법.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "symplectic-euler-method",
+    "name": "심플렉틱 오일러 방법",
+    "aliases": [
+      "Symplectic Euler Method"
+    ],
+    "type": "Method",
+    "domain": "수치해석",
+    "description": "위치와 운동량을 순차적으로 갱신하는 1차 심플렉틱 적분법. 일반적으로 원래 에너지를 정확히 보존하지는 않는다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "structure-preserving-numerics",
+    "name": "구조 보존 수치해석",
+    "aliases": [
+      "Structure-preserving Numerical Analysis",
+      "Geometric Numerical Integration"
+    ],
+    "type": "Method",
+    "domain": "수치해석",
+    "description": "계산 대상의 기하학적·역학적 구조를 유지하도록 수치 방법을 설계하는 접근. 보존 대상과 오차를 구체적으로 명시해야 한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "harmonic-oscillator",
+    "name": "조화진동자",
+    "aliases": [
+      "Harmonic Oscillator"
+    ],
+    "type": "Concept",
+    "domain": "파동과 물리",
+    "description": "변위에 비례하고 반대 방향인 복원력이 작용하는 진동 모형. 대본에서는 에너지 오차의 누적을 비교하는 사례로 사용한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "fibonacci-substitution",
+    "name": "피보나치 치환",
+    "aliases": [
+      "Fibonacci Substitution",
+      "Fibonacci Word"
+    ],
+    "type": "Method",
+    "domain": "이산수학과 조합론",
+    "description": "A→AB, B→A와 같은 치환을 반복하여 기호 배열을 만드는 규칙. 각 기호의 개수와 배열 순서는 별개의 정보다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "quasicrystal",
+    "name": "준결정",
+    "aliases": [
+      "Quasicrystal"
+    ],
+    "type": "Concept",
+    "domain": "물리학",
+    "description": "주기적인 결정과 달리 병진 주기성 없이 장거리 질서를 갖는 구조. 피보나치 배열은 관련된 일차원 수학 모형으로 다룬다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "periodic-approximant",
+    "name": "주기적 근사체",
+    "aliases": [
+      "Periodic Approximant"
+    ],
+    "type": "Concept",
+    "domain": "물리학",
+    "description": "비주기적 구조를 유한한 주기 구조로 근사하는 모형. 개수 비율만 맞추는 것과 배열 구조를 반영하는 것을 구별한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "transfer-matrix",
+    "name": "전달 행렬",
+    "aliases": [
+      "Transfer Matrix"
+    ],
+    "type": "Method",
+    "domain": "파동과 물리",
+    "description": "층이나 구간 양 끝의 상태를 연결하는 행렬 표현. 여러 구간의 전체 변화는 순서에 따른 행렬 곱으로 계산한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-precision-structure"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "wave-function",
+    "name": "파동함수",
+    "aliases": [
+      "Wave Function",
+      "Wavefunction"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "위치 표현 등에서 양자 상태를 나타내는 복소수 값 함수. 복소 진폭과 위상 정보를 함께 담는다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "wave-phase",
+    "name": "파동의 위상",
+    "aliases": [
+      "Wave Phase",
+      "Phase"
+    ],
+    "type": "Concept",
+    "domain": "파동과 물리",
+    "description": "진동이나 복소 파동의 주기 내 위치를 나타내는 정보. 상대 위상은 간섭을 설명할 때 중요하다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "quantum-observable",
+    "name": "양자 관측량",
+    "aliases": [
+      "Quantum Observable",
+      "Observable"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "양자역학에서 물리량을 연산자로 나타내는 개념. 연산자의 정의역 등 엄밀한 조건은 별도로 지정해야 한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "commutator",
+    "name": "교환자",
+    "aliases": [
+      "Commutator"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "두 연산자의 순서를 바꿨을 때의 차이 [A,B]=AB−BA. 비유계 연산자에서는 공통 정의역을 살펴야 한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "uncertainty-principle",
+    "name": "불확정성 원리",
+    "aliases": [
+      "Uncertainty Principle",
+      "Heisenberg Uncertainty Principle"
+    ],
+    "type": "Theorem",
+    "domain": "양자역학",
+    "description": "주어진 상태에서 관측량들의 통계적 퍼짐 사이에 제약이 생기는 원리. 단순한 측정기 정밀도 부족과 구별한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "heisenberg-equation",
+    "name": "하이젠베르크 운동 방정식",
+    "aliases": [
+      "Heisenberg Equation of Motion"
+    ],
+    "type": "Theorem",
+    "domain": "양자역학",
+    "description": "하이젠베르크 표현에서 연산자의 시간 변화를 해밀토니안과의 교환자 및 명시적 시간 의존성으로 나타낸다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "ehrenfest-theorem",
+    "name": "에렌페스트 정리",
+    "aliases": [
+      "Ehrenfest Theorem"
+    ],
+    "type": "Theorem",
+    "domain": "양자역학",
+    "description": "위치와 운동량 등 관측량의 기댓값 변화와 고전역학의 운동 법칙을 연결한다. 일반적인 기댓값 궤적이 항상 고전 궤적과 같다는 뜻은 아니다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "eigenfunction",
+    "name": "고유함수",
+    "aliases": [
+      "Eigenfunction"
+    ],
+    "type": "Concept",
+    "domain": "해석학",
+    "description": "선형 연산자를 적용하면 일정한 스칼라배가 되는 영이 아닌 함수. 해밀토니안의 스펙트럼 분석에 등장한다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "scattering-data",
+    "name": "산란 데이터",
+    "aliases": [
+      "Scattering Data"
+    ],
+    "type": "Concept",
+    "domain": "보존 법칙과 적분가능계",
+    "description": "반사·투과와 이산 스펙트럼 등 산란 문제에서 얻는 정보. 역산란 복원에 필요한 구성과 조건은 문제별로 다르다.",
+    "tags": [],
+    "sourceIds": [
+      "src-schrodinger-map"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   }

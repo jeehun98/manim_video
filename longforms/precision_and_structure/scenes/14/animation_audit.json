@@ -1,0 +1,29 @@
+{
+  "scene": 14,
+  "start": 219,
+  "end": 242,
+  "events": [
+    {
+      "start": 219.0,
+      "end": 226.0,
+      "explanation": "같은 시간축에서 두 실제 에너지 궤적을 그림"
+    },
+    {
+      "start": 226.0,
+      "end": 232.0,
+      "explanation": "에너지 오차가 제한되는 범위 표시"
+    },
+    {
+      "start": 232.0,
+      "end": 238.0,
+      "explanation": "오차의 성장과 진동을 따라 비교"
+    },
+    {
+      "start": 238.0,
+      "end": 242.0,
+      "explanation": "어떤 성질을 보존할지 선택하는 접근"
+    }
+  ],
+  "animated_seconds": 23.0,
+  "duration": 23
+}

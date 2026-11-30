@@ -1,0 +1,39 @@
+{
+  "scene": 6,
+  "start": 74,
+  "end": 89,
+  "events": [
+    {
+      "start": 74.0,
+      "end": 77.0,
+      "explanation": "정수·팩토리얼로 이루어진 급수 표시"
+    },
+    {
+      "start": 77.0,
+      "end": 79.0,
+      "explanation": "각 항을 더하는 계산 구조로 축약"
+    },
+    {
+      "start": 79.0,
+      "end": 81.0,
+      "explanation": "1개 항으로 확보되는 자릿수 증가"
+    },
+    {
+      "start": 81.0,
+      "end": 84.0,
+      "explanation": "2개 항으로 확보되는 자릿수 증가"
+    },
+    {
+      "start": 84.0,
+      "end": 87.0,
+      "explanation": "3개 항으로 확보되는 자릿수 증가"
+    },
+    {
+      "start": 87.0,
+      "end": 89.0,
+      "explanation": "급수의 계산 기준과 회전의 역할을 구분"
+    }
+  ],
+  "animated_seconds": 15.0,
+  "duration": 15
+}

@@ -1,0 +1,330 @@
+[
+  {
+    "id": "01",
+    "title": "행렬에서 하나의 숫자로",
+    "start": 0,
+    "duration_seconds": 14,
+    "directory": "scenes/01",
+    "class_name": "Scene01"
+  },
+  {
+    "id": "02",
+    "title": "컴퓨터의 수치 표현과 비트 수",
+    "start": 14,
+    "duration_seconds": 24,
+    "directory": "scenes/02",
+    "class_name": "Scene02"
+  },
+  {
+    "id": "03",
+    "title": "데이터가 가지고 있는 불확실성",
+    "start": 38,
+    "duration_seconds": 19,
+    "directory": "scenes/03",
+    "class_name": "Scene03"
+  },
+  {
+    "id": "04",
+    "title": "영상의 중심 질문",
+    "start": 57,
+    "duration_seconds": 7,
+    "directory": "scenes/04",
+    "class_name": "Scene04"
+  },
+  {
+    "id": "05",
+    "title": "두 개의 근사 알고리즘",
+    "start": 64,
+    "duration_seconds": 10,
+    "directory": "scenes/05",
+    "class_name": "Scene05"
+  },
+  {
+    "id": "06",
+    "title": "추드노프스키 알고리즘",
+    "start": 74,
+    "duration_seconds": 15,
+    "directory": "scenes/06",
+    "class_name": "Scene06"
+  },
+  {
+    "id": "07",
+    "title": "오일러 공식과 회전",
+    "start": 89,
+    "duration_seconds": 13,
+    "directory": "scenes/07",
+    "class_name": "Scene07"
+  },
+  {
+    "id": "08",
+    "title": "회전의 잔차를 이용한 근사",
+    "start": 102,
+    "duration_seconds": 24,
+    "directory": "scenes/08",
+    "class_name": "Scene08"
+  },
+  {
+    "id": "09",
+    "title": "어느 정도의 오차까지 줄여야 하는가?",
+    "start": 126,
+    "duration_seconds": 5,
+    "directory": "scenes/09",
+    "class_name": "Scene09"
+  },
+  {
+    "id": "10",
+    "title": "NASA와 원주율의 정밀도",
+    "start": 131,
+    "duration_seconds": 23,
+    "directory": "scenes/10",
+    "class_name": "Scene10"
+  },
+  {
+    "id": "11",
+    "title": "정밀도의 정도에서 근사 방식의 선택으로",
+    "start": 154,
+    "duration_seconds": 17,
+    "directory": "scenes/11",
+    "class_name": "Scene11"
+  },
+  {
+    "id": "12",
+    "title": "조화진동자와 에너지 보존",
+    "start": 171,
+    "duration_seconds": 22,
+    "directory": "scenes/12",
+    "class_name": "Scene12"
+  },
+  {
+    "id": "13",
+    "title": "일반 오일러와 심플렉틱 오일러",
+    "start": 193,
+    "duration_seconds": 26,
+    "directory": "scenes/13",
+    "class_name": "Scene13"
+  },
+  {
+    "id": "14",
+    "title": "에너지 오차의 거동",
+    "start": 219,
+    "duration_seconds": 23,
+    "directory": "scenes/14",
+    "class_name": "Scene14"
+  },
+  {
+    "id": "15",
+    "title": "다시 무리수의 구조로",
+    "start": 242,
+    "duration_seconds": 5,
+    "directory": "scenes/15",
+    "class_name": "Scene15"
+  },
+  {
+    "id": "16",
+    "title": "무리수의 기하학적 생성",
+    "start": 247,
+    "duration_seconds": 24,
+    "directory": "scenes/16",
+    "class_name": "Scene16"
+  },
+  {
+    "id": "17",
+    "title": "길이에서 직사각형으로",
+    "start": 271,
+    "duration_seconds": 12,
+    "directory": "scenes/17",
+    "class_name": "Scene17"
+  },
+  {
+    "id": "18",
+    "title": "루트 2의 반복적 분할",
+    "start": 283,
+    "duration_seconds": 19,
+    "directory": "scenes/18",
+    "class_name": "Scene18"
+  },
+  {
+    "id": "19",
+    "title": "루트 3의 분할 구조",
+    "start": 302,
+    "duration_seconds": 7,
+    "directory": "scenes/19",
+    "class_name": "Scene19"
+  },
+  {
+    "id": "20",
+    "title": "황금비의 자기유사성",
+    "start": 309,
+    "duration_seconds": 13,
+    "directory": "scenes/20",
+    "class_name": "Scene20"
+  },
+  {
+    "id": "21",
+    "title": "기하학적 분할에서 연분수로",
+    "start": 322,
+    "duration_seconds": 16,
+    "directory": "scenes/21",
+    "class_name": "Scene21"
+  },
+  {
+    "id": "22",
+    "title": "공간 분할을 연산으로 표현하기",
+    "start": 338,
+    "duration_seconds": 13,
+    "directory": "scenes/22",
+    "class_name": "Scene22"
+  },
+  {
+    "id": "23",
+    "title": "이차 무리수로의 일반화",
+    "start": 351,
+    "duration_seconds": 15,
+    "directory": "scenes/23",
+    "class_name": "Scene23"
+  },
+  {
+    "id": "24",
+    "title": "황금비의 반복 연산",
+    "start": 366,
+    "duration_seconds": 11,
+    "directory": "scenes/24",
+    "class_name": "Scene24"
+  },
+  {
+    "id": "25",
+    "title": "진동하며 수렴하는 오차",
+    "start": 377,
+    "duration_seconds": 12,
+    "directory": "scenes/25",
+    "class_name": "Scene25"
+  },
+  {
+    "id": "26",
+    "title": "루트 2의 반복 연산",
+    "start": 389,
+    "duration_seconds": 9,
+    "directory": "scenes/26",
+    "class_name": "Scene26"
+  },
+  {
+    "id": "27",
+    "title": "자릿수와 반복 깊이",
+    "start": 398,
+    "duration_seconds": 21,
+    "directory": "scenes/27",
+    "class_name": "Scene27"
+  },
+  {
+    "id": "28",
+    "title": "실제 문제로의 전환",
+    "start": 419,
+    "duration_seconds": 6,
+    "directory": "scenes/28",
+    "class_name": "Scene28"
+  },
+  {
+    "id": "29",
+    "title": "두 종류의 물질과 치환 규칙",
+    "start": 425,
+    "duration_seconds": 12,
+    "directory": "scenes/29",
+    "class_name": "Scene29"
+  },
+  {
+    "id": "30",
+    "title": "피보나치 배열의 생성",
+    "start": 437,
+    "duration_seconds": 9,
+    "directory": "scenes/30",
+    "class_name": "Scene30"
+  },
+  {
+    "id": "31",
+    "title": "동일한 연산의 재발견",
+    "start": 446,
+    "duration_seconds": 16,
+    "directory": "scenes/31",
+    "class_name": "Scene31"
+  },
+  {
+    "id": "32",
+    "title": "준결정과 비주기적 질서",
+    "start": 462,
+    "duration_seconds": 14,
+    "directory": "scenes/32",
+    "class_name": "Scene32"
+  },
+  {
+    "id": "33",
+    "title": "같은 비율, 다른 공간적 구조",
+    "start": 476,
+    "duration_seconds": 20,
+    "directory": "scenes/33",
+    "class_name": "Scene33"
+  },
+  {
+    "id": "34",
+    "title": "주기적 근사 구조",
+    "start": 496,
+    "duration_seconds": 7,
+    "directory": "scenes/34",
+    "class_name": "Scene34"
+  },
+  {
+    "id": "35",
+    "title": "광학적 다층 구조",
+    "start": 503,
+    "duration_seconds": 14,
+    "directory": "scenes/35",
+    "class_name": "Scene35"
+  },
+  {
+    "id": "36",
+    "title": "배열에 내재된 재귀적 구조",
+    "start": 517,
+    "duration_seconds": 7,
+    "directory": "scenes/36",
+    "class_name": "Scene36"
+  },
+  {
+    "id": "37",
+    "title": "구조를 활용한 행렬 연산의 최적화",
+    "start": 524,
+    "duration_seconds": 17,
+    "directory": "scenes/37",
+    "class_name": "Scene37"
+  },
+  {
+    "id": "38",
+    "title": "문제에 따라 달라지는 근사의 기준",
+    "start": 541,
+    "duration_seconds": 21,
+    "directory": "scenes/38",
+    "class_name": "Scene38"
+  },
+  {
+    "id": "39",
+    "title": "근사의 각 단계가 가지는 의미",
+    "start": 562,
+    "duration_seconds": 8,
+    "directory": "scenes/39",
+    "class_name": "Scene39"
+  },
+  {
+    "id": "40",
+    "title": "AI 컴퓨팅으로 다시 돌아오기",
+    "start": 570,
+    "duration_seconds": 12,
+    "directory": "scenes/40",
+    "class_name": "Scene40"
+  },
+  {
+    "id": "41",
+    "title": "엔딩",
+    "start": 582,
+    "duration_seconds": 9,
+    "directory": "scenes/41",
+    "class_name": "Scene41"
+  }
+]

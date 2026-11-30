@@ -1,0 +1,34 @@
+{
+  "scene": 16,
+  "start": 247,
+  "end": 271,
+  "events": [
+    {
+      "start": 247.0,
+      "end": 253.0,
+      "explanation": "정사각형·정삼각형·정오각형을 구성"
+    },
+    {
+      "start": 253.0,
+      "end": 257.0,
+      "explanation": "길이 1인 두 변에서 √2 대각선 생성"
+    },
+    {
+      "start": 257.0,
+      "end": 262.0,
+      "explanation": "한 변 2인 정삼각형의 √3 높이"
+    },
+    {
+      "start": 262.0,
+      "end": 266.0,
+      "explanation": "정오각형의 대각선과 변의 비율 φ"
+    },
+    {
+      "start": 266.0,
+      "end": 271.0,
+      "explanation": "기하학적 길이를 비순환 소수로 표현"
+    }
+  ],
+  "animated_seconds": 24.0,
+  "duration": 24
+}

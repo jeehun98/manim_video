@@ -1,0 +1,49 @@
+{
+  "scene": 31,
+  "start": 446,
+  "end": 462,
+  "events": [
+    {
+      "start": 446.0,
+      "end": 449.0,
+      "explanation": "치환 규칙을 A·B 개수의 갱신식으로 번역"
+    },
+    {
+      "start": 449.0,
+      "end": 452.0,
+      "explanation": "두 물질의 개수 비율을 r로 정의"
+    },
+    {
+      "start": 452.0,
+      "end": 454.0,
+      "explanation": "다음 단계 개수식을 나누어 비율을 계산"
+    },
+    {
+      "start": 454.0,
+      "end": 456.0,
+      "explanation": "역수에 1을 더하는 동일한 함수로 정리"
+    },
+    {
+      "start": 456.0,
+      "end": 457.0,
+      "explanation": "변수 이름을 비교할 자리를 확보"
+    },
+    {
+      "start": 457.0,
+      "end": 459.0,
+      "explanation": "앞에서 사용한 황금비 근사 함수를 재등장"
+    },
+    {
+      "start": 459.0,
+      "end": 460.5,
+      "explanation": "두 식의 구조를 나란히 정렬"
+    },
+    {
+      "start": 460.5,
+      "end": 462.0,
+      "explanation": "수의 근사와 구조 생성이 같은 연산임을 결론"
+    }
+  ],
+  "animated_seconds": 16.0,
+  "duration": 16
+}

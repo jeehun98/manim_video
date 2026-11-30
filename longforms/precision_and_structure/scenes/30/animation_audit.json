@@ -1,0 +1,39 @@
+{
+  "scene": 30,
+  "start": 437,
+  "end": 446,
+  "events": [
+    {
+      "start": 437.0,
+      "end": 438.4,
+      "explanation": "G0 각 기호를 치환해 G1 생성·개수 집계"
+    },
+    {
+      "start": 438.4,
+      "end": 440.0,
+      "explanation": "G1 각 기호를 치환해 G2 생성·개수 집계"
+    },
+    {
+      "start": 440.0,
+      "end": 441.6,
+      "explanation": "G2 각 기호를 치환해 G3 생성·개수 집계"
+    },
+    {
+      "start": 441.6,
+      "end": 443.2,
+      "explanation": "G3 각 기호를 치환해 G4 생성·개수 집계"
+    },
+    {
+      "start": 443.2,
+      "end": 445.0,
+      "explanation": "G4 각 기호를 치환해 G5 생성·개수 집계"
+    },
+    {
+      "start": 445.0,
+      "end": 446.0,
+      "explanation": "집계 결과를 Fibonacci 수열로 연결"
+    }
+  ],
+  "animated_seconds": 9.0,
+  "duration": 9
+}

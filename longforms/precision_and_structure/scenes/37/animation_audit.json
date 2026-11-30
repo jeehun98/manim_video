@@ -1,0 +1,49 @@
+{
+  "scene": 37,
+  "start": 524,
+  "end": 541,
+  "events": [
+    {
+      "start": 524.0,
+      "end": 528.0,
+      "explanation": "8개 층의 순서 있는 직접 행렬 곱"
+    },
+    {
+      "start": 528.0,
+      "end": 530.0,
+      "explanation": "이미 계산한 두 부분 배열의 전체 전달행렬을 재사용"
+    },
+    {
+      "start": 530.0,
+      "end": 532.0,
+      "explanation": "빛의 진행 관례에 맞춰 M₂M₃ 한 번으로 합성"
+    },
+    {
+      "start": 532.0,
+      "end": 532.3,
+      "explanation": "다음 설명 대상으로 전환"
+    },
+    {
+      "start": 532.3,
+      "end": 535.0,
+      "explanation": "깊이 10에서 실제 필요한 곱셈 수 143 대 10으로 비교"
+    },
+    {
+      "start": 535.0,
+      "end": 537.0,
+      "explanation": "세대별 결과 재사용 시 전체 전달행렬 계산량의 차이"
+    },
+    {
+      "start": 537.0,
+      "end": 537.3,
+      "explanation": "다음 설명 대상으로 전환"
+    },
+    {
+      "start": 537.3,
+      "end": 541.0,
+      "explanation": "수의 반복 구조가 배열을 거쳐 실제 계산 재사용으로 연결"
+    }
+  ],
+  "animated_seconds": 17.0,
+  "duration": 17
+}

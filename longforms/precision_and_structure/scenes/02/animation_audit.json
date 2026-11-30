@@ -1,0 +1,49 @@
+{
+  "scene": 2,
+  "start": 14,
+  "end": 38,
+  "events": [
+    {
+      "start": 14.0,
+      "end": 19.0,
+      "explanation": "FP32를 부호·지수·가수 bit로 분해"
+    },
+    {
+      "start": 19.0,
+      "end": 23.0,
+      "explanation": "더 짧은 bit 표현을 같은 크기로 비교"
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "explanation": "32 bit 저장 단위를 선택"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "explanation": "4 bit 표현으로 저장량 감소 추적"
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "explanation": "수치 오차와 모델 결과의 기준 분리"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "explanation": "성능 결과 비교의 기준선 구성"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "explanation": "낮음·동등·높음의 가능한 결과를 비교"
+    },
+    {
+      "start": 35.0,
+      "end": 38.0,
+      "explanation": "특정 조건에 따라 결과가 달라짐"
+    }
+  ],
+  "animated_seconds": 24.0,
+  "duration": 24
+}

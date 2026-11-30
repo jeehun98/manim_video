@@ -1,0 +1,24 @@
+{
+  "scene": 36,
+  "start": 517,
+  "end": 524,
+  "events": [
+    {
+      "start": 517.0,
+      "end": 520.0,
+      "explanation": "앞의 두 세대 전체를 재사용할 부분 구조로 묶음"
+    },
+    {
+      "start": 520.0,
+      "end": 523.0,
+      "explanation": "S₃ 다음에 S₂를 붙여 S₄ 구성"
+    },
+    {
+      "start": 523.0,
+      "end": 524.0,
+      "explanation": "배열 결합을 재귀식으로 기록"
+    }
+  ],
+  "animated_seconds": 7.0,
+  "duration": 7
+}

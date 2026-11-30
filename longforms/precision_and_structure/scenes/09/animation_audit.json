@@ -1,0 +1,29 @@
+{
+  "scene": 9,
+  "start": 126,
+  "end": 131,
+  "events": [
+    {
+      "start": 126.0,
+      "end": 127.4,
+      "explanation": "허용 오차를 얼마나 작게 만들 것인가"
+    },
+    {
+      "start": 127.4,
+      "end": 128.7,
+      "explanation": "허용 오차를 얼마나 작게 만들 것인가"
+    },
+    {
+      "start": 128.7,
+      "end": 130.0,
+      "explanation": "허용 오차를 얼마나 작게 만들 것인가"
+    },
+    {
+      "start": 130.0,
+      "end": 131.0,
+      "explanation": "수학적 가능성에서 실제 필요로 질문 전환"
+    }
+  ],
+  "animated_seconds": 5.0,
+  "duration": 5
+}

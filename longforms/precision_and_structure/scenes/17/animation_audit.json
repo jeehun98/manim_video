@@ -1,0 +1,24 @@
+{
+  "scene": 17,
+  "start": 271,
+  "end": 283,
+  "events": [
+    {
+      "start": 271.0,
+      "end": 274.0,
+      "explanation": "앞서 얻은 무리수 길이를 가로변으로 사용"
+    },
+    {
+      "start": 274.0,
+      "end": 278.0,
+      "explanation": "높이 1의 직사각형으로 비율을 드러냄"
+    },
+    {
+      "start": 278.0,
+      "end": 283.0,
+      "explanation": "√2 직사각형의 분할에 집중"
+    }
+  ],
+  "animated_seconds": 12.0,
+  "duration": 12
+}

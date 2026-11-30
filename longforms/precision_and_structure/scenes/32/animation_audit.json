@@ -1,0 +1,29 @@
+{
+  "scene": 32,
+  "start": 462,
+  "end": 476,
+  "events": [
+    {
+      "start": 462.0,
+      "end": 465.0,
+      "explanation": "고정된 색상 윤곽과 이동할 두 배열을 겹쳐 비교"
+    },
+    {
+      "start": 465.0,
+      "end": 469.0,
+      "explanation": "같은 두 층 길이만큼 이동: 위는 고정 윤곽과 맞고 아래는 일부 불일치"
+    },
+    {
+      "start": 469.0,
+      "end": 473.0,
+      "explanation": "아래 배열의 대응하지 않는 위치를 표시하고 유한 계산 창 선택"
+    },
+    {
+      "start": 473.0,
+      "end": 476.0,
+      "explanation": "공간 주기와 유한 계산 영역을 구별"
+    }
+  ],
+  "animated_seconds": 14.0,
+  "duration": 14
+}

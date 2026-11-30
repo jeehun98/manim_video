@@ -1,0 +1,29 @@
+{
+  "scene": 5,
+  "start": 64,
+  "end": 74,
+  "events": [
+    {
+      "start": 64.0,
+      "end": 66.0,
+      "explanation": "동일한 π를 위한 두 경로"
+    },
+    {
+      "start": 66.0,
+      "end": 68.0,
+      "explanation": "급수와 회전의 기준을 나란히 연결"
+    },
+    {
+      "start": 68.0,
+      "end": 71.0,
+      "explanation": "추드노프스키의 급수 항 구성"
+    },
+    {
+      "start": 71.0,
+      "end": 74.0,
+      "explanation": "첫 번째 알고리즘에 주의 집중"
+    }
+  ],
+  "animated_seconds": 10.0,
+  "duration": 10
+}

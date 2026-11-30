@@ -1,0 +1,29 @@
+{
+  "scene": 24,
+  "start": 366,
+  "end": 377,
+  "events": [
+    {
+      "start": 366.0,
+      "end": 370.0,
+      "explanation": "자기유사성에서 반복 함수를 추출"
+    },
+    {
+      "start": 370.0,
+      "end": 373.0,
+      "explanation": "초기값 1을 역수와 덧셈 연산에 입력"
+    },
+    {
+      "start": 373.0,
+      "end": 375.0,
+      "explanation": "출력 2를 계산"
+    },
+    {
+      "start": 375.0,
+      "end": 377.0,
+      "explanation": "출력을 다시 입력으로 순환하여 3/2 생성"
+    }
+  ],
+  "animated_seconds": 11.0,
+  "duration": 11
+}
