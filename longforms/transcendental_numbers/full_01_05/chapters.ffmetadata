@@ -1,0 +1,27 @@
+;FFMETADATA1
+title=대부분의 실수는 방정식으로 표현할 수 없다 | 초월수
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=5900
+title=1장 · 다항식으로 수를 표현한다는 것
+[CHAPTER]
+TIMEBASE=1/30
+START=5900
+END=13954
+title=2장 · 대부분의 실수는 왜 초월수일까?
+[CHAPTER]
+TIMEBASE=1/30
+START=13954
+END=19512
+title=3장 · 너무 정확하게 근사할 수 있는 수
+[CHAPTER]
+TIMEBASE=1/30
+START=19512
+END=24619
+title=4장 · 원주율은 왜 초월수일까?
+[CHAPTER]
+TIMEBASE=1/30
+START=24619
+END=31337
+title=5장 · 하나의 수가 무한한 차원을 만들어 낸다?

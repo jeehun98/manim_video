@@ -1,0 +1,253 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_full_01_05_longform.mp4",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "다항식으로 수를 표현한다는 것",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_01_196s.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\초월_1.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_01_voiced.mp4",
+      "source_video_duration": 196.0,
+      "source_audio_duration": 196.650862,
+      "frames": 5900,
+      "duration": 196.66666666666666,
+      "hold_seconds": 0.6666666666666572,
+      "sha256": "d85afd6397ef3aa52745701947d303ddddd757cc80b66133f0cdbc53fd902d44",
+      "start_seconds": 0.0
+    },
+    {
+      "number": 2,
+      "title": "대부분의 실수는 왜 초월수일까?",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_02_268s.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\초월_2.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_02_voiced.mp4",
+      "source_video_duration": 268.0,
+      "source_audio_duration": 268.451043,
+      "frames": 8054,
+      "duration": 268.46666666666664,
+      "hold_seconds": 0.46666666666664014,
+      "sha256": "cce31ec952be9f6f9e0b6d574e3bbd751b224d3cfbd8b8359c82b7fcf537aa85",
+      "start_seconds": 196.66666666666666
+    },
+    {
+      "number": 3,
+      "title": "너무 정확하게 근사할 수 있는 수",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_03_185s.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\초월_3.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_03_voiced.mp4",
+      "source_video_duration": 185.0,
+      "source_audio_duration": 185.250703,
+      "frames": 5558,
+      "duration": 185.26666666666668,
+      "hold_seconds": 0.26666666666667993,
+      "sha256": "89e718323e76f45f42ac21335f861a8e5ea081d1ac118dd2f00a0b295ab757a1",
+      "start_seconds": 465.1333333333333
+    },
+    {
+      "number": 4,
+      "title": "원주율은 왜 초월수일까?",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_04_170s.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\초월_4.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_04_voiced.mp4",
+      "source_video_duration": 170.0,
+      "source_audio_duration": 170.200658,
+      "frames": 5107,
+      "duration": 170.23333333333332,
+      "hold_seconds": 0.23333333333332007,
+      "sha256": "3b3928f8486cd6d044f4660c500d79809c251f3e0ace15d2f9b3738dfc3da977",
+      "start_seconds": 650.4
+    },
+    {
+      "number": 5,
+      "title": "하나의 수가 무한한 차원을 만들어 낸다?",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_05_223s.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\초월_5.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_chapter_05_voiced.mp4",
+      "source_video_duration": 223.0,
+      "source_audio_duration": 223.900771,
+      "frames": 6718,
+      "duration": 223.93333333333334,
+      "hold_seconds": 0.9333333333333371,
+      "sha256": "cbe74aa1ceb2821e0feb2396d3b1aa465897a61d2cbcdcdf2461316f3815b42b",
+      "start_seconds": 820.6333333333333
+    }
+  ],
+  "duration_seconds": 1044.5666666666666,
+  "video_frames": 31337,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/60000",
+    "start_pts": 1280,
+    "start_time": "0.021333",
+    "duration_ts": 62674000,
+    "duration": "1044.566667",
+    "bit_rate": "500250",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "31337",
+    "extradata_size": 46,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.101 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 1,
+    "channel_layout": "mono",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 50139200,
+    "duration": "1044.566667",
+    "bit_rate": "200545",
+    "nb_frames": "48966",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "decode_check_passed": true,
+  "youtube_chapters": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental_numbers_youtube_chapters.txt",
+  "method": "pair each numbered original; hold last frame; concatenate voiced picture and exact per-part decoded audio samples",
+  "audio_alignment_checks": [
+    {
+      "part": 1,
+      "time": 2,
+      "correlation": 0.9999880356454415,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 1,
+      "time": 188.650862,
+      "correlation": 0.9999818015357558,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 2,
+      "time": 2,
+      "correlation": 0.9809039775262552,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 2,
+      "time": 260.451043,
+      "correlation": 0.9791158103034363,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 3,
+      "time": 2,
+      "correlation": 0.9760093032115856,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 3,
+      "time": 177.250703,
+      "correlation": 0.9829016779515416,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 4,
+      "time": 2,
+      "correlation": 0.9999793782410498,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 4,
+      "time": 162.200658,
+      "correlation": 0.9999844728234838,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 5,
+      "time": 2,
+      "correlation": 0.9791937712265021,
+      "lag_ms": 0.0
+    },
+    {
+      "part": 5,
+      "time": 215.900771,
+      "correlation": 0.9749274711491382,
+      "lag_ms": 0.0
+    }
+  ]
+}

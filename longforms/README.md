@@ -1,5 +1,17 @@
 # 롱폼 제작 규격
 
+- [초월수 1–5편 음성 포함 통합 롱폼](transcendental_numbers/full_01_05/README.md): 각 편과 `초월_1~5.mp3`를 먼저 결합 후 연결. 1080p30·음성·MP4 챕터·유튜브 구간 캡션. `py -3.12 longforms/transcendental_numbers/full_01_05/build.py`.
+
+- [초월수 — 5장, 하나의 수가 무한한 차원을 만들어 낸다?](transcendental_numbers/chapter_05/README.md): 확정 34문장·223초·12씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/transcendental_numbers/chapter_05/build.py`.
+
+- [초월수 — 4장, 원주율은 왜 초월수일까?](transcendental_numbers/chapter_04/README.md): 확정 29문장·170초·9씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/transcendental_numbers/chapter_04/build.py`.
+
+- [초월수 — 3장, 너무 정확하게 근사할 수 있는 수](transcendental_numbers/chapter_03/README.md): 확정 31문장·185초·9씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/transcendental_numbers/chapter_03/build.py`.
+
+- [초월수 — 2장, 대부분의 실수는 왜 초월수일까?](transcendental_numbers/chapter_02/README.md): 확정 46문장·268초·12씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/transcendental_numbers/chapter_02/build.py`.
+
+- [초월수 — 도입과 1장](transcendental_numbers/chapter_01/README.md): 확정 196초·15씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/transcendental_numbers/chapter_01/build.py`.
+
 - [더 정확한 수가 더 좋은 수일까? — 정밀도와 수학적 구조](precision_and_structure/README.md): 확정 87문장·591초, 41개 독립 씬, 16:9 1080p30, 무음·전체 내레이션 자막. `py -3.12 longforms/precision_and_structure/build.py` 후 `py -3.12 longforms/precision_and_structure/add_narration_captions.py`.
 
 - [미분에서 시작하는 최적화의 기하학 — 라그랑주 승수법](lagrange_optimization/README.md): 사용자 확정 426초, 19개 독립 씬, 16:9 1080p30, 무음·전체 자막. `py -3.12 longforms/lagrange_optimization/build.py`.

@@ -1,0 +1,10 @@
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/exports/transcendental_numbers_chapter_01_voiced.mp4'
+duration 196.666666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/exports/transcendental_numbers_chapter_02_voiced.mp4'
+duration 268.466666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/exports/transcendental_numbers_chapter_03_voiced.mp4'
+duration 185.266666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/exports/transcendental_numbers_chapter_04_voiced.mp4'
+duration 170.233333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/exports/transcendental_numbers_chapter_05_voiced.mp4'
+duration 223.933333333333

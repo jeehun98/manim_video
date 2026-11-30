@@ -1,5 +1,7 @@
 # Manim 교육 영상 프로젝트
 
+- [Euler 공식과 원주율의 초월성 — 세로 쇼츠](episodes/transcendental01_euler_pi/README.md): 확정 30문장·173초, 12개 독립 씬, 1080×1920 30fps, 무음·전체 자막. `py -3.12 scripts/render.py transcendental01`.
+
 - [더 정확한 수가 더 좋은 수일까? — 정밀도와 수학적 구조](longforms/precision_and_structure/README.md): 사용자 확정 87문장·591초, 41개 독립 씬, 16:9 1080p30, 무음·전체 내레이션 자막. `py -3.12 longforms/precision_and_structure/build.py` 후 `py -3.12 longforms/precision_and_structure/add_narration_captions.py`.
 
 - 슈뢰딩거 방정식의 수학적 연결 지도: [제작 기준](episodes/schrodmap01_mathematical_world/brief.md), [대본](episodes/schrodmap01_mathematical_world/narration.md), [Manim 소스](episodes/schrodmap01_mathematical_world/scene.py). 사용자 지정 178초, 세로형 1080×1920 30fps, 좌상단 지도 상시 유지, 무음. `python scripts/render.py schrodmap01`.

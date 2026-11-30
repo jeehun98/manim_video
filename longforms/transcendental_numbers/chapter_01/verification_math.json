@@ -1,0 +1,8 @@
+{
+  "quartic_identity": true,
+  "quintic_irreducible": true,
+  "quintic_unique_real_root": true,
+  "quintic_galois_group_order": 120,
+  "quintic_galois_group_solvable": false,
+  "user_sentence_end_times_preserved": true
+}

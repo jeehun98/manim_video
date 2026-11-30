@@ -1,0 +1,39 @@
+id: transcendental_numbers_chapter_03
+video: {width: 1920, height: 1080, fps: 30}
+scenes:
+  - id: '01'
+    directory: scenes/01
+    class: Transcendental01
+    duration_seconds: 20
+  - id: '02'
+    directory: scenes/02
+    class: Transcendental02
+    duration_seconds: 21
+  - id: '03'
+    directory: scenes/03
+    class: Transcendental03
+    duration_seconds: 18
+  - id: '04'
+    directory: scenes/04
+    class: Transcendental04
+    duration_seconds: 23
+  - id: '05'
+    directory: scenes/05
+    class: Transcendental05
+    duration_seconds: 22
+  - id: '06'
+    directory: scenes/06
+    class: Transcendental06
+    duration_seconds: 28
+  - id: '07'
+    directory: scenes/07
+    class: Transcendental07
+    duration_seconds: 15
+  - id: '08'
+    directory: scenes/08
+    class: Transcendental08
+    duration_seconds: 20
+  - id: '09'
+    directory: scenes/09
+    class: Transcendental09
+    duration_seconds: 18

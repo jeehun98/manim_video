@@ -1,0 +1,156 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\transcendental01_euler_pi_173s.mp4",
+  "silent": true,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 2657280,
+    "duration": "173.000000",
+    "bit_rate": "235326",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "5190",
+    "extradata_size": 47,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "sha256": "c3403a0a32eed25ca5a678b02afa47558c34bd568a3558ffb4a008cfb928f4d6",
+      "frames": "360"
+    },
+    {
+      "id": 2,
+      "sha256": "77491a00acd497755a14ec8f8dc32b1909def933763c186bd6a460c24fdcc018",
+      "frames": "510"
+    },
+    {
+      "id": 3,
+      "sha256": "2ec161b85750cf83cc162ddf9f0ad637b29df5a8245c9899fa1c525be8b21581",
+      "frames": "600"
+    },
+    {
+      "id": 4,
+      "sha256": "cc1cddb7d78d689d625fa689a2639998070d8a2a7e369b0128e3794fac7ce184",
+      "frames": "300"
+    },
+    {
+      "id": 5,
+      "sha256": "7484d9481dcd36c77efc3923d9bcd3707b289e4de57a244fefc394065cac44e9",
+      "frames": "630"
+    },
+    {
+      "id": 6,
+      "sha256": "59f7dc21c60b2a88424d47f48108621136e1af8c2c59f2fc4487d7d34f88c711",
+      "frames": "330"
+    },
+    {
+      "id": 7,
+      "sha256": "9596290779ea6e5f9695040852374bc5c36b32f15accef365736f0a43ebe418e",
+      "frames": "420"
+    },
+    {
+      "id": 8,
+      "sha256": "c91375d21b9c24696c68fac5398ecf20ca76817ad5d8f6074e894fa88ee92a7a",
+      "frames": "210"
+    },
+    {
+      "id": 9,
+      "sha256": "2452add2a3577549137fc2ee4f27f545ca5fa37a76cd41cc70b9ad673ad08843",
+      "frames": "390"
+    },
+    {
+      "id": 10,
+      "sha256": "64fc1fb2c589ae679a9168c9baa8fc01f32fe4ebfee9efe8dac2fcfc0e42fc8a",
+      "frames": "240"
+    },
+    {
+      "id": 11,
+      "sha256": "6eccfe134dbf9bd2c9d4d2efc26b49be66b87c8b983bca3c6d08742a14f7e9c3",
+      "frames": "660"
+    },
+    {
+      "id": 12,
+      "sha256": "56e1d1c324f68ce644690aaae32a28b1ea22b19548b180d4a979bcc71df035b1",
+      "frames": "540"
+    }
+  ],
+  "sentence_ends": [
+    6,
+    12,
+    14,
+    21,
+    29,
+    35,
+    40,
+    47,
+    49,
+    56,
+    59,
+    62,
+    68,
+    74,
+    80,
+    83,
+    87,
+    91,
+    98,
+    105,
+    112,
+    117,
+    125,
+    131,
+    133,
+    139,
+    149,
+    155,
+    161,
+    173
+  ]
+}
