@@ -1,0 +1,128 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_01_long.mp4",
+  "duration": 85,
+  "frames": 5100,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 15,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "5f1462b14ad13ced3a5b98411a68cbaff0c8291048b6d328af33cab602d41d9f",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 240,
+      "caption_width": 12.358789100000001,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 2,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.32973281537752097,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 3,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.29125170451953686,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 4,
+      "frames_checked": 240,
+      "caption_width": 9.1164063,
+      "caption_height": 0.3449219000000001,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 5,
+      "frames_checked": 180,
+      "caption_width": 10.3166016,
+      "caption_height": 0.34023439999999994,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 6,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2934033614923459,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 7,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.29626147484029985,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 8,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.740003707881228,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 9,
+      "frames_checked": 180,
+      "caption_width": 10.366601600000001,
+      "caption_height": 0.34335939999999976,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 10,
+      "frames_checked": 420,
+      "caption_width": 13.700000000000001,
+      "caption_height": 0.2733452267291909,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 11,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.2921247156515445,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 12,
+      "frames_checked": 300,
+      "caption_width": 13.7,
+      "caption_height": 0.314623528336643,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 13,
+      "frames_checked": 300,
+      "caption_width": 13.7,
+      "caption_height": 0.32513645152483583,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 14,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7324831041293764,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 15,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.7505122560443338,
+      "duration": 6.9999999999999805
+    }
+  ],
+  "visual_review": [
+    "same record objects sorted by residue",
+    "2x2 area groups and two odd-square strips",
+    "aligned circle, triangle and side squares",
+    "long caption with observation/proof distinction",
+    "single highlighted complex point; no conjugate"
+  ],
+  "clip_reuse": "12 unchanged scene implementations compared before reuse; corrected shot 10 and unfinished 14/15 rendered and verified"
+}

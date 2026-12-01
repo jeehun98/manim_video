@@ -1,0 +1,26 @@
+{
+  "prime_circle_counts": {
+    "2": 4,
+    "3": 0,
+    "5": 8,
+    "7": 0,
+    "11": 0,
+    "13": 8,
+    "17": 8,
+    "19": 0,
+    "23": 0,
+    "29": 8
+  },
+  "square_residues": [
+    0,
+    1
+  ],
+  "sum_residues": [
+    0,
+    1,
+    2
+  ],
+  "sentence_endpoints": "exact user values",
+  "unproved_in_this_chapter": "existence and uniqueness for all primes congruent to 1 mod 4",
+  "status": "passed"
+}

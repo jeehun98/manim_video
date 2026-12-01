@@ -1,0 +1,11 @@
+{
+  "basis_gram_matrices": "passed",
+  "ideal_index": 2,
+  "Q1_represents_7": false,
+  "Q2_at_1_1": 7,
+  "discriminants": [
+    -20,
+    -20
+  ],
+  "status": "passed"
+}

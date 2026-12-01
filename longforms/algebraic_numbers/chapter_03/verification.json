@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "layout_objects": 159,
+  "caption_sentences": 31,
+  "exact_ideal_products": true,
+  "norm_multiplicativity": true,
+  "cyclotomic_factorization": true,
+  "ideal_indices": [
+    2,
+    3,
+    3
+  ],
+  "duration": 179,
+  "fps": 60,
+  "sources": [
+    "https://www.jmilne.org/math/CourseNotes/ANT.pdf",
+    "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat%27s_last_theorem/"
+  ]
+}

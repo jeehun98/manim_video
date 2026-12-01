@@ -1,0 +1,36 @@
+{
+  "exact_transcript_and_endpoints": "passed",
+  "division": {
+    "z": [
+      7,
+      5
+    ],
+    "w": [
+      3,
+      1
+    ],
+    "quotient": [
+      "13/5",
+      "4/5"
+    ],
+    "chosen_q": [
+      3,
+      1
+    ],
+    "r": [
+      -1,
+      -1
+    ],
+    "squared_error": "1/5",
+    "norms": [
+      74,
+      10,
+      2,
+      0
+    ]
+  },
+  "wilson_half_factorial": "verified for all primes below 500 congruent to 1 mod 4; general derivation shown in scene 16",
+  "orbit_count": 8,
+  "reference": "https://kconrad.math.uconn.edu/blurbs/ugradnumthy/Zinotes.pdf",
+  "status": "passed"
+}

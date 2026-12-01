@@ -1,0 +1,26 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\algebraic_numbers_chapter_03_short.mp4",
+  "duration": 179,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 10740,
+  "audio": false,
+  "captions": 31,
+  "full_decode": "passed in build.py",
+  "original_narration_and_end_times": "unchanged",
+  "visual_checks": [
+    "roots and factors",
+    "norm 2 and 3 circles",
+    "lattice index and ideal square",
+    "longest caption at 156-166s",
+    "opening, norm geometry, ideal generators, final transition"
+  ],
+  "source_sha256": {
+    "longforms\\algebraic_numbers\\chapter_03\\scene.py": "eb5fbba6ab48e6bfb56ef1f45707f740222f1ed588c78ca99402ebd720e0fa14",
+    "longforms\\algebraic_numbers\\chapter_03\\timing.json": "eda14cbf34282173e6bb3d9c6f211de4d0e1e3efac662fc6eece9af451cc1bfd",
+    "longforms\\algebraic_numbers\\chapter_03\\build.py": "b7b8d35a20b512d145c4dc132f3279788c335e3ad1fafbab4996b553adb1fba3",
+    "longforms\\algebraic_numbers\\chapter_01\\scene.py": "65ac9f2cfdc09b5f54be93bd1587659082fbfb5de2d04a68b5a3521058f31829"
+  },
+  "output_sha256": "a427dbe0096fae986ddd81e7133d30eda625c715de0cc091c4f0280534810848"
+}

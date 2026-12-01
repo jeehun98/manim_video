@@ -1,0 +1,222 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_02_long.mp4",
+  "duration": 162,
+  "frames": 9720,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 28,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "59360dd52cba0900fd6bf7a2528ff6c6f14c125a04477b67ae583ee3d54faba0",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 180,
+      "caption_width": 8.62382815,
+      "caption_height": 0.3435547000000003,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 2,
+      "frames_checked": 300,
+      "caption_width": 11.826562500000001,
+      "caption_height": 0.34023439999999994,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 3,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.32578777411707627,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 4,
+      "frames_checked": 240,
+      "caption_width": 11.9166016,
+      "caption_height": 0.3449219000000001,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 5,
+      "frames_checked": 300,
+      "caption_width": 11.736328150000002,
+      "caption_height": 0.3449219000000001,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 6,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.27769528493868023,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 7,
+      "frames_checked": 300,
+      "caption_width": 13.37460935,
+      "caption_height": 0.3457031500000003,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 8,
+      "frames_checked": 300,
+      "caption_width": 12.88632815,
+      "caption_height": 0.34023439999999994,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 9,
+      "frames_checked": 540,
+      "caption_width": 13.7,
+      "caption_height": 0.7403902507064979,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 10,
+      "frames_checked": 300,
+      "caption_width": 13.216601600000002,
+      "caption_height": 0.34199219999999997,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 11,
+      "frames_checked": 540,
+      "caption_width": 13.7,
+      "caption_height": 0.7227110816422337,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 12,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.25413445807993007,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 13,
+      "frames_checked": 180,
+      "caption_width": 8.616601600000001,
+      "caption_height": 0.3404296999999996,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 14,
+      "frames_checked": 180,
+      "caption_width": 7.7587891,
+      "caption_height": 0.34023439999999994,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 15,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.3219772908783991,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 16,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.7492965391487809,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 17,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.3000148679286134,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 18,
+      "frames_checked": 300,
+      "caption_width": 13.264257850000002,
+      "caption_height": 0.35644534999999955,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 19,
+      "frames_checked": 480,
+      "caption_width": 13.700000000000001,
+      "caption_height": 0.7425659127954414,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 20,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.3155630411066781,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 21,
+      "frames_checked": 240,
+      "caption_width": 10.13632815,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 22,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7352133819679283,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 23,
+      "frames_checked": 300,
+      "caption_width": 13.7,
+      "caption_height": 0.33287577707106575,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 24,
+      "frames_checked": 600,
+      "caption_width": 13.7,
+      "caption_height": 0.7279655122882924,
+      "duration": 10.000000000000076
+    },
+    {
+      "scene": 25,
+      "frames_checked": 240,
+      "caption_width": 11.516601600000001,
+      "caption_height": 0.3449219000000001,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 26,
+      "frames_checked": 540,
+      "caption_width": 13.699999999999998,
+      "caption_height": 0.7399534453863827,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 27,
+      "frames_checked": 300,
+      "caption_width": 13.7,
+      "caption_height": 0.3041071398827624,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 28,
+      "frames_checked": 240,
+      "caption_width": 12.324609350000001,
+      "caption_height": 0.3457031500000003,
+      "duration": 3.9999999999999907
+    }
+  ],
+  "visual_review": [
+    "complex multiplication by conjugation and scaling",
+    "closest lattice point and maximum squared error",
+    "remainder norm circles",
+    "Wilson half-factorial derivation",
+    "irreducibility assumption and contradiction",
+    "two factor norms equal p",
+    "unit and conjugate orbits with eight distinct points",
+    "final generalization to d"
+  ],
+  "clip_reuse": "27 unchanged final scene implementations reused after correcting only the TeX spacing in scene 28"
+}

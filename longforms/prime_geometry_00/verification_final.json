@@ -1,0 +1,114 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_00_long.mp4",
+  "duration": 98,
+  "frames": 5880,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 13,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "b17e3ed2498b183d730f08d822da8b200457c8df44823405b9090d79e211a8f9",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 300,
+      "caption_width": 13.7,
+      "caption_height": 0.3160302582190555,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 2,
+      "frames_checked": 600,
+      "caption_width": 13.7,
+      "caption_height": 0.7416994262526488,
+      "duration": 10.000000000000076
+    },
+    {
+      "scene": 3,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7138213839538188,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 4,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7286182417558011,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 5,
+      "frames_checked": 240,
+      "caption_width": 10.016601600000001,
+      "caption_height": 0.3429687499999998,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 6,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7486927964064405,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 7,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2899141784807986,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 8,
+      "frames_checked": 540,
+      "caption_width": 13.7,
+      "caption_height": 0.7324647103994293,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 9,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7337492016637706,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 10,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2961421757072191,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 11,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.737224827936779,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 12,
+      "frames_checked": 540,
+      "caption_width": 13.7,
+      "caption_height": 0.74019386153229,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 13,
+      "frames_checked": 540,
+      "caption_width": 13.700000000000001,
+      "caption_height": 0.7341810910758317,
+      "duration": 9.000000000000027
+    }
+  ],
+  "visual_review": [
+    "coefficient coordinate to complex plane",
+    "partial ideal lattice generation",
+    "norm normalization and prime 7",
+    "plane-cylinder-torus intermediate states",
+    "lattice and complex structure comparison",
+    "ending transition"
+  ]
+}

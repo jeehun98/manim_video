@@ -1,0 +1,171 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_04_long.mp4",
+  "duration": 112,
+  "frames": 6720,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 20,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "769f3af287a71ff4b2b88c99992c84381f91e90ff64a85557cec9556b1d06641",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 180,
+      "caption_width": 9.973828150000001,
+      "caption_height": 0.34023439999999994,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 2,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7381037623276958,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 3,
+      "frames_checked": 300,
+      "caption_width": 12.866406300000001,
+      "caption_height": 0.3457031500000003,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 4,
+      "frames_checked": 240,
+      "caption_width": 11.016601600000001,
+      "caption_height": 0.3457031500000003,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 5,
+      "frames_checked": 240,
+      "caption_width": 12.08632815,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 6,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7394628721075849,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 7,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.7474042583588294,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 8,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.3190814812931615,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 9,
+      "frames_checked": 240,
+      "caption_width": 12.213867200000001,
+      "caption_height": 0.34335939999999976,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 10,
+      "frames_checked": 240,
+      "caption_width": 8.5859375,
+      "caption_height": 0.34335939999999976,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 11,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.7480449582237272,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 12,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.27639767624396505,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 13,
+      "frames_checked": 240,
+      "caption_width": 9.83632815,
+      "caption_height": 0.3457031500000003,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 14,
+      "frames_checked": 240,
+      "caption_width": 10.5326172,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 15,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.28801408386648486,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 16,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.7678123886841015,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 17,
+      "frames_checked": 480,
+      "caption_width": 13.699999999999998,
+      "caption_height": 0.7249320161593222,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 18,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.27656882899930224,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 19,
+      "frames_checked": 300,
+      "caption_width": 12.516601600000001,
+      "caption_height": 0.3611328499999997,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 20,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2698206535423502,
+      "duration": 5.999999999999984
+    }
+  ],
+  "visual_review": {
+    "preview_scenes": [
+      6,
+      11,
+      15,
+      17,
+      20
+    ],
+    "final_scenes": [
+      2,
+      6,
+      19,
+      20
+    ],
+    "result": "equations, longest two-line captions, lower content, transformed lattice and final normalized norm reviewed; no overlaps or frame exits"
+  }
+}

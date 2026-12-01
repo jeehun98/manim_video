@@ -1,0 +1,19 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\algebraic_numbers_chapter_03_short_voiced.mp4",
+  "duration": 179.5,
+  "under_three_minutes": true,
+  "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\페르마,_노름.mp3",
+  "audio_input_duration": 179.500703,
+  "video_adjustment": "Clone final frame for 0.5 seconds; preceding 179 seconds retain original timing",
+  "encoding": "H.264 1080x1920 60fps CRF18; AAC 192kbps",
+  "audio_trim": "No speech cut; MP3 container delay/padding decoded, tail silence padded to 179.5 seconds",
+  "thumbnail": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\algebraic_numbers_chapter_03_thumbnail.png",
+  "thumbnail_tool": "built-in image_gen",
+  "thumbnail_diagram": "Coefficient coordinates (a,b), not metric complex-plane coordinates",
+  "sha256": {
+    "exports\\페르마,_노름.mp3": "4d8c22e51378887232d9116ba178115063f43895d95e2185ca4337b448b441cc",
+    "exports\\algebraic_numbers_chapter_03_short_voiced.mp4": "dca0edd13436d648d678c59887ab43f07e277be91cc4cff851a35885e5643e70",
+    "exports\\algebraic_numbers_chapter_03_thumbnail.png": "917c554e62f9c1389468248c96eb6c04f13de546fd29062b9d8365c703c95c59"
+  },
+  "full_decode": "passed (video and audio)"
+}

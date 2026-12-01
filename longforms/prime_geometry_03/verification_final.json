@@ -1,0 +1,144 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_03_long.mp4",
+  "duration": 107,
+  "frames": 6420,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 17,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "d9b36b39f51eaeff91e9be65c21c771e2ec4b410b82f04c9880967eadcc36b04",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 300,
+      "caption_width": 13.308789100000002,
+      "caption_height": 0.35957035000000026,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 2,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7234186382147372,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 3,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.7362046419643247,
+      "duration": 7.999999999999977
+    },
+    {
+      "scene": 4,
+      "frames_checked": 240,
+      "caption_width": 10.866601600000001,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 5,
+      "frames_checked": 300,
+      "caption_width": 13.58632815,
+      "caption_height": 0.3457031500000003,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 6,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2935074888768918,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 7,
+      "frames_checked": 420,
+      "caption_width": 13.7,
+      "caption_height": 0.7309225639481705,
+      "duration": 6.9999999999999805
+    },
+    {
+      "scene": 8,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.344225880253588,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 9,
+      "frames_checked": 180,
+      "caption_width": 9.8166016,
+      "caption_height": 0.34335939999999976,
+      "duration": 2.9999999999999942
+    },
+    {
+      "scene": 10,
+      "frames_checked": 300,
+      "caption_width": 11.435937500000001,
+      "caption_height": 0.35957035000000026,
+      "duration": 4.999999999999988
+    },
+    {
+      "scene": 11,
+      "frames_checked": 540,
+      "caption_width": 13.7,
+      "caption_height": 0.7489135034527505,
+      "duration": 9.000000000000027
+    },
+    {
+      "scene": 12,
+      "frames_checked": 240,
+      "caption_width": 10.83632815,
+      "caption_height": 0.34023439999999994,
+      "duration": 3.9999999999999907
+    },
+    {
+      "scene": 13,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.30552477863010274,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 14,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2658269664064328,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 15,
+      "frames_checked": 660,
+      "caption_width": 13.7,
+      "caption_height": 0.7243121631444653,
+      "duration": 11.000000000000126
+    },
+    {
+      "scene": 16,
+      "frames_checked": 360,
+      "caption_width": 13.7,
+      "caption_height": 0.2650860931192236,
+      "duration": 5.999999999999984
+    },
+    {
+      "scene": 17,
+      "frames_checked": 480,
+      "caption_width": 13.7,
+      "caption_height": 0.726996638858453,
+      "duration": 7.999999999999977
+    }
+  ],
+  "visual_review": [
+    "squaring tracer and input/output distinction",
+    "mod 7 to mod 13 distribution comparison with old paths cleared",
+    "roles of 3 and 5 exchanged and target reduced modulo 3",
+    "actual Legendre matrix transpose with diagonal excluded",
+    "reduction from modulus 101 to modulus 7",
+    "longest caption in residue-factorization connection",
+    "three final norm curves and complete grey lattices"
+  ],
+  "clip_reuse": "16 unchanged final scene implementations reused; scene 5 rerendered to clear previous-modulus operation paths"
+}

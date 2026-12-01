@@ -1,0 +1,29 @@
+{
+  "duration": 171,
+  "fps": 60,
+  "expected_frames": 10260,
+  "sentence_count": 26,
+  "chapters": {
+    "0": [
+      0,
+      91
+    ],
+    "1": [
+      91,
+      171
+    ]
+  },
+  "timing_continuity": "passed",
+  "lattice_counts": "passed",
+  "normalized_ideal_norm": "passed",
+  "audio": "not supplied; silent",
+  "geometry": "all 26 body groups fit above subtitle band; caption assertions run for every shot",
+  "source_sha256": "1a31e8fd5ce351666b7ebc9e195e1e1d5c6101e809ceb8ca08516ad0fa23687f",
+  "output": "exports/prime_geometry_00_01_long.mp4",
+  "width": 1920,
+  "height": 1080,
+  "actual_frames": 10260,
+  "actual_duration": 171.0,
+  "full_decode": "passed",
+  "visual_review": "longest caption, corrected prime table, ideal lattice, torus, square residues, complex-coordinate ending inspected"
+}

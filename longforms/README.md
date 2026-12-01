@@ -1,3 +1,15 @@
+- [원에서 타원으로, 달라지는 소수의 산술적 성질 · 4장](prime_geometry_04/README.md): 확정 20문장·112초, 16:9 1080p60, 무음·전체 자막. `py -3.12 longforms/prime_geometry_04/build.py --jobs 3`.
+
+- [제곱수의 나머지와 이차 상호법칙 · 3장](prime_geometry_03/README.md): 확정 17문장·107초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_03/build.py --jobs 3`.
+
+- [가우스 정수에서 소수가 분해되는 이유 · 2장](prime_geometry_02/README.md): 확정 28문장·162초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_02/build.py --jobs 3`.
+
+- [소수를 원으로 그려 보면 발견되는 규칙 · 1장](prime_geometry_01/README.md): 사용자 확정 15문장·85초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_01/build.py --jobs 3`.
+
+- [소수에서 발견하는 기하학적 세계 · 수정 0장](prime_geometry_00/README.md): 새 확정 13문장·98초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_00/build.py --jobs 3`.
+
+- [소수에서 발견하는 기하학적 세계 · 0–1장](prime_geometry_00_01/README.md): 사용자 제공 26문장·171초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_00_01/build.py --jobs 3`.
+
 # 롱폼 제작 규격
 
 - [초월수 1–5편 음성 포함 통합 롱폼](transcendental_numbers/full_01_05/README.md): 각 편과 `초월_1~5.mp3`를 먼저 결합 후 연결. 1080p30·음성·MP4 챕터·유튜브 구간 캡션. `py -3.12 longforms/transcendental_numbers/full_01_05/build.py`.
