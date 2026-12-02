@@ -1,0 +1,14 @@
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_01.mp4'
+duration 107.066666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_02.mp4'
+duration 128.866666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_03.mp4'
+duration 164.066666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_04.mp4'
+duration 164.866666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_05.mp4'
+duration 210.016666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_06.mp4'
+duration 226.866666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/prime_geometry_full_01_07/picture_07.mp4'
+duration 160.616666666667

@@ -1,0 +1,37 @@
+;FFMETADATA1
+title=소수는 언제 분해될까? — 가우스 정수에서 이데알과 복소 원환면까지
+[CHAPTER]
+TIMEBASE=1/60
+START=0
+END=6424
+title=수 체계의 확장과 산술적 구조
+[CHAPTER]
+TIMEBASE=1/60
+START=6424
+END=14156
+title=가우스 정수와 노름
+[CHAPTER]
+TIMEBASE=1/60
+START=14156
+END=24000
+title=소수의 분해와 이차 잉여
+[CHAPTER]
+TIMEBASE=1/60
+START=24000
+END=33892
+title=수 체계의 확장과 유일분해의 실패
+[CHAPTER]
+TIMEBASE=1/60
+START=33892
+END=46493
+title=이데알과 유일분해의 복원
+[CHAPTER]
+TIMEBASE=1/60
+START=46493
+END=60105
+title=동치 관계와 불변량
+[CHAPTER]
+TIMEBASE=1/60
+START=60105
+END=69742
+title=복소 원환면

@@ -1,0 +1,147 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_07_v2_long.mp4",
+  "duration": 160,
+  "frames": 9600,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 25,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "f9ed560e4b0fc197a440f4def6ec2fedb636d9c59df7a16abfa403d90bba60fb",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 1200,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 20.000000000000146,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 720,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 12.000000000000176,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 240,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 3.9999999999999907,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 1320,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 22.000000000000032,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 1200,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 20.000000000000146,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 12,
+      "frames_checked": 420,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 6.9999999999999805,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 13,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    }
+  ],
+  "display_chapter": 7,
+  "narrative_chapter": 7,
+  "visual_review": {
+    "preview_scenes": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "final_scenes": [
+      1,
+      4,
+      6,
+      7,
+      10,
+      13
+    ],
+    "result": "passed; boundary colors preserved through gluing; equal torus exteriors; separate coordinate diagrams; final wireframe opacity corrected",
+    "targeted_rerender": [
+      1,
+      7,
+      13
+    ],
+    "reuse": "Unchanged scene branches and dependency digests verified before reuse of clips 02-06 and 08-12."
+  },
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

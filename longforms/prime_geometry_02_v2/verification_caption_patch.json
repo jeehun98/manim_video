@@ -1,0 +1,14 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_02_v2_long.mp4",
+  "original": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\prime_narration_patch\\originals\\prime_geometry_02_v2_long.mp4",
+  "duration": 128,
+  "frames": 7680,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "narration_cues": 21,
+  "caption_mode": "burned-in narration; standard mathematical notation",
+  "chapter": 2,
+  "validation": "ffmpeg decode/encode success; stream frame count, resolution and fps preserved; minimal visual spot-check",
+  "ass_sha256": "38da88d16c78bab56c5417522f14b1df91968fa1b04fc8ba73f85b34ed39ff07"
+}

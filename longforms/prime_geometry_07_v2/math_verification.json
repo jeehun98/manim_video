@@ -1,0 +1,27 @@
+{
+  "material_seams": "Plane-to-cylinder endpoint equals cylinder-to-torus start; opposite boundaries coincide at closed endpoints to <1e-12.",
+  "major_radius": 1.336901521971921,
+  "minor_radius": 0.62,
+  "self_intersection": "R>r; open intermediate centerline arcs have angle <2pi",
+  "normalization_tau": [
+    0.76,
+    1.1199999999999999
+  ],
+  "ideal_parameters": [
+    [
+      0,
+      2.23606797749979
+    ],
+    [
+      0.5,
+      1.118033988749895
+    ]
+  ],
+  "nonisomorphism": "If tau2=(a*tau1+b)/(c*tau1+d) with determinant 1 then d^2+5c^2=2, impossible for integers c,d.",
+  "quotient": "49 translations of an interior point reduce to (.3,.4) in the half-open fundamental domain.",
+  "scope": "h_K=2 counts tori obtained from ideals in O_Q(sqrt(-5)), not all complex tori.",
+  "sources": [
+    "https://math.mit.edu/classes/18.786/2024/LectureNotes19.pdf",
+    "https://websites.umich.edu/asnowden/teaching/2013/679/L02.html"
+  ]
+}
