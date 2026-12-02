@@ -17,16 +17,16 @@ TIMING = json.loads((ROOT / "timing.json").read_text(encoding="utf-8"))
 STEM = "algebraic_numbers_chapter_01_short"
 
 
-def verify(path, width, height, frames):
+def verify(path, width, height, frames, fps=30):
     data = subprocess.check_output([
         "ffprobe", "-v", "error", "-show_streams", "-of", "json", str(path),
     ])
     video, = json.loads(data)["streams"]
     assert video["codec_type"] == "video"
     assert (video["width"], video["height"]) == (width, height)
-    assert video["avg_frame_rate"] == "30/1", (path, video["avg_frame_rate"])
+    assert video["avg_frame_rate"] == f"{fps}/1", (path, video["avg_frame_rate"])
     assert int(video["nb_frames"]) == frames, (path, video["nb_frames"], frames)
-    assert abs(float(video["duration"]) - frames / 30) < 0.0001
+    assert abs(float(video["duration"]) - frames / fps) < 0.0001
 
 
 def timestamp(seconds):
@@ -46,6 +46,7 @@ def main(root=ROOT, stem=STEM, dependencies=()):
     parser.add_argument("--scene", type=int, choices=[scene["id"] for scene in timing["scenes"]])
     parser.add_argument("--jobs", type=int, default=1, choices=range(1, 5))
     args = parser.parse_args()
+    fps = 30 if args.preview else timing.get("fps", 30)
     width, height = (360, 640) if args.preview else (1080, 1920)
     kind = "preview" if args.preview else "final"
     scenes, captions = timing["scenes"], timing["lines"]
@@ -67,24 +68,24 @@ def main(root=ROOT, stem=STEM, dependencies=()):
         name = f"Algebra{index:02d}"
         destination = media / f"{name}.mp4"
         stamp = destination.with_suffix(".sha256")
-        digest = hashlib.sha256(sources + version + f"{width}x{height}@30/{name}".encode()).hexdigest()
-        frames = (scene["end"] - scene["start"]) * 30
+        digest = hashlib.sha256(sources + version + f"{width}x{height}@{fps}/{name}".encode()).hexdigest()
+        frames = (scene["end"] - scene["start"]) * fps
         if not destination.exists() or not stamp.exists() or stamp.read_text() != digest:
             render_dir = media / name
             log = media / f"{name}.log"
             with log.open("w", encoding="utf-8") as handle:
                 result = subprocess.run([
-                    sys.executable, "-m", "manim", "--resolution", f"{width},{height}", "--fps", "30",
+                    sys.executable, "-m", "manim", "--resolution", f"{width},{height}", "--fps", str(fps),
                     "--disable_caching", "--progress_bar", "none", "--verbosity", "ERROR",
                     "--media_dir", str(render_dir), str(root / "scene.py"), name,
                 ], cwd=WORKSPACE, env=env, stdout=handle, stderr=subprocess.STDOUT)
             if result.returncode:
                 raise RuntimeError(log.read_text(encoding="utf-8", errors="replace")[-5500:])
             output, = render_dir.rglob(f"{name}.mp4")
-            verify(output, width, height, frames)
+            verify(output, width, height, frames, fps)
             shutil.copyfile(output, destination)
             stamp.write_text(digest)
-        verify(destination, width, height, frames)
+        verify(destination, width, height, frames, fps)
         print(f"{kind} {name} verified ({frames} frames)", flush=True)
         return destination
 
@@ -104,7 +105,7 @@ def main(root=ROOT, stem=STEM, dependencies=()):
         "ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", str(concat),
         "-c", "copy", "-movflags", "+faststart", str(temp),
     ], check=True)
-    verify(temp, width, height, timing["duration"] * 30)
+    verify(temp, width, height, timing["duration"] * fps, fps)
     subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(temp), "-f", "null", "-"], check=True)
     temp.replace(output)
 
