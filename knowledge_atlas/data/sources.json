@@ -267,5 +267,106 @@
     "path": "longforms/algebraic_numbers/radical_short/narration.md",
     "locator": "0–170초",
     "notes": "대본에 등장한 개념의 등록 출처. 제작 완료나 관계의 외부 문헌 검증 완료를 뜻하지 않는다."
+  },
+  {
+    "id": "ref-ant-conrad",
+    "title": "Keith Conrad — Factoring in Quadratic Fields",
+    "kind": "external",
+    "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/quadraticgrad.pdf",
+    "locator": "§§1–4, §6, Theorems 7.3–7.12",
+    "accessedAt": "2026-12-02",
+    "notes": "이차체의 노름·정수환·이데알 곱·노름·유일분해를 확인. 본문 수치 예시의 주된 d=-14와 영상의 d=-5 적용을 구별한다."
+  },
+  {
+    "id": "ref-ant-stein",
+    "title": "William Stein — Elementary Number Theory and Elliptic Curves, 2003 draft, Chapter 9",
+    "kind": "external",
+    "url": "https://wstein.org/edu/Fall2002/124/stein/main-05-2003.pdf",
+    "locator": "§9.1; §9.3 Definition 9.3.1, Theorem 9.3.2; §9.4; §9.5 Definitions 9.5.5/9.5.9, Example 9.5.11, Proposition 9.5.12, Theorem 9.5.17",
+    "accessedAt": "2026-12-02",
+    "notes": "축소 경계의 부호, 원시 조건, 정규화된 노름 형식과 이데알류 대응을 확인. 허수이차체에서는 좁은 이데알류와 보통 이데알류가 일치한다. 이데알 곱은 원소곱들의 유한합으로 정의하며 본문 §9.5.10의 단순 곱집합 표기를 그대로 쓰지 않는다."
+  },
+  {
+    "id": "ref-ant-dlmf-residues",
+    "title": "NIST DLMF §27.9 — Quadratic Characters",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/27.9",
+    "locator": "Legendre symbol definition; equations 27.9.1–27.9.3",
+    "accessedAt": "2026-12-02",
+    "notes": "홀수 소수 조건과 서로 다른 두 소수 조건을 확인했다."
+  },
+  {
+    "id": "ref-ant-sutherland-tori",
+    "title": "Andrew V. Sutherland — MIT 18.786 Lecture 19 (2024)",
+    "kind": "external",
+    "url": "https://math.mit.edu/classes/18.786/2024/LectureNotes19.pdf",
+    "locator": "§19.1, pp.1–2: lattice normalization; Theorems 19.2–19.3; translation-periodic functions; Hom(C/L1,C/L2)",
+    "accessedAt": "2026-12-02",
+    "notes": "격자의 복소수배, 정규화 및 복소 원환면의 동형 분류에 한정해 검토. 영상에서 다루지 않은 타원곡선·j불변량을 새 핵심 개념으로 확장하지 않았다."
+  },
+  {
+    "id": "ref-ant-snowden-tori",
+    "title": "Andrew Snowden — Math 679, Lecture 2: Elliptic curves",
+    "kind": "external",
+    "url": "https://websites.umich.edu/asnowden/teaching/2013/679/L02.html",
+    "locator": "Elliptic curves over the complex numbers → Uniformization",
+    "accessedAt": "2026-12-02",
+    "notes": "격자의 정의, C/Λ의 종수 1 리만 곡면 구조 및 평행이동 주기성을 확인."
+  },
+  {
+    "id": "src-ant-chapter-01",
+    "title": "대수적 정수론 1장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_01_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-02",
+    "title": "대수적 정수론 2장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_02_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-03",
+    "title": "대수적 정수론 3장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_03_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-04",
+    "title": "대수적 정수론 4장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_04_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-05",
+    "title": "대수적 정수론 5장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_05_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-06",
+    "title": "대수적 정수론 6장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_06_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "src-ant-chapter-07",
+    "title": "대수적 정수론 7장 — 확정 원고와 제작 기준",
+    "kind": "repository",
+    "path": "longforms/prime_geometry_07_v2/narration.md",
+    "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
+    "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
   }
 ]

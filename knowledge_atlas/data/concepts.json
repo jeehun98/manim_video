@@ -1648,9 +1648,12 @@
     "type": "Concept",
     "domain": "보존 법칙과 적분가능계",
     "description": "특정 변환이나 운동에서도 유지되는 양",
-    "tags": [],
+    "tags": [
+      "대수적 정수론"
+    ],
     "sourceIds": [
-      "src-golden-fixed-point"
+      "src-golden-fixed-point",
+      "ref-ant-stein"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -2016,11 +2019,15 @@
     "type": "Concept",
     "domain": "선형대수",
     "description": "공간 전체를 생성하는 선형독립 벡터들의 집합",
-    "tags": [],
+    "tags": [
+      "격자"
+    ],
     "sourceIds": [
       "src-transcendental-05",
       "src-algebraic-relations",
-      "src-radical-operation"
+      "src-radical-operation",
+      "ref-ant-stein",
+      "ref-ant-snowden-tori"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -2487,8 +2494,12 @@
     "type": "Concept",
     "domain": "추상대수와 정수론",
     "description": "두 정수의 차가 주어진 법의 배수일 때 성립하는 관계",
-    "tags": [],
-    "sourceIds": [],
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2501,8 +2512,12 @@
     "type": "Theorem",
     "domain": "추상대수와 정수론",
     "description": "1보다 큰 모든 정수는 소수의 곱으로 순서를 제외하면 유일하게 표현된다는 정리",
-    "tags": [],
-    "sourceIds": [],
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "src-ant-chapter-01"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -3401,9 +3416,13 @@
     "type": "Concept",
     "domain": "복소수와 복소해석",
     "description": "국소적으로 복소평면의 열린집합처럼 보이고 좌표 변환이 정칙인 공간",
-    "tags": [],
+    "tags": [
+      "복소 원환면"
+    ],
     "sourceIds": [
-      "src-complex-uniformization"
+      "src-complex-uniformization",
+      "ref-ant-snowden-tori",
+      "ref-ant-sutherland-tori"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -3449,9 +3468,12 @@
     "type": "Concept",
     "domain": "복소수와 복소해석",
     "description": "정칙이고 역함수도 정칙인 일대일 대응",
-    "tags": [],
+    "tags": [
+      "복소 원환면"
+    ],
     "sourceIds": [
-      "src-complex-uniformization"
+      "src-complex-uniformization",
+      "ref-ant-sutherland-tori"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -4751,6 +4773,780 @@
     "tags": [],
     "sourceIds": [
       "src-radical-operation"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "algebraic-number-theory",
+    "name": "대수적 정수론",
+    "aliases": [
+      "Algebraic Number Theory"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "대수적 수와 정수환·이데알 등의 구조를 통해 소수의 분해와 산술적 성질을 연구하는 분야. 이 기록은 이차체와 그 격자·복소 원환면에 초점을 둔다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "prime-number",
+    "name": "소수",
+    "aliases": [
+      "Prime Number",
+      "素數"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "1보다 큰 양의 정수 중 양의 약수가 1과 자기 자신뿐인 수. 더 큰 환에서의 기약성은 별도로 판정한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "src-ant-chapter-01"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "quadratic-field",
+    "name": "이차체",
+    "aliases": [
+      "Quadratic Field"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "유리수체의 차수 2 확장. 제곱인수가 없는 정수 d≠0,1에 대해 Q(√d)로 쓸 수 있다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "K=\\mathbb Q(\\sqrt d),\\quad [K:\\mathbb Q]=2"
+  },
+  {
+    "id": "algebraic-integer",
+    "name": "대수적 정수",
+    "aliases": [
+      "Algebraic Integer"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "정수 계수의 최고차항 계수가 1인 다항식의 근이 되는 복소수. 대수적 수 전체와 구별한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\alpha^n+a_{n-1}\\alpha^{n-1}+\\cdots+a_0=0,\\quad a_j\\in\\mathbb Z"
+  },
+  {
+    "id": "ring-of-integers",
+    "name": "대수적 정수환",
+    "aliases": [
+      "Ring of Integers",
+      "정수환",
+      "대수적 정수의 환"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "수체 K 안의 대수적 정수 전체가 이루는 환 O_K. 이차체의 경우 d≡1 mod 4인지에 따라 정수 기저가 달라진다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathcal O_K=\\{\\alpha\\in K:\\alpha\\text{ is integral over }\\mathbb Z\\}"
+  },
+  {
+    "id": "gaussian-integers",
+    "name": "가우스 정수",
+    "aliases": [
+      "Gaussian Integers"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "실수부와 허수부가 모두 정수인 복소수의 환 Z[i]. Q(i)의 정수환이며 복소평면의 정사각 격자로 나타난다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein",
+      "ref-ant-conrad",
+      "src-ant-chapter-02"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathbb Z[i]=\\{a+bi:a,b\\in\\mathbb Z\\}"
+  },
+  {
+    "id": "quadratic-integers-minus-five",
+    "name": "Z[√−5]의 정수환",
+    "aliases": [
+      "Integers of Q(sqrt(-5))",
+      "Z[sqrt(-5)]",
+      "Q(sqrt(-5))의 정수환"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "K=Q(√−5)의 정수환 R=Z[√−5]. 원소 6은 서로 다른 기약인수분해를 가지지만 비영 이데알의 소이데알 분해는 유일하며 유수는 2이다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein",
+      "src-ant-chapter-04"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "6=2\\cdot3=(1+\\sqrt{-5})(1-\\sqrt{-5})"
+  },
+  {
+    "id": "quadratic-field-norm",
+    "name": "이차체의 원소 노름",
+    "aliases": [
+      "Quadratic Field Norm",
+      "체 노름",
+      "원소의 노름"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "이차체 원소와 그 대수적 켤레의 곱. 곱셈적이며 실이차체에서는 음수도 가능하다. 허이차체의 복소 매장에서는 복소 절댓값의 제곱으로, 벡터 공간의 노름 자체와 다르다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "N(a+b\\sqrt d)=a^2-db^2,\\quad N(\\alpha\\beta)=N(\\alpha)N(\\beta)"
+  },
+  {
+    "id": "sum-of-two-squares",
+    "name": "두 제곱수의 합 정리",
+    "aliases": [
+      "Sum of Two Squares Theorem",
+      "페르마 두 제곱수 정리"
+    ],
+    "type": "Theorem",
+    "domain": "추상대수와 정수론",
+    "description": "홀수 소수 p가 두 정수 제곱의 합으로 표현될 필요충분조건은 p≡1 mod 4이다. 소수 2도 1²+1²로 표현된다. 일반 합성수에는 다른 조건이 필요하다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "p\\text{ odd prime}:\\quad p=a^2+b^2\\iff p\\equiv1\\pmod4"
+  },
+  {
+    "id": "quadratic-residue",
+    "name": "이차 잉여",
+    "aliases": [
+      "Quadratic Residue",
+      "제곱잉여"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "주어진 법 m에 대해 제곱으로 나타나는 나머지. 홀수 소수 p의 0이 아닌 이차 잉여는 x²≡a mod p가 풀리는 a이며 0의 취급을 명시한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "x^2\\equiv a\\pmod p"
+  },
+  {
+    "id": "legendre-symbol",
+    "name": "르장드르 기호",
+    "aliases": [
+      "Legendre Symbol"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "홀수 소수 p에 대해 a가 0 mod p이면 0, 0이 아닌 이차 잉여이면 1, 비잉여이면 −1을 주는 기호.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\left(\\frac ap\\right)\\in\\{-1,0,1\\}"
+  },
+  {
+    "id": "quadratic-reciprocity",
+    "name": "이차 상호법칙",
+    "aliases": [
+      "Quadratic Reciprocity",
+      "이차상호법칙"
+    ],
+    "type": "Theorem",
+    "domain": "추상대수와 정수론",
+    "description": "서로 다른 홀수 소수 p,q에 대한 이차 잉여 판정을 두 르장드르 기호 사이의 부호 관계로 연결한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\left(\\frac pq\\right)\\left(\\frac qp\\right)=(-1)^{(p-1)(q-1)/4}"
+  },
+  {
+    "id": "complex-lattice",
+    "name": "복소평면의 격자",
+    "aliases": [
+      "Complex Lattice",
+      "평면 격자",
+      "이데알 격자"
+    ],
+    "type": "Structure",
+    "domain": "복소수와 복소해석",
+    "description": "실수 선형독립인 두 복소수 u,v의 정수 선형결합이 이루는 이산 부분군. 실수 선형결합으로 채운 영역과 구별한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\Lambda=\\mathbb Zu+\\mathbb Zv,\\quad \\operatorname{Im}(v/u)\\ne0"
+  },
+  {
+    "id": "unimodular-basis-change",
+    "name": "유니모듈러 기저변환",
+    "aliases": [
+      "Unimodular Change of Basis",
+      "정수 기저변환"
+    ],
+    "type": "Method",
+    "domain": "추상대수와 정수론",
+    "description": "정수 계수 행렬의 행렬식이 ±1인 기저변환. 격자점 집합을 유지하며 표현 좌표만 바뀐다. 방향까지 보존하면 행렬식 1의 SL₂(Z)를 사용한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein",
+      "src-ant-chapter-06"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "M\\in\\operatorname{GL}_2(\\mathbb Z),\\quad \\det M=\\pm1"
+  },
+  {
+    "id": "unit-element",
+    "name": "환의 단원",
+    "aliases": [
+      "Unit of a Ring",
+      "가역원",
+      "단원"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "환 안에 곱셈 역원을 가지는 원소. 정수환의 인수분해 유일성은 순서와 단원배의 차이를 제외하고 정의한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\alpha\\beta=1\\quad(\\beta\\in R)"
+  },
+  {
+    "id": "irreducible-element",
+    "name": "기약원",
+    "aliases": [
+      "Irreducible Element"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "정역의 0이 아닌 비단원 중 두 원소의 곱으로 쓰면 적어도 한 인수가 단원이 되는 원소. 일반 정역에서 소원소와 같다고 가정하지 않는다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\alpha=\\beta\\gamma\\Rightarrow\\beta\\in R^\\times\\ \\text{or}\\ \\gamma\\in R^\\times"
+  },
+  {
+    "id": "unique-factorization-domain",
+    "name": "유일분해정역",
+    "aliases": [
+      "Unique Factorization Domain",
+      "UFD",
+      "원소의 유일분해"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "모든 0이 아닌 비단원이 기약원의 곱으로 분해되고, 그 분해가 순서와 단원배를 제외하면 유일한 정역.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "ideal",
+    "name": "이데알",
+    "aliases": [
+      "Ideal",
+      "아이디얼"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "가환환 R의 덧셈 부분군 I 중 임의의 r∈R와 x∈I에 대해 rx∈I를 만족하는 것. 정수환의 곱셈적 산술을 원소보다 큰 대상으로 확장한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "I-I\\subseteq I,\\quad RI\\subseteq I"
+  },
+  {
+    "id": "principal-ideal",
+    "name": "주이데알",
+    "aliases": [
+      "Principal Ideal"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "한 원소 α가 생성하는 이데알 αR. 원소 α와 원소들의 집합 (α)를 구별한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "(\\alpha)=\\alpha R=\\{\\alpha r:r\\in R\\}"
+  },
+  {
+    "id": "nonprincipal-ideal",
+    "name": "비주이데알",
+    "aliases": [
+      "Nonprincipal Ideal"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "어떤 한 원소로도 생성할 수 없는 이데알. R=Z[√−5]의 (2,1+√−5)가 영상의 구체적 사례다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein",
+      "src-ant-chapter-05"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "I\\ne(\\alpha)\\quad\\text{for every }\\alpha\\in R"
+  },
+  {
+    "id": "ideal-product",
+    "name": "이데알의 곱",
+    "aliases": [
+      "Ideal Product"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "각 이데알에서 고른 원소들의 곱을 유한하게 더하여 만든 이데알. 단순한 원소곱들의 집합만으로 정의하지 않는다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "IJ=\\left\\{\\sum_{k=1}^m a_kb_k:a_k\\in I,\\ b_k\\in J,\\ m\\ge1\\right\\}"
+  },
+  {
+    "id": "prime-ideal",
+    "name": "소이데알",
+    "aliases": [
+      "Prime Ideal"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "가환환의 진이데알 P 중 ab∈P이면 a∈P 또는 b∈P인 것. 이차체 정수환의 비영 소이데알은 극대이데알이다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "ab\\in P\\Rightarrow a\\in P\\ \\text{or}\\ b\\in P"
+  },
+  {
+    "id": "ideal-norm",
+    "name": "이데알의 노름",
+    "aliases": [
+      "Ideal Norm"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "수체 정수환의 비영 정이데알 I에 대해 유한 몫환 O_K/I의 원소 개수. 원소의 체 노름과 별개로 정의한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "N(I)=\\#(\\mathcal O_K/I)=[\\mathcal O_K:I]"
+  },
+  {
+    "id": "unique-prime-ideal-factorization",
+    "name": "이데알의 소이데알 유일분해",
+    "aliases": [
+      "Unique Prime Ideal Factorization"
+    ],
+    "type": "Theorem",
+    "domain": "추상대수와 정수론",
+    "description": "대수적 정수환의 0이 아닌 진이데알은 비영 소이데알의 곱으로 순서를 제외하고 유일하게 분해된다. 원소의 유일분해가 실패해도 성립한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "I=\\mathfrak p_1^{e_1}\\cdots\\mathfrak p_r^{e_r}"
+  },
+  {
+    "id": "binary-quadratic-form",
+    "name": "정수 이차 형식",
+    "aliases": [
+      "Integral Binary Quadratic Form",
+      "이차 형식",
+      "이원 이차 형식"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "두 변수의 동차 이차 다항식 Ax²+Bxy+Cy²으로 A,B,C는 정수다. A>0, Δ<0이면 양의 정부호이고 gcd(A,B,C)=1이면 원시 형식이다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "Q(x,y)=Ax^2+Bxy+Cy^2"
+  },
+  {
+    "id": "quadratic-form-discriminant",
+    "name": "이차 형식의 판별식",
+    "aliases": [
+      "Discriminant of a Binary Quadratic Form",
+      "판별식"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "정수 이차 형식의 계수로 정의되는 B²−4AC. 유니모듈러 변수변환 아래 불변이지만 같은 값만으로 형식의 동치를 결정하지 못한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\Delta=B^2-4AC"
+  },
+  {
+    "id": "equivalence-relation",
+    "name": "동치 관계",
+    "aliases": [
+      "Equivalence Relation"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "반사성·대칭성·추이성을 만족하는 관계. 이차 형식의 정수 변수변환, 이데알의 스칼라배, 복소평면 점의 격자 평행이동은 서로 다른 대상 위의 동치 관계다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein",
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-06"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "proper-equivalence-of-forms",
+    "name": "이차 형식의 정향 동치",
+    "aliases": [
+      "Proper Equivalence of Binary Quadratic Forms",
+      "이차 형식의 동치",
+      "proper equivalence"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "행렬식 1인 정수 가역 변수변환으로 옮겨지는 두 형식의 관계. 표현하는 정수의 집합과 판별식을 보존하며 GL₂(Z)의 동치와 구별한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "Q^{\\prime}(X)=Q(MX),\\quad M\\in\\operatorname{SL}_2(\\mathbb Z)"
+  },
+  {
+    "id": "reduced-positive-definite-form",
+    "name": "양의 정부호 이차 형식의 축소",
+    "aliases": [
+      "Reduction of Positive Definite Binary Quadratic Forms",
+      "이차 형식의 축소",
+      "축소 형식"
+    ],
+    "type": "Method",
+    "domain": "추상대수와 정수론",
+    "description": "정향 동치류의 대표를 |B|≤A≤C로 정리하는 과정. |B|=A 또는 A=C일 때 B≥0을 적용해 경계 중복을 없앤다. 유수 계산에는 원시 형식을 센다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "|B|\\le A\\le C,\\quad A\\le\\sqrt{\\frac{|\\Delta|}{3}}"
+  },
+  {
+    "id": "ideal-class-group",
+    "name": "이데알류군",
+    "aliases": [
+      "Ideal Class Group",
+      "이데알류",
+      "ideal class"
+    ],
+    "type": "Structure",
+    "domain": "추상대수와 정수론",
+    "description": "비영 분수이데알의 군을 주분수이데알의 부분군으로 나눈 군. 정이데알 대표 I,J는 J=αI인 α∈K×가 있으면 같은 류다. 이번 범위는 허이차체의 보통 이데알류군이다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\operatorname{Cl}(\\mathcal O_K)=\\mathcal I_K/\\mathcal P_K"
+  },
+  {
+    "id": "class-number",
+    "name": "유수",
+    "aliases": [
+      "Class Number",
+      "class number",
+      "류수"
+    ],
+    "type": "Concept",
+    "domain": "추상대수와 정수론",
+    "description": "정수환의 이데알류군에 속한 전체 류의 유한한 개수. 비주이데알 자체의 개수가 아니다. 허이차체에서는 해당 기본 판별식의 원시 양의 정부호 형식류 개수와 일치한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "h_K=\\#\\operatorname{Cl}(\\mathcal O_K)"
+  },
+  {
+    "id": "fundamental-domain-lattice",
+    "name": "격자의 기본 영역",
+    "aliases": [
+      "Fundamental Domain of a Lattice",
+      "기본 영역"
+    ],
+    "type": "Concept",
+    "domain": "복소수와 복소해석",
+    "description": "복소평면을 격자 평행이동으로 표현하는 대표 영역. 반열린 평행사변형은 각 평행이동류의 대표를 하나씩 가지며, 닫힌 그림의 마주 보는 경계는 동일시한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-07"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "P=\\{su+tv:0\\le s,t<1\\}"
+  },
+  {
+    "id": "lattice-translation-equivalence",
+    "name": "격자 평행이동에 의한 점의 동일시",
+    "aliases": [
+      "Equivalence Modulo a Lattice"
+    ],
+    "type": "Concept",
+    "domain": "복소수와 복소해석",
+    "description": "두 복소수의 차가 격자 벡터일 때 같은 점으로 보는 관계. 격자점만이 아니라 복소평면의 모든 점을 대상으로 한다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-07"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "z\\sim w\\iff z-w\\in\\Lambda,\\qquad [z]=z+\\Lambda"
+  },
+  {
+    "id": "complex-torus",
+    "name": "복소 원환면",
+    "aliases": [
+      "Complex Torus",
+      "복소원환면"
+    ],
+    "type": "Structure",
+    "domain": "복소수와 복소해석",
+    "description": "복소평면을 계수 2 격자 Λ의 평행이동으로 나눈 복소 1차원 공간 C/Λ. 콤팩트한 종수 1 리만 곡면이며 도넛 외형만으로 복소구조가 정해지는 것은 아니다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-sutherland-tori",
+      "ref-ant-snowden-tori"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "T_\\Lambda=\\mathbb C/\\Lambda"
+  },
+  {
+    "id": "lattice-parameter-tau",
+    "name": "격자의 복소 매개변수 τ",
+    "aliases": [
+      "Lattice Parameter Tau",
+      "타우",
+      "격자의 정규화"
+    ],
+    "type": "Concept",
+    "domain": "복소수와 복소해석",
+    "description": "양의 방향 기저 (u,v)의 공통 복소수배를 제거한 비율 τ=v/u. 첫 기저를 1로 정규화하며 기저를 바꾸면 τ도 달라질 수 있다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-sutherland-tori",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\tau=v/u\\in\\mathbb H,\\quad u^{-1}\\Lambda=\\mathbb Z+\\tau\\mathbb Z"
+  },
+  {
+    "id": "modular-equivalence",
+    "name": "모듈러 변환에 의한 동치",
+    "aliases": [
+      "Modular Equivalence",
+      "모듈러 변환",
+      "SL2(Z) 작용"
+    ],
+    "type": "Concept",
+    "domain": "복소수와 복소해석",
+    "description": "상반평면의 τ들을 SL₂(Z)의 일차분수변환으로 묶는 관계. τ→τ+1과 τ→−1/τ가 기본 변환이며 정규화된 복소 원환면의 동형을 나타낸다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-sutherland-tori",
+      "ref-ant-stein"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\tau^{\\prime}=\\frac{a\\tau+b}{c\\tau+d},\\quad a,b,c,d\\in\\mathbb Z,\\ ad-bc=1"
+  },
+  {
+    "id": "lattice-homothety",
+    "name": "복소 격자의 상사 관계",
+    "aliases": [
+      "Homothety of Complex Lattices",
+      "격자의 복소수배"
+    ],
+    "type": "Concept",
+    "domain": "복소수와 복소해석",
+    "description": "격자 전체에 같은 0이 아닌 복소수를 곱해 다른 격자를 얻는 관계. 회전과 균일 확대·축소이며, 격자 집합을 고정하는 정수 기저변환과 다르다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-sutherland-tori"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\Lambda^{\\prime}=\\alpha\\Lambda,\\quad \\alpha\\in\\mathbb C^\\times"
+  },
+  {
+    "id": "complex-structure",
+    "name": "복소구조",
+    "aliases": [
+      "Complex Structure",
+      "복소 구조"
+    ],
+    "type": "Structure",
+    "domain": "복소수와 복소해석",
+    "description": "국소 복소좌표들의 전이함수가 정칙이 되도록 정해지는 구조. 여기서는 복소 1차원 곡면을 다루며 같은 위상적 공간에도 서로 다른 복소구조가 가능하다.",
+    "tags": [
+      "대수적 정수론"
+    ],
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "ref-ant-sutherland-tori"
     ],
     "learningStatus": "unassessed",
     "questions": []

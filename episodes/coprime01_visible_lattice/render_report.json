@@ -1,0 +1,29 @@
+{
+  "duration": "175.000000",
+  "width": 1080,
+  "height": 1920,
+  "fps": "60/1",
+  "frames": "10500",
+  "scene_count": 17,
+  "caption_sentences": 35,
+  "audio": "silent; TTS not provided",
+  "decode_check": "passed by build.py",
+  "caption_bounds": {
+    "left": -3.725,
+    "right": 3.3249999999999997,
+    "bottom": -6.8702805970284695,
+    "top": -5.1297194029715305
+  },
+  "source_sha256": {
+    "scene.py": "106c40cd11b90db333337b85d349159521664132a11c8cdac836ac5499fa7820",
+    "timing.json": "924bbc157f28ed157fdc8c69146a7c1fd428945a6e136e7c8cb87bd3d6406741",
+    "build.py": "c7e0b9565258cc3076ae4b866d6b69f9ccc8e0f9e037a0d4d0025e3709a7b6d9"
+  },
+  "visual_review": [
+    "6x6 conditional count",
+    "long four-line caption and factor selection",
+    "sine finite products",
+    "quadratic coefficient selection",
+    "visible lattice 10/30/60"
+  ]
+}

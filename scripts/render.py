@@ -5,6 +5,7 @@ EPISODES = {"20": ("episodes/20_softmax_attention_finale/scene.py", "SoftmaxAtte
 EPISODES["transcendental01"] = ("episodes/transcendental01_euler_pi/scenes/01/scene.py", "Transcendental01")
 EPISODES["pi01"] = ("episodes/pi01_bbp/scene.py", "Shot01")
 EPISODES["complex02"] = ("episodes/complex02_holomorphic/scenes/01/scene.py", "Shot01")
+EPISODES["coprime01"] = ("episodes/coprime01_visible_lattice/scene.py", "Shot01")
 EPISODES["normal01"] = ("episodes/normal01_pi_statistics/scene.py", "Shot01")
 EPISODES["mod01"] = ("episodes/mod01_residue_arithmetic/scene.py", "Shot01")
 EPISODES["padic01"] = ("episodes/padic01_local_global/scene.py", "Shot01")
@@ -805,6 +806,11 @@ def main():
         return
     if a.episode == "circle01":
         command = [sys.executable, str(ROOT / "episodes/circle01_shared_dynamics/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
+    if a.episode == "coprime01":
+        command = [sys.executable, str(ROOT / "episodes/coprime01_visible_lattice/build.py")]
         if a.preview: command.append("--preview")
         subprocess.run(command, cwd=ROOT, check=True)
         return

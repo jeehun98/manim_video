@@ -419,5 +419,883 @@
     "questions": [],
     "limitations": "두 모델의 적정성 범위나 시간발전 성질을 이 연결로 옮길 수는 없다.",
     "sourceLocator": "전체"
+  },
+  {
+    "id": "field-extension--specialization--quadratic-field",
+    "source": "field-extension",
+    "target": "quadratic-field",
+    "type": "specialization",
+    "directed": true,
+    "description": "유리수체 확장 중 차수가 2인 경우가 이차체다.",
+    "conditions": "기초체 Q; d는 제곱인수 없는 정수 d≠0,1.",
+    "evidence": "Conrad §1은 Q(√d)의 정의와 Q 위 차수 2를 명시한다.",
+    "limitations": "고차 수체 전체를 이차체로 표현할 수 있다는 주장은 아니다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§1, first paragraph",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 기초체 Q; d는 제곱인수 없는 정수 d≠0,1. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "algebraic-number--specialization--algebraic-integer",
+    "source": "algebraic-number",
+    "target": "algebraic-integer",
+    "type": "specialization",
+    "directed": true,
+    "description": "정수 계수 monic 다항식의 근이라는 조건을 추가한다.",
+    "conditions": "대수적 수 중 Z 위에서 정수적인 원소.",
+    "evidence": "Conrad Theorem 3.5가 이차체에서 monic 다항식에 의한 정수성의 동치를 확인한다.",
+    "limitations": "확인한 정리의 증명은 이차체 범위다. 모든 대수적 수가 대수적 정수인 것은 아니다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§3, Theorem 3.5",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 대수적 수 중 Z 위에서 정수적인 원소. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ring--specialization--ring-of-integers",
+    "source": "ring",
+    "target": "ring-of-integers",
+    "type": "specialization",
+    "directed": true,
+    "description": "수체 안의 대수적 정수 전체는 정수환을 이룬다.",
+    "conditions": "K는 이차체; O_K는 그 대수적 정수들의 집합.",
+    "evidence": "Conrad §3의 정수 기저와 정수들의 덧셈·곱셈에 대한 닫힘을 사용한다.",
+    "limitations": "임의 부분환을 O_K와 동일시하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§3, Theorems 3.4, 3.8",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 이차체; O_K는 그 대수적 정수들의 집합. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ring-of-integers--specialization--gaussian-integers",
+    "source": "ring-of-integers",
+    "target": "gaussian-integers",
+    "type": "specialization",
+    "directed": true,
+    "description": "Q(i)의 정수환은 Z[i]이다.",
+    "conditions": "K=Q(√−1).",
+    "evidence": "d=−1≢1 mod 4이므로 Conrad Theorem 3.4를 대입하면 정수 기저 1,i를 얻는다.",
+    "limitations": "다른 이차체에 같은 기저를 적용하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "Theorem 3.4",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K=Q(√−1). 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ring-of-integers--specialization--quadratic-integers-minus-five",
+    "source": "ring-of-integers",
+    "target": "quadratic-integers-minus-five",
+    "type": "specialization",
+    "directed": true,
+    "description": "Q(√−5)의 정수환은 Z[√−5]이다.",
+    "conditions": "K=Q(√−5); −5는 squarefree이며 −5≡3 mod 4.",
+    "evidence": "Theorem 3.4의 두 번째 정수 기저가 필요한 d≡1 mod 4 경우에 해당하지 않는다.",
+    "limitations": "Z[√d]가 모든 d에서 최대 정수환인 것은 아니다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "Theorem 3.4",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K=Q(√−5); −5는 squarefree이며 −5≡3 mod 4. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "complex-number--representation--gaussian-integers",
+    "source": "complex-number",
+    "target": "gaussian-integers",
+    "type": "representation",
+    "directed": true,
+    "description": "복소수의 정수 실수부·허수부가 정사각 정수 격자를 이룬다.",
+    "conditions": "a,b∈Z이고 z=a+bi.",
+    "evidence": "Z[i]의 원소를 (a,b)에 대응시키는 복소평면 표현이다.",
+    "limitations": "표현상의 대응이며 C 전체와 Z[i]가 동형이라는 뜻은 아니다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "src-ant-chapter-02"
+    ],
+    "sourceLocator": "Stein §9.1; 2장 0–24초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: a,b∈Z이고 z=a+bi. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "complex-modulus--representation--quadratic-field-norm",
+    "source": "complex-modulus",
+    "target": "quadratic-field-norm",
+    "type": "representation",
+    "directed": true,
+    "description": "허이차체의 원소 노름은 복소 절댓값의 제곱이다.",
+    "conditions": "d<0; Q(√d)의 표준 복소 매장.",
+    "evidence": "N(a+b√d)=a²−db²=|a+b√d|²를 직접 계산하며 곱셈성은 Conrad Theorem 2.2이다.",
+    "limitations": "벡터 노름의 양의 동차성·삼각부등식과 동일한 개념으로 등록하지 않는다. d>0에서는 N이 음수일 수 있다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§2, Definition 2.1, Theorem 2.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: d<0; Q(√d)의 표준 복소 매장. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "gaussian-integers--representation--sum-of-two-squares",
+    "source": "gaussian-integers",
+    "target": "sum-of-two-squares",
+    "type": "representation",
+    "directed": true,
+    "description": "가우스 정수의 노름 방정식으로 두 제곱수의 합을 표현한다.",
+    "conditions": "z=a+bi, a,b∈Z. 소수 분해 판정에는 p의 소수 조건을 추가한다.",
+    "evidence": "N(z)=a²+b²이고 p=N(z)이면 p=z·conj(z)이다. 홀수 소수에 대한 역방향은 두 제곱수 정리를 사용한다.",
+    "limitations": "일반 합성수 n≡1 mod 4가 모두 두 제곱수의 합이라는 결론은 아니다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.1, Theorem 9.1.1 and norm argument",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: z=a+bi, a,b∈Z. 소수 분해 판정에는 p의 소수 조건을 추가한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "congruence--application--quadratic-residue",
+    "source": "congruence",
+    "target": "quadratic-residue",
+    "type": "application",
+    "directed": true,
+    "description": "합동식 x²≡a의 정수해 존재 여부를 이차 잉여로 분류한다.",
+    "conditions": "이 관계는 홀수 소수 p를 법으로 하는 경우에 한정한다.",
+    "evidence": "DLMF §27.9의 르장드르 기호 정의 앞부분은 x²≡a mod p의 해 존재를 사용한다.",
+    "limitations": "소수가 아닌 법에서는 같은 3값 르장드르 기호 정의를 그대로 쓰지 않는다.",
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "sourceLocator": "§27.9, definition before 27.9.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 이 관계는 홀수 소수 p를 법으로 하는 경우에 한정한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-residue--representation--legendre-symbol",
+    "source": "quadratic-residue",
+    "target": "legendre-symbol",
+    "type": "representation",
+    "directed": true,
+    "description": "홀수 소수에 대한 제곱 잉여 여부를 0,1,−1로 부호화한다.",
+    "conditions": "p는 홀수 소수. p|a이면 0, 0이 아닌 잉여이면 1, 비잉여이면 −1.",
+    "evidence": "DLMF의 정의와 같은 3가지 분류다.",
+    "limitations": "자코비 기호가 1이라고 해가 존재하는 것으로 일반화하지 않는다.",
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "sourceLocator": "§27.9, definition",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: p는 홀수 소수. p|a이면 0, 0이 아닌 잉여이면 1, 비잉여이면 −1. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-reciprocity--application--quadratic-residue",
+    "source": "quadratic-reciprocity",
+    "target": "quadratic-residue",
+    "type": "application",
+    "directed": true,
+    "description": "두 소수 사이의 이차 잉여 판정을 서로 바꾸어 계산할 수 있다.",
+    "conditions": "p,q는 서로 다른 홀수 소수; 부호 (−1)^((p−1)(q−1)/4)를 포함한다.",
+    "evidence": "DLMF 27.9.3을 사용하며 −1과 2의 보충법칙은 27.9.1–2다.",
+    "limitations": "부호 없이 두 잉여 판정이 항상 같다고 하지 않는다.",
+    "sourceIds": [
+      "ref-ant-dlmf-residues"
+    ],
+    "sourceLocator": "equations 27.9.1–27.9.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: p,q는 서로 다른 홀수 소수; 부호 (−1)^((p−1)(q−1)/4)를 포함한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "legendre-symbol--application--sum-of-two-squares",
+    "source": "legendre-symbol",
+    "target": "sum-of-two-squares",
+    "type": "application",
+    "directed": true,
+    "description": "홀수 소수 p의 두 제곱수 표현 가능성은 (−1/p)=1과 같다.",
+    "conditions": "p는 홀수 소수. p=2는 별도로 1²+1²로 표현한다.",
+    "evidence": "DLMF 27.9.1에 의해 (−1/p)=1 iff p≡1 mod 4이며 Stein §9.1의 두 제곱수 정리를 적용한다.",
+    "limitations": "일반 이차 형식이나 합성수의 표현 문제 전체로 확대하지 않는다.",
+    "sourceIds": [
+      "ref-ant-dlmf-residues",
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "DLMF 27.9.1; Stein §9.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: p는 홀수 소수. p=2는 별도로 1²+1²로 표현한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "basis--application--complex-lattice",
+    "source": "basis",
+    "target": "complex-lattice",
+    "type": "application",
+    "directed": true,
+    "description": "실수 선형독립 기저의 정수 결합으로 복소 격자를 만든다.",
+    "conditions": "u,v∈C는 R 선형독립이며 결합 계수는 정수이다.",
+    "evidence": "Snowden의 lattice 정의는 Λ⊗R→C의 동형을 요구한다.",
+    "limitations": "격자 기저의 계수환 Z와 벡터 공간 기저의 계수체 R을 구별한다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori"
+    ],
+    "sourceLocator": "Elliptic curves over the complex numbers → Uniformization",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: u,v∈C는 R 선형독립이며 결합 계수는 정수이다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "unimodular-basis-change--transformation--complex-lattice",
+    "source": "unimodular-basis-change",
+    "target": "complex-lattice",
+    "type": "transformation",
+    "directed": true,
+    "description": "기저와 좌표를 바꾸지만 격자점의 집합은 유지한다.",
+    "conditions": "정수 2×2 행렬 M의 행렬식은 ±1; 방향 보존 시 +1.",
+    "evidence": "M 역행렬도 정수이므로 새 기저의 Z 생성집합과 기존 생성집합이 서로 포함된다.",
+    "limitations": "일반 실수 전단의 중간 상태가 항상 같은 정수 격자의 기저는 아니다. 복소수배는 별도의 변환이다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "src-ant-chapter-06"
+    ],
+    "sourceLocator": "Stein Lemma 9.5.7; 6장 23–57초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 정수 2×2 행렬 M의 행렬식은 ±1; 방향 보존 시 +1. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-field-norm--application--irreducible-element",
+    "source": "quadratic-field-norm",
+    "target": "irreducible-element",
+    "type": "application",
+    "directed": true,
+    "description": "정수환 원소의 노름으로 비자명한 인수분해를 배제할 수 있다.",
+    "conditions": "K는 이차체. 소수인 정수 노름은 기약성의 충분조건이며 음의 노름도 허용한다.",
+    "evidence": "Conrad Theorems 3.9, 3.11: 곱셈성과 단원 노름 ±1을 사용한다.",
+    "limitations": "노름이 소수인 것은 필요조건이 아니다. 합성수 노름인 기약원도 있다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§3, Theorems 3.9, 3.11 and Remark 3.13",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 이차체. 소수인 정수 노름은 기약성의 충분조건이며 음의 노름도 허용한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-integers-minus-five--related_to--unique-factorization-domain",
+    "source": "quadratic-integers-minus-five",
+    "target": "unique-factorization-domain",
+    "type": "related_to",
+    "directed": true,
+    "description": "R=Z[√−5]는 유일분해정역이 아니다.",
+    "conditions": "원소 분해의 순서·단원배를 제외한 유일성을 묻는다.",
+    "evidence": "6=2·3=(1+s)(1−s), s²=−5. N=a²+5b²은 2,3을 나타내지 않으므로 2,3,1±s는 모두 기약이고 서로 동반이 아니다.",
+    "limitations": "이데알의 소이데알 유일분해 실패를 주장하는 관계가 아니다.",
+    "sourceIds": [
+      "ref-ant-conrad",
+      "src-ant-chapter-04"
+    ],
+    "sourceLocator": "Conrad §3 norm method; 4장 14–152초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 원소 분해의 순서·단원배를 제외한 유일성을 묻는다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal--specialization--principal-ideal",
+    "source": "ideal",
+    "target": "principal-ideal",
+    "type": "specialization",
+    "directed": true,
+    "description": "한 생성원으로 생성되는 이데알이 주이데알이다.",
+    "conditions": "가환 단위원환 R; α∈R.",
+    "evidence": "Conrad §4의 생성 이데알에서 생성원 1개인 경우다.",
+    "limitations": "원소 α와 집합 (α)를 같다고 취급하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§4, generated ideals and principal ideals",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 가환 단위원환 R; α∈R. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal--specialization--nonprincipal-ideal",
+    "source": "ideal",
+    "target": "nonprincipal-ideal",
+    "type": "specialization",
+    "directed": true,
+    "description": "한 생성원으로 생성되지 않는 이데알을 구별한다.",
+    "conditions": "주어진 환 안의 어떤 α에 대해서도 I≠αR.",
+    "evidence": "Conrad Example 4.3은 노름을 이용한 비주이데알 판정의 예를 제시한다.",
+    "limitations": "최소 생성원 수와 벡터 공간 차원을 혼동하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§4, Example 4.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 주어진 환 안의 어떤 α에 대해서도 I≠αR. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal--transformation--ideal-product",
+    "source": "ideal",
+    "target": "ideal-product",
+    "type": "transformation",
+    "directed": true,
+    "description": "원소곱들의 유한합으로 이데알 곱셈을 정의한다.",
+    "conditions": "두 이데알 I,J는 같은 가환환 R의 이데알이다.",
+    "evidence": "Conrad §4의 이데알 곱과 Theorem 4.14의 생성원 곱 규칙을 사용한다.",
+    "limitations": "IJ는 {ab:a∈I,b∈J}로만 정의하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§4, Theorem 4.14, Example 4.15",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 두 이데알 I,J는 같은 가환환 R의 이데알이다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal--specialization--prime-ideal",
+    "source": "ideal",
+    "target": "prime-ideal",
+    "type": "specialization",
+    "directed": true,
+    "description": "곱의 포함에 대한 소성 조건을 만족하는 진이데알을 소이데알이라 한다.",
+    "conditions": "P≠R이며 ab∈P이면 a∈P 또는 b∈P. 정수환의 비영 소이데알을 주로 다룬다.",
+    "evidence": "Conrad Theorem 7.3은 이차체 정수환에서 비영 소이데알·극대이데알의 동치를 제시한다.",
+    "limitations": "일반 환의 모든 소이데알이 극대라는 결론은 아니다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§7, Theorem 7.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: P≠R이며 ab∈P이면 a∈P 또는 b∈P. 정수환의 비영 소이데알을 주로 다룬다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal-norm--application--prime-ideal",
+    "source": "ideal-norm",
+    "target": "prime-ideal",
+    "type": "application",
+    "directed": true,
+    "description": "정수환 이데알의 노름이 정수 소수이면 소이데알이다.",
+    "conditions": "I는 이차체 정수환의 비영 이데알이고 N(I)는 소수.",
+    "evidence": "Conrad Theorem 7.4와 바로 뒤 Remark의 역방향 반례를 대조했다.",
+    "limitations": "역은 거짓이며 소이데알의 노름은 소수의 거듭제곱일 수도 있다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "Theorem 7.4; Example 7.6",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: I는 이차체 정수환의 비영 이데알이고 N(I)는 소수. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ring-of-integers--application--unique-prime-ideal-factorization",
+    "source": "ring-of-integers",
+    "target": "unique-prime-ideal-factorization",
+    "type": "application",
+    "directed": true,
+    "description": "원소의 유일분해와 별개로 비영 이데알은 소이데알의 곱으로 유일하게 분해된다.",
+    "conditions": "여기서 검토한 증명 범위는 이차체 K의 최대 정수환 O_K, 비영 진이데알이다.",
+    "evidence": "Conrad Theorem 7.9가 존재를, Theorem 7.10이 유일성을 보인다.",
+    "limitations": "임의 부분환이나 임의 가환환에 같은 정리를 적용하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad"
+    ],
+    "sourceLocator": "§7, Theorems 7.9–7.10",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 여기서 검토한 증명 범위는 이차체 K의 최대 정수환 O_K, 비영 진이데알이다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-integers-minus-five--application--nonprincipal-ideal",
+    "source": "quadratic-integers-minus-five",
+    "target": "nonprincipal-ideal",
+    "type": "application",
+    "directed": true,
+    "description": "I=(2,1+√−5)는 비주이데알이며 I²=(2)이다.",
+    "conditions": "R=Z[√−5], s=√−5.",
+    "evidence": "N(I)=2이고 I=(α)이면 N(α)=2가 필요하나 a²+5b²=2는 정수해가 없다. I²=(4,2+2s,−4+2s); 생성원 차와 4로 2를 만들고 모든 생성원이 2의 배수이므로 (2)와 같다.",
+    "limitations": "비주이데알이 2개라는 뜻이 아니다. 이데알류의 군에서 [I]의 제곱이 항등류라는 사례다.",
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein",
+      "src-ant-chapter-05"
+    ],
+    "sourceLocator": "Stein Example 9.5.11; Conrad §4 ideal products; 5장 42–114초 및 math_verification.json",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: R=Z[√−5], s=√−5. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal--representation--complex-lattice",
+    "source": "ideal",
+    "target": "complex-lattice",
+    "type": "representation",
+    "directed": true,
+    "description": "허이차체 정수환의 비영 이데알은 복소평면의 계수 2 격자로 표현된다.",
+    "conditions": "K는 허이차체이고 하나의 복소 매장을 고정한다. I⊂O_K는 비영 정이데알.",
+    "evidence": "Conrad Theorem 4.1의 Z-모듈 생성 및 Stein §9.5.1의 이데알 기저를 사용한다.",
+    "limitations": "모든 복소 격자가 고정한 정수환의 이데알은 아니다. 실이차체는 여기의 평면 매장과 다르다.",
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "Conrad Theorem 4.1; Stein §9.5.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 허이차체이고 하나의 복소 매장을 고정한다. I⊂O_K는 비영 정이데알. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal-norm--representation--binary-quadratic-form",
+    "source": "ideal-norm",
+    "target": "binary-quadratic-form",
+    "type": "representation",
+    "directed": true,
+    "description": "이데알 기저에서 얻은 원소 노름을 N(I)로 나누면 정수 원시 형식이 된다.",
+    "conditions": "허이차체의 최대 정수환; 비영 이데알의 방향을 고정한 Z 기저 u,v.",
+    "evidence": "Stein Proposition 9.5.12는 Q_I=N(ux+vy)/N(I)의 정수 계수·원시성·체 판별식을 보인다.",
+    "limitations": "정규화 전 원시 노름식의 판별식과 혼동하지 않는다. N(I)는 격자 넓이의 정수환 대비 비율이다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.5.4, Proposition 9.5.12",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 허이차체의 최대 정수환; 비영 이데알의 방향을 고정한 Z 기저 u,v. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "equivalence-relation--specialization--proper-equivalence-of-forms",
+    "source": "equivalence-relation",
+    "target": "proper-equivalence-of-forms",
+    "type": "specialization",
+    "directed": true,
+    "description": "SL₂(Z) 변수변환의 궤도가 이차 형식의 정향 동치류를 이룬다.",
+    "conditions": "작용하는 행렬은 정수 계수이며 행렬식 +1이다.",
+    "evidence": "군 작용의 항등행렬·역행렬·합성으로 반사성·대칭성·추이성을 얻는다.",
+    "limitations": "표현하는 정수의 집합이 같다는 것만으로 정향 동치를 정의하지 않는다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.3 introduction; §9.2 equivalence under SL2(Z)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 작용하는 행렬은 정수 계수이며 행렬식 +1이다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "proper-equivalence-of-forms--derivation--quadratic-form-discriminant",
+    "source": "proper-equivalence-of-forms",
+    "target": "quadratic-form-discriminant",
+    "type": "derivation",
+    "directed": true,
+    "description": "정향 동치는 판별식을 보존하지만 같은 판별식은 동치의 충분조건이 아니다.",
+    "conditions": "Q는 정수 이차 형식이고 변수변환 M∈SL₂(Z).",
+    "evidence": "행렬식 공식 Δ(Q∘M)=(det M)²Δ(Q)를 사용한다. Δ=−20인 (1,0,5)와 (2,2,3)은 2의 표현 여부가 달라 비동치다.",
+    "limitations": "불변량이 같음을 완전한 구조 분류나 동치의 증거로 해석하지 않는다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "src-ant-chapter-06"
+    ],
+    "sourceLocator": "Stein §9.3 introduction; 6장 math_verification.json",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: Q는 정수 이차 형식이고 변수변환 M∈SL₂(Z). 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "invariant--specialization--quadratic-form-discriminant",
+    "source": "invariant",
+    "target": "quadratic-form-discriminant",
+    "type": "specialization",
+    "directed": true,
+    "description": "이차 형식의 판별식은 기저변환에 대한 불변량의 사례다.",
+    "conditions": "GL₂(Z) 변수변환에 한정한다.",
+    "evidence": "정수 가역 행렬은 det=±1이어서 판별식 변환의 제곱 인자가 1이다.",
+    "limitations": "일반 실수 선형변환에서는 판별식이 그대로 유지되지 않는다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.3, discriminant invariance",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: GL₂(Z) 변수변환에 한정한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "proper-equivalence-of-forms--application--reduced-positive-definite-form",
+    "source": "proper-equivalence-of-forms",
+    "target": "reduced-positive-definite-form",
+    "type": "application",
+    "directed": true,
+    "description": "각 양의 정부호 정향 동치류에서 유일한 축소 대표를 택한다.",
+    "conditions": "A>0, Δ<0; |B|≤A≤C와 경계 B≥0 규칙을 함께 적용한다.",
+    "evidence": "Stein Definition 9.3.1 및 Theorem 9.3.2의 존재·유일성, §9.3.2의 감소 알고리즘을 확인했다.",
+    "limitations": "부정부호 형식의 축소나 경계 부호를 생략한 형태로 일반화하지 않는다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.3, Definition 9.3.1, Theorem 9.3.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: A>0, Δ<0; |B|≤A≤C와 경계 B≥0 규칙을 함께 적용한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "reduced-positive-definite-form--application--class-number",
+    "source": "reduced-positive-definite-form",
+    "target": "class-number",
+    "type": "application",
+    "directed": true,
+    "description": "축소 대표의 유한 탐색으로 허이차체의 유수를 계산할 수 있다.",
+    "conditions": "기본 판별식 Δ<0, 원시 양의 정부호 형식.",
+    "evidence": "|B|≤A≤C에서 |Δ|=4AC−B²≥3A². Δ=−20이면 A=1,2만 가능하고 경계 중복을 제거하면 (1,0,5),(2,2,3) 두 개다.",
+    "limitations": "비원시 형식을 추가하거나 B 부호의 경계 중복을 따로 세지 않는다. 비기본 판별식은 대응 정수환의 범위가 달라진다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "src-ant-chapter-06"
+    ],
+    "sourceLocator": "Stein §9.4, §9.5.17; 6장 math_verification.json",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 기본 판별식 Δ<0, 원시 양의 정부호 형식. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal-class-group--isomorphism--proper-equivalence-of-forms",
+    "source": "ideal-class-group",
+    "target": "proper-equivalence-of-forms",
+    "type": "isomorphism",
+    "directed": true,
+    "description": "허이차체의 이데알류와 같은 기본 판별식의 원시 양의 정부호 형식류가 대응한다.",
+    "conditions": "최대 정수환 O_K의 기본 판별식 Δ<0; 기저의 방향과 부호 관례를 통일한다. 형식류에는 가우스 합성을 사용한다.",
+    "evidence": "Stein Theorem 9.5.17이 Cl⁺와 형식류의 대응을 준다. 허이차체에서는 비영 원소 노름이 양수여서 Cl⁺=Cl이다.",
+    "limitations": "개별 이데알과 개별 계수 삼중항의 일대일 대응이 아니다. 몫인 동치류 사이의 대응이다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.5.4, Propositions 9.5.12/9.5.15 and Theorem 9.5.17",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 최대 정수환 O_K의 기본 판별식 Δ<0; 기저의 방향과 부호 관례를 통일한다. 형식류에는 가우스 합성을 사용한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal-class-group--derivation--class-number",
+    "source": "ideal-class-group",
+    "target": "class-number",
+    "type": "derivation",
+    "directed": true,
+    "description": "이데알류군 전체의 원소 개수가 유수다.",
+    "conditions": "K는 이차 수체이며 정수환은 O_K.",
+    "evidence": "Stein §9.5의 유한 이데알류군과 §9.4의 유수 정의를 함께 사용한다.",
+    "limitations": "비주이데알 자체의 개수 또는 비주이데알류만의 개수가 아니다.",
+    "sourceIds": [
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "§9.4 Definition 9.4.3; §9.5 Definitions 9.5.9 and Theorem 9.5.17",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 이차 수체이며 정수환은 O_K. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "class-number--equivalence--unique-factorization-domain",
+    "source": "class-number",
+    "target": "unique-factorization-domain",
+    "type": "equivalence",
+    "directed": false,
+    "description": "이차체 정수환에서 유수 1과 원소의 유일분해는 동치다.",
+    "conditions": "K는 이차체; 최대 정수환 O_K의 보통 이데알류군에 대한 h_K=1.",
+    "evidence": "h_K=1은 모든 비영 정이데알이 주이데알임과 같다. Conrad Theorem 7.12가 이 조건과 원소의 유일분해를 연결한다.",
+    "limitations": "임의 환에 정의되지 않은 유수 개념을 적용하거나 수체의 부분 정수환에 같은 동치를 가정하지 않는다.",
+    "sourceIds": [
+      "ref-ant-conrad",
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "Conrad Theorem 7.12; Stein §9.5 ideal equivalence",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 이차체; 최대 정수환 O_K의 보통 이데알류군에 대한 h_K=1. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "complex-lattice--representation--fundamental-domain-lattice",
+    "source": "complex-lattice",
+    "target": "fundamental-domain-lattice",
+    "type": "representation",
+    "directed": true,
+    "description": "두 기저의 실수 계수 0≤s,t<1인 평행사변형으로 평면의 반복을 대표한다.",
+    "conditions": "u,v는 R 선형독립. 격자의 계수는 정수지만 기본 영역의 매개변수는 실수다.",
+    "evidence": "실수 기저 좌표의 각 성분에 floor를 빼면 반열린 영역의 유일한 대표를 얻는다.",
+    "limitations": "무한히 많은 점을 유한 개수로 줄이는 것이 아니다. 기본 영역도 무한한 연속적 점들을 가진다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-07"
+    ],
+    "sourceLocator": "Snowden Uniformization, lattice definition; 7장 7–43초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: u,v는 R 선형독립. 격자의 계수는 정수지만 기본 영역의 매개변수는 실수다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "equivalence-relation--specialization--lattice-translation-equivalence",
+    "source": "equivalence-relation",
+    "target": "lattice-translation-equivalence",
+    "type": "specialization",
+    "directed": true,
+    "description": "격자 평행이동으로 생기는 점들의 궤도가 동치류다.",
+    "conditions": "Λ는 C의 격자이고 z,w∈C 전체를 대상으로 한다.",
+    "evidence": "0∈Λ, −Λ=Λ, Λ+Λ=Λ로 세 동치 공리를 확인하고 동치류는 z+Λ이다.",
+    "limitations": "격자점만을 동일시하는 것으로 범위를 제한하지 않는다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-07"
+    ],
+    "sourceLocator": "Snowden Uniformization; 7장 20–43초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: Λ는 C의 격자이고 z,w∈C 전체를 대상으로 한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "lattice-translation-equivalence--representation--complex-torus",
+    "source": "lattice-translation-equivalence",
+    "target": "complex-torus",
+    "type": "representation",
+    "directed": true,
+    "description": "복소평면을 격자 평행이동류로 나누어 복소 원환면 C/Λ를 만든다.",
+    "conditions": "Λ는 계수 2의 이산 격자. 몫위상과 번역에서 내려오는 복소 국소좌표를 사용한다.",
+    "evidence": "Snowden Uniformization은 C/Λ가 종수 1 리만 곡면임을 명시한다.",
+    "limitations": "도넛의 3D 모양이나 유도 계량 자체를 원래 격자의 복소구조와 같다고 하지 않는다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "Snowden Uniformization; Sutherland §19.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: Λ는 계수 2의 이산 격자. 몫위상과 번역에서 내려오는 복소 국소좌표를 사용한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "riemann-surface--specialization--complex-torus",
+    "source": "riemann-surface",
+    "target": "complex-torus",
+    "type": "specialization",
+    "directed": true,
+    "description": "복소 원환면은 콤팩트한 종수 1 리만 곡면이다.",
+    "conditions": "C를 계수 2 복소 격자로 나눈 경우.",
+    "evidence": "Snowden의 C/Λ 서술과 Sutherland의 torus와 genus 1 Riemann surface 서술을 대조했다.",
+    "limitations": "구면이나 상반평면 등 모든 리만 곡면이 복소 원환면인 것은 아니다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "Snowden Uniformization; Sutherland §19.1 p.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: C를 계수 2 복소 격자로 나눈 경우. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "holomorphic-function--application--complex-structure",
+    "source": "holomorphic-function",
+    "target": "complex-structure",
+    "type": "application",
+    "directed": true,
+    "description": "정칙 평행이동을 전이함수로 사용해 평면의 복소좌표를 몫공간에 내릴 수 있다.",
+    "conditions": "λ∈Λ; 충분히 작은 열린집합은 서로 다른 격자 평행이동과 겹치지 않도록 택한다.",
+    "evidence": "번역 z↦z+λ의 도함수는 1이다. 겹침의 좌표변환이 이 번역이므로 정칙 국소좌표가 양립한다.",
+    "limitations": "전체 기본 영역이 하나의 전역 복소좌표라는 뜻이 아니다.",
+    "sourceIds": [
+      "ref-ant-snowden-tori",
+      "src-ant-chapter-07"
+    ],
+    "sourceLocator": "Snowden Uniformization; 7장 107–119초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: λ∈Λ; 충분히 작은 열린집합은 서로 다른 격자 평행이동과 겹치지 않도록 택한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "lattice-homothety--transformation--lattice-parameter-tau",
+    "source": "lattice-homothety",
+    "target": "lattice-parameter-tau",
+    "type": "transformation",
+    "directed": true,
+    "description": "첫 기저 u로 나누어 공통 크기와 방향을 제거한다.",
+    "conditions": "u≠0, Im(v/u)>0인 양의 방향 기저.",
+    "evidence": "Λ/u=Z+τZ를 기저의 정의에서 계산한다. Sutherland §19.1은 [1,τ]로의 정규화를 사용한다.",
+    "limitations": "τ 자체는 기저 선택에 의존하므로 아직 완전한 단일값 불변량이 아니다.",
+    "sourceIds": [
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "§19.1, first paragraph",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: u≠0, Im(v/u)>0인 양의 방향 기저. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "unimodular-basis-change--representation--modular-equivalence",
+    "source": "unimodular-basis-change",
+    "target": "modular-equivalence",
+    "type": "representation",
+    "directed": true,
+    "description": "방향 보존 정수 기저변환은 정규화 후 τ의 일차분수변환으로 나타난다.",
+    "conditions": "행렬식 1인 정수 기저변환과 Im τ>0; 분자·분모의 행렬 관례를 통일한다.",
+    "evidence": "(u,v)→(u,v+u)는 τ→τ+1, (u,v)→(v,−u)는 τ→−1/τ를 준다.",
+    "limitations": "기저변환은 같은 격자 집합을 유지하지만 정규화가 달라지면 표시된 정규화 격자는 복소수배로 달라질 수 있다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "Stein §9.3.1; Sutherland §19.1 SL2(Z) generators",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: 행렬식 1인 정수 기저변환과 Im τ>0; 분자·분모의 행렬 관례를 통일한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "modular-equivalence--application--complex-torus",
+    "source": "modular-equivalence",
+    "target": "complex-torus",
+    "type": "application",
+    "directed": true,
+    "description": "모듈러 동치인 τ들은 쌍정칙 동형인 복소 원환면을 나타낸다.",
+    "conditions": "τ,τ′∈H, 정규화 격자 Z+τZ와 Z+τ′Z.",
+    "evidence": "SL₂(Z) 작용을 격자 기저변환 및 공통 복소수배로 해석하고 Sutherland의 격자 상사 분류를 적용한다.",
+    "limitations": "τ≠τ′만으로 복소 원환면 비동형을 판정하지 않는다.",
+    "sourceIds": [
+      "ref-ant-sutherland-tori",
+      "ref-ant-stein"
+    ],
+    "sourceLocator": "Sutherland §19.1 Theorems 19.2–19.3; Stein §9.3.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: τ,τ′∈H, 정규화 격자 Z+τZ와 Z+τ′Z. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "lattice-homothety--equivalence--biholomorphism",
+    "source": "lattice-homothety",
+    "target": "biholomorphism",
+    "type": "equivalence",
+    "directed": false,
+    "description": "두 복소 원환면이 쌍정칙 동형일 필요충분조건은 그 격자들이 복소수배로 연결되는 것이다.",
+    "conditions": "Λ,Λ′는 C의 계수 2 격자; 원점 보존 동형은 z↦αz가 유도한다. 원점을 고정하지 않으면 번역을 추가한다.",
+    "evidence": "Sutherland §19.1은 homothety와 복소 원환면 동형을 분류한다.",
+    "limitations": "위상적 동형만을 묻는 경우에는 이 조건이 필요하지 않다.",
+    "sourceIds": [
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "§19.1, Theorems 19.2–19.3 and Hom(C/L1,C/L2) discussion",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: Λ,Λ′는 C의 계수 2 격자; 원점 보존 동형은 z↦αz가 유도한다. 원점을 고정하지 않으면 번역을 추가한다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "ideal-class-group--representation--complex-torus",
+    "source": "ideal-class-group",
+    "target": "complex-torus",
+    "type": "representation",
+    "directed": true,
+    "description": "고정한 허이차체의 이데알류는 그 이데알 격자에서 얻은 복소 원환면의 동형류에 대응한다.",
+    "conditions": "K는 고정한 허이차체, O_K의 비영 분수이데알을 하나의 복소 매장으로 격자로 본다.",
+    "evidence": "J=αI(α∈K×)이면 토리가 동형이다. 역으로 J=αI인 α∈C×가 있으면 0≠u∈I에 대해 α=(αu)/u∈K이므로 이데알류가 같다.",
+    "limitations": "전체 복소 원환면의 모듈라이 공간을 고정한 수체의 이데알류군과 동일시하지 않는다.",
+    "sourceIds": [
+      "ref-ant-stein",
+      "ref-ant-sutherland-tori"
+    ],
+    "sourceLocator": "Stein §9.5.3; Sutherland §19.1 homothety classification",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: K는 고정한 허이차체, O_K의 비영 분수이데알을 하나의 복소 매장으로 격자로 본다. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "quadratic-integers-minus-five--application--complex-torus",
+    "source": "quadratic-integers-minus-five",
+    "target": "complex-torus",
+    "type": "application",
+    "directed": true,
+    "description": "R과 I=(2,1+√−5)는 위상은 같아도 복소구조가 다른 두 원환면을 준다.",
+    "conditions": "τ1=i√5, τ2=(1+i√5)/2, 각 격자에서 만든 C/Λ.",
+    "evidence": "SL₂(Z) 동치를 가정해 계수를 비교하면 d²+5c²=2가 필요하나 정수해가 없다. 기존 7장 math_verification.json의 정확한 계산을 재사용했다.",
+    "limitations": "모든 복소 원환면이 두 종류라는 뜻이 아니며 단순한 도넛 크기 차이로 복소구조를 묘사하지 않는다.",
+    "sourceIds": [
+      "ref-ant-sutherland-tori",
+      "ref-ant-stein",
+      "src-ant-chapter-07"
+    ],
+    "sourceLocator": "Sutherland §19.1; Stein Example 9.5.11; 7장 math_verification.json",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-02: AI 초안을 문헌의 표시 구간 및 명시한 직접 계산과 대조했다. 검토 범위: τ1=i√5, τ2=(1+i√5)/2, 각 격자에서 만든 C/Λ. 자료를 연결한 경로 자체를 증명으로 사용하지 않았다."
+  },
+  {
+    "id": "algebraic-number-theory--shared_strategy--decomposition",
+    "source": "algebraic-number-theory",
+    "target": "decomposition",
+    "type": "shared_strategy",
+    "directed": true,
+    "description": "원소에서 이데알·동치류·복소공간으로 대상을 바꾸어 기존 분해 문제를 다시 표현한다.",
+    "conditions": "이차체를 다룬 이번 1–7장 사례의 문제 해결 흐름에 대한 해석이다.",
+    "evidence": "영상의 확정 원고는 수의 확장→유일분해 실패→이데알→형식류→복소 원환면 순서로 전개된다.",
+    "limitations": "공통 전략의 교육적 분류일 뿐 정리의 논리적 동치나 다른 분야에 대한 보편 정리가 아니다.",
+    "sourceIds": [
+      "src-ant-chapter-01",
+      "src-ant-chapter-05",
+      "src-ant-chapter-07"
+    ],
+    "sourceLocator": "1장 및 5–7장 확정 원고",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [
+      "이 전략이 다른 정수환이나 표현 문제에서 유효하려면 어떤 추가 조건이 필요한가?"
+    ]
   }
 ]

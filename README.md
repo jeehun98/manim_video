@@ -2511,3 +2511,15 @@ python scripts/render.py unity01
 ```
 
 최종 영상은 178초, 1080×1920, 60fps이며 자막이 포함된 무음 영상이다.
+
+
+### 서로소 확률에서 발견하는 원주율 (`coprime01`)
+
+175초 · 9:16 · 1080×1920 · 60fps · TTS 미제공으로 무음. 소스와 확정 대본은 `episodes/coprime01_visible_lattice/`.
+
+```powershell
+python scripts/render.py coprime01 --preview
+python scripts/render.py coprime01
+```
+
+독립 장면: `python episodes/coprime01_visible_lattice/build.py --preview --scenes 03,08,11,13,17`
