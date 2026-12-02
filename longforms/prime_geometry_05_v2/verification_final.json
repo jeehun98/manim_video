@@ -1,0 +1,141 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_05_v2_long.mp4",
+  "duration": 210,
+  "frames": 12600,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 36,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "2fd0433282e3794220bd25f2166eb1349a4eff13b6df9ea68321a34ec625ca75",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 1200,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 20.000000000000146,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 840,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 14.000000000000275,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 1560,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 25.999999999999805,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 1080,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 18.00000000000026,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 1140,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 19.000000000000203,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 720,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 12.000000000000176,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 1260,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 21.00000000000009,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 12,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 13,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    }
+  ],
+  "visual_review": {
+    "preview_scenes": [
+      2,
+      3,
+      6,
+      8,
+      9,
+      12
+    ],
+    "final_scenes": [
+      2,
+      11,
+      12,
+      13
+    ],
+    "result": "lattice multiplication, principal product, nonprincipality, two ideal inclusions, prime factor alignment, normalized norm and fixed-lattice basis changes reviewed"
+  },
+  "captions": "36 supplied sentences and end times in separate SRT; equations and terminology on screen",
+  "display_chapter": 5,
+  "narrative_chapter": 5,
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

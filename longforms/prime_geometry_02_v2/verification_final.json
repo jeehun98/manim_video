@@ -1,0 +1,123 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_02_v2_long.mp4",
+  "duration": 128,
+  "frames": 7680,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 21,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "3c893e08aca722d71b5812eab975d97b2a0aa23e5f4c9d4dd36208a396eb85fa",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 1080,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 18.00000000000026,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 420,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 6.9999999999999805,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 960,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 16.000000000000373,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 240,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 3.9999999999999907,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    }
+  ],
+  "visual_review": {
+    "preview_scenes": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "final_scenes": [
+      1,
+      5,
+      9,
+      11
+    ],
+    "result": "conjugate vectors, rotation and scaling, norm definition, prime 3 and remainder transition reviewed"
+  },
+  "captions": "21 supplied sentences in separate SRT; equations and terminology on screen",
+  "reuse": "Scene 9 object nesting corrected and rerendered; ten unchanged final clips retained after exact source replacement and old hash verification.",
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "display_chapter": 2,
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

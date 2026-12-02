@@ -1,0 +1,37 @@
+{
+  "reduced_forms": [
+    [
+      1,
+      0,
+      5
+    ],
+    [
+      2,
+      2,
+      3
+    ]
+  ],
+  "representations_of_2": [
+    [],
+    [
+      [
+        -1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "proper_basis_determinant": 1,
+  "boundary_shear": "Q_minus(x+y,y)=Q_plus(x,y); determinant 1",
+  "gaussian_shear": "Q_k=x^2+2kxy+(k^2+1)y^2; discriminant -4",
+  "ideal_normalization": "Delta_I=-4*(Area_I/N(I))^2=-20; Area_I=2sqrt(5), N(I)=2",
+  "scope": "Primitive positive definite integral forms modulo SL2(Z), fundamental discriminant -20; ideal classes of O_K, K=Q(sqrt(-5)).",
+  "sources": [
+    "https://wstein.org/edu/Fall2002/124/stein/main.pdf#page=120",
+    "https://www.iiserkol.ac.in/~kaneenika/Number-Theory-notes.pdf#page=80",
+    "https://kconrad.math.uconn.edu/blurbs/gradnumthy/quadraticgrad.pdf"
+  ]
+}

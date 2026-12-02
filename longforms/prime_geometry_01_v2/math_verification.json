@@ -1,0 +1,64 @@
+{
+  "circle5_points": 8,
+  "circle3_points": 0,
+  "old_form_solutions": [],
+  "new_form_solutions": [
+    [
+      -2,
+      1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      -1
+    ]
+  ],
+  "normalization_index": 2,
+  "equivalent_forms": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      6,
+      7
+    ]
+  ],
+  "discriminants": [
+    -20,
+    -20
+  ],
+  "square_residues": {
+    "5": [
+      0,
+      1,
+      4
+    ],
+    "7": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "irreducibility_of_6_factors": {
+    "factor_norms": [
+      4,
+      9,
+      6,
+      6
+    ],
+    "norm_2_elements": [],
+    "norm_3_elements": [],
+    "units": "±1"
+  }
+}

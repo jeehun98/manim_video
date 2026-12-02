@@ -1,0 +1,163 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_06_v2_long.mp4",
+  "duration": 226,
+  "frames": 13560,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 40,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "b7e1fb097aaec0b6a9cbdbeb9a69938770b99351466a8357119c26e7813275b2",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 1440,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 23.99999999999992,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 720,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 12.000000000000176,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 1320,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 22.000000000000032,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 1140,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 19.000000000000203,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 1320,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 22.000000000000032,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 12,
+      "frames_checked": 840,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 14.000000000000275,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 13,
+      "frames_checked": 840,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 14.000000000000275,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 14,
+      "frames_checked": 960,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 16.000000000000373,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 15,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    }
+  ],
+  "display_chapter": 6,
+  "narrative_chapter": 6,
+  "visual_review": {
+    "preview_scenes": [
+      3,
+      4,
+      6,
+      8,
+      11,
+      15
+    ],
+    "final_scenes": [
+      1,
+      7,
+      10,
+      12,
+      14,
+      15
+    ],
+    "result": "passed; final summary arrow clearance and enlarged paired-edge domain corrected",
+    "targeted_rerender": [
+      14,
+      15
+    ],
+    "reuse": "Clips 01-13 have identical scene branches and dependencies; previous full-source digests verified before updating stamps."
+  },
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

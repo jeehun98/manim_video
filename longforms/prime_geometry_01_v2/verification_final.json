@@ -1,0 +1,123 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_01_v2_long.mp4",
+  "duration": 107,
+  "frames": 6420,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 15,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "092d6b0fb26e5cbe306c4dcf54798a61af667dd37cf4475c0e309a8646673a86",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 1200,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 20.000000000000146,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 420,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 6.9999999999999805,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 300,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 4.999999999999988,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equations and terminology on screen"
+    }
+  ],
+  "visual_review": {
+    "preview_scenes": [
+      5,
+      8,
+      9,
+      10
+    ],
+    "final_scenes": [
+      1,
+      2,
+      3,
+      11
+    ],
+    "result": "equations and terminology clear; final ideal lattice separated from its label; no narration burned into video"
+  },
+  "reuse": "Only changed scenes 3 and then 11 rerendered after narrow source changes; unchanged scene fingerprints migrated after exact replacement and old hash verification.",
+  "captions": "separate SRT, 15 supplied sentence boundaries",
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "display_chapter": 1,
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

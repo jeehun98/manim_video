@@ -1,3 +1,23 @@
+- [대수적 정수론 1–7장 음성 통합 롱폼](prime_geometry_full_01_07/README.md): 번호별 MP3를 각 장에 먼저 결합한 뒤 통합. 1080p60·MP4 챕터·통합 SRT·유튜브 설명. `python longforms/prime_geometry_full_01_07/build.py`.
+
+- [복소 원환면 · 7장 / 화면 Chapter 7](prime_geometry_07_v2/README.md): 확정 25문장·160초, 16:9 1080p60, 무음·별도 SRT. `python longforms/prime_geometry_07_v2/build.py --jobs 3`.
+
+## 동치 관계와 불변량 — 개정본 (화면 Chapter 6)
+
+- 소스: `prime_geometry_06_v2/` · 226초 · 확정 발화시간 준수 · 무음
+- 실행: `python longforms/prime_geometry_06_v2/build.py --jobs 3`
+- 결과: `exports/prime_geometry_06_v2_long.mp4` 및 `.srt`
+
+- [이데알과 유일분해의 복원 · 5장 / 화면 Chapter 5](prime_geometry_05_v2/README.md): 확정 36문장·210초, 16:9 1080p60, 무음·수식 및 용어 중심·별도 SRT. `py -3.12 longforms/prime_geometry_05_v2/build.py --jobs 3`.
+
+- [수 체계의 확장과 유일분해의 실패 · 새 4장](prime_geometry_04_v2/README.md): 새 확정 29문장·164초, 16:9 1080p60, 무음·수식 및 용어 중심·별도 SRT. 기존 4장 보존. `py -3.12 longforms/prime_geometry_04_v2/build.py --jobs 3`.
+
+- [소수의 분해 가능성을 결정하는 산술적 규칙 · 새 3장](prime_geometry_03_v2/README.md): 새 확정 26문장·164초, 16:9 1080p60, 무음·수식 및 용어 중심·별도 SRT. 기존 3장 보존. `py -3.12 longforms/prime_geometry_03_v2/build.py --jobs 3`.
+
+- [가우스 정수와 노름 · 새 2장](prime_geometry_02_v2/README.md): 새 확정 21문장·128초, 16:9 1080p60, 무음·수식 및 용어 중심·별도 SRT. 기존 2장 보존. `py -3.12 longforms/prime_geometry_02_v2/build.py --jobs 3`.
+
+- [수 체계의 확장과 산술적 구조의 변화 · 새 1장](prime_geometry_01_v2/README.md): 새 확정 15문장·107초, 16:9 1080p60, 무음·수식 및 용어 중심·별도 SRT. 기존 1장 보존. `py -3.12 longforms/prime_geometry_01_v2/build.py --jobs 3`.
+
 - [원에서 타원으로, 달라지는 소수의 산술적 성질 · 4장](prime_geometry_04/README.md): 확정 20문장·112초, 16:9 1080p60, 무음·전체 자막. `py -3.12 longforms/prime_geometry_04/build.py --jobs 3`.
 
 - [제곱수의 나머지와 이차 상호법칙 · 3장](prime_geometry_03/README.md): 확정 17문장·107초, 16:9 1080p60, 무음·전체 자막. `python longforms/prime_geometry_03/build.py --jobs 3`.

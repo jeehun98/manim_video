@@ -1,0 +1,103 @@
+{
+  "ideal_indices": [
+    2,
+    3,
+    3
+  ],
+  "ideal_product_hnf": {
+    "p2": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "qr": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "pq": [
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "pr": [
+      [
+        6,
+        5
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "principal_6": [
+    [
+      6,
+      0
+    ],
+    [
+      0,
+      6
+    ]
+  ],
+  "ideal_closure_verified": true,
+  "normalized_form": [
+    2,
+    2,
+    3
+  ],
+  "equivalent_forms": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      6,
+      7
+    ],
+    [
+      2,
+      10,
+      15
+    ]
+  ],
+  "old_norm7_solutions": [],
+  "new_form7_solutions": [
+    [
+      -2,
+      1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      -1
+    ]
+  ],
+  "actual_norm_at_11": 14,
+  "normalized_norm_at_11": 7
+}

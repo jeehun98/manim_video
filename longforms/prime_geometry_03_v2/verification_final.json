@@ -1,0 +1,139 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\prime_geometry_03_v2_long.mp4",
+  "duration": 164,
+  "frames": 9840,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "sentences": 26,
+  "audio": "not supplied; silent",
+  "decode": "passed",
+  "timing": "all supplied sentence boundaries preserved; no gaps or overlaps",
+  "source_sha256": "a38d7dcf0acd10c1f422ce0cf186d9720f2254511de164ee7bcd3cb1cf58ba7f",
+  "frame_geometry": [
+    {
+      "scene": 1,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 2,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 3,
+      "frames_checked": 480,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 7.999999999999977,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 4,
+      "frames_checked": 840,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 14.000000000000275,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 5,
+      "frames_checked": 1260,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 21.00000000000009,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 6,
+      "frames_checked": 660,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 11.000000000000126,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 7,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 8,
+      "frames_checked": 360,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 5.999999999999984,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 9,
+      "frames_checked": 780,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 13.000000000000226,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 10,
+      "frames_checked": 900,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 15.000000000000325,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 11,
+      "frames_checked": 1320,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 22.000000000000032,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 12,
+      "frames_checked": 540,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 9.000000000000027,
+      "caption_mode": "separate SRT; equation-led"
+    },
+    {
+      "scene": 13,
+      "frames_checked": 600,
+      "caption_width": 0,
+      "caption_height": 0,
+      "duration": 10.000000000000076,
+      "caption_mode": "separate SRT; equation-led"
+    }
+  ],
+  "visual_review": {
+    "preview_scenes": [
+      4,
+      7,
+      10,
+      11,
+      13
+    ],
+    "final_scenes": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "result": "necessary-condition label, inverse conditions, reciprocity fractions, lower terminology and final basis reviewed; no overlaps or frame exits"
+  },
+  "captions": "26 supplied sentences and end times in separate SRT; equations and terminology on screen",
+  "caption_mode": "burned-in narration; standard mathematical notation; see verification_caption_patch.json",
+  "display_chapter": 3,
+  "postprocess": "Footer narration and chapter-header patch; original render validation retained."
+}

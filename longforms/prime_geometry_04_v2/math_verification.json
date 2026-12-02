@@ -1,0 +1,90 @@
+{
+  "factor_elements": [
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "norms": [
+    4,
+    9,
+    6,
+    6
+  ],
+  "norm_factor_pairs": {
+    "4": [
+      [
+        2,
+        2
+      ]
+    ],
+    "9": [
+      [
+        3,
+        3
+      ]
+    ],
+    "6": [
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "norm2_solutions": [],
+  "norm3_solutions": [],
+  "units": [
+    [
+      -1,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "norm5_solutions": [
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "multiplicativity_checked": true,
+  "nonassociate_factor_norm_multisets": [
+    [
+      4,
+      9
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "principal_2R_basis": [
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "principal_2R_index": 4
+}
