@@ -499,3 +499,22 @@ longforms/<ID>_<slug>/
 - [구간 03 — 리만 곡면에서 균일화 정리까지](complex_geometry_03/README.md): 사용자 확정 219초·46문장, 12개 독립 씬, 1920×1080·30fps, 전체 자막 포함 무음. 두 겹의 교차 연결·국소좌표·원환면 보편피복·실제 케일리 변환. 실행: `python longforms/complex_geometry_03/build.py`. 결과: `exports/complex_geometry_03.mp4`.
 
 - [구간 04 — 쌍곡 거리의 유도와 푸앵카레 원판](complex_geometry_04/README.md): 사용자 확정 243초·49문장, 14개 독립 씬, 1920×1080·30fps, 전체 자막 포함 무음. 실제 원판 자기동형·불변 계량·같은 거리의 눈금·경계의 무한한 거리. 실행: `python longforms/complex_geometry_04/build.py`. 결과: `exports/complex_geometry_04.mp4`.
+
+
+- [해석적 정수론 · Chapter 0 — 정수를 연구하는 데 왜 함수를 사용하는가?](analytic_number_theory/chapter_00/README.md): 확정 18문장·120초,9개 독립 씬,16:9 1080p60,전체 자막·무음. `python longforms/analytic_number_theory/chapter_00/build.py`.
+
+- [해석적 정수론 Chapter 1 — 정수의 정보를 함수로](analytic_number_theory/chapter_01/README.md): 확정 14문장·78초·8씬·1080p60·무음. `python longforms/analytic_number_theory/chapter_01/build.py`.
+
+- [해석적 정수론 Chapter 2 — 함수의 곱셈과 자연수의 곱셈 구조](analytic_number_theory/chapter_02/README.md): 확정 107초·17문장·1080p60·무음. `python longforms/analytic_number_theory/chapter_02/build.py`.
+
+- [해석적 정수론 Chapter 3 — 자연수의 유일분해와 오일러 곱](analytic_number_theory/chapter_03/README.md): 확정 152초·28문장·1080p60·무음. `python longforms/analytic_number_theory/chapter_03/build.py`.
+
+- [해석적 정수론 Chapter 4 — 로그미분과 소수 분포의 새로운 표현](analytic_number_theory/chapter_04/README.md): 확정 179초·30문장·1080p60·무음. `python longforms/analytic_number_theory/chapter_04/build.py`.
+
+- [해석적 정수론 Chapter 5 — 복소수로의 확장과 함수의 해석학적 구조](analytic_number_theory/chapter_05/README.md): 확정 148초·24문장·1080p60·무음. `python longforms/analytic_number_theory/chapter_05/build.py`.
+
+- [해석적 정수론 Chapter 6 — 복소적분을 통한 산술적 정보의 복원](analytic_number_theory/chapter_06/README.md): 확정 205초·33문장·22씬·1080p60·무음. `python longforms/analytic_number_theory/chapter_06/build.py`.
+
+- [해석적 정수론 Chapter 7 — 전체적인 규칙에서 세부적인 변동으로](analytic_number_theory/chapter_07/README.md): 확정 130초·20문장·17씬·1080p60·무음. `python longforms/analytic_number_theory/chapter_07/build.py`.
+
+- [해석적 정수론 0–7장 음성 통합 롱폼](analytic_number_theory/full_00_07/README.md): 장별 MP3 결합 후 연결·1080p60·통합 SRT·MP4 챕터·유튜브 설명. `python longforms/analytic_number_theory/full_00_07/build.py`.

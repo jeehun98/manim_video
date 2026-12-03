@@ -1,0 +1,7 @@
+{
+  "source": "mpmath.zetazero(k), k=1..500",
+  "precision_dps": 20,
+  "count": 500,
+  "first": 14.134725141734695,
+  "last": 811.1843588465063
+}

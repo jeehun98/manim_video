@@ -1,0 +1,49 @@
+{
+  "Lambda_examples": {
+    "1": 0.0,
+    "2": 0.6931471805599453,
+    "4": 0.6931471805599453,
+    "8": 0.6931471805599453,
+    "12": 0.0,
+    "16": 0.6931471805599453,
+    "27": 1.0986122886681098
+  },
+  "cumulative_examples": {
+    "100": {
+      "pi": 25,
+      "theta": 83.72839039906393,
+      "psi": 94.0453112293574,
+      "ratio": 0.940453112293574
+    },
+    "1000": {
+      "pi": 168,
+      "theta": 956.2452651200589,
+      "psi": 996.6809122471755,
+      "ratio": 0.9966809122471755
+    },
+    "10000": {
+      "pi": 1229,
+      "theta": 9895.991379156982,
+      "psi": 10013.396693263108,
+      "ratio": 1.0013396693263108
+    },
+    "100000": {
+      "pi": 9592,
+      "theta": 99685.38926861253,
+      "psi": 100051.56402565801,
+      "ratio": 1.00051564025658
+    }
+  },
+  "independent_check": "psi(n)=log(lcm(1,...,n)) for n=10,30,100",
+  "derivative_identity": "-d/ds [(1/k)exp(-ks log p)]=log p * p^(-ks)",
+  "pole_ratios_at_1_01": {
+    "zeta": 1.005779433384968,
+    "negative_log_derivative": 0.9942465464327015
+  },
+  "conditions": "Real s>1 for displayed series; s approaches 1 only from the right; psi~x is known PNT-equivalent theorem, not proved by numerical plots; additional analytic hypotheses required for Tauberian implication",
+  "sources": [
+    "https://dlmf.nist.gov/27.4#E12",
+    "https://dlmf.nist.gov/27.12"
+  ],
+  "atlas": "No matching existing record"
+}

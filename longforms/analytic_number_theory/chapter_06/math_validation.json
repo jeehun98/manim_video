@@ -1,0 +1,29 @@
+{
+  "x": 6.5,
+  "selected_divisor_sum": 14,
+  "divisor_sums": {
+    "100": 482,
+    "1000": 7069,
+    "10000": 93668
+  },
+  "decay": {
+    "n=4": "left",
+    "n=8": "right"
+  },
+  "kernel": "symmetric T to infinity; c>0; x/n !=1",
+  "perron": "c in absolute convergence half plane; x positive noninteger",
+  "pole_residue": "x; not the whole integral",
+  "double_pole_residue": "x ln x + (2 gamma - 1)x",
+  "PNT": "zero-free Re(s)=1 except pole; remainder estimates required",
+  "sources": [
+    "https://dlmf.nist.gov/27.11",
+    "https://math.berkeley.edu/~ltomczak/notes/Mich2022/AnaNT_Notes.pdf"
+  ],
+  "double_pole_cauchy_check": {
+    "x": 6.5,
+    "samples": 96,
+    "numerical": 13.170517793580272,
+    "expected": 13.170517793580272,
+    "error": 1.2189990347468673e-24
+  }
+}

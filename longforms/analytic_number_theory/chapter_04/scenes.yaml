@@ -1,0 +1,60 @@
+title: 로그미분과 소수 분포의 새로운 표현
+duration: 179
+fps: 60
+scenes:
+  - id: '01'
+    start: 0
+    end: 15
+    class: Shot01
+  - id: '02'
+    start: 15
+    end: 28
+    class: Shot02
+  - id: '03'
+    start: 28
+    end: 43
+    class: Shot03
+  - id: '04'
+    start: 43
+    end: 61
+    class: Shot04
+  - id: '05'
+    start: 61
+    end: 74
+    class: Shot05
+  - id: '06'
+    start: 74
+    end: 83
+    class: Shot06
+  - id: '07'
+    start: 83
+    end: 96
+    class: Shot07
+  - id: '08'
+    start: 96
+    end: 104
+    class: Shot08
+  - id: '09'
+    start: 104
+    end: 117
+    class: Shot09
+  - id: '10'
+    start: 117
+    end: 124
+    class: Shot10
+  - id: '11'
+    start: 124
+    end: 132
+    class: Shot11
+  - id: '12'
+    start: 132
+    end: 158
+    class: Shot12
+  - id: '13'
+    start: 158
+    end: 173
+    class: Shot13
+  - id: '14'
+    start: 173
+    end: 179
+    class: Shot14

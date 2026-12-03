@@ -1,0 +1,24 @@
+{
+  "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_07_long.mp4",
+  "duration": 130,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "frames": 7800,
+  "scene_count": 17,
+  "caption_count": 20,
+  "audio": "silent; no TTS supplied",
+  "caption_timing": "All approved starts and ends preserved, rendered onset within one frame",
+  "caption_bounds": "All within x ±7.3, y -4.2 to -3.0",
+  "decode": "Passed in build.py",
+  "visual_review": "Seventeen scene end states; representative animation 03/04/05/06/10/16; final keyframes inspected; final keyframes inspected",
+  "sources": {
+    "scene.py": "705a8dade1eb8b2fd04de80669f8c9dd71a3be921238799517ce3ab259fbfe2b",
+    "build.py": "55961e998bc392185bcf92e52e6433504f15c281d243aff07d9fc65f64a25efd",
+    "timing.json": "87446fdc80d9f57b6e1aefa5201f01b309de5ea784bea41855bccc5e27bcab9d",
+    "math_validation.json": "25ea4a28647dd5b7d07a6de98163930b3eda98d00efccbc95f498cdba50f87f7",
+    "math_values.npz": "a42a85b637329338a8d1ab2cbfc592c9b09ad20653e59fb2f4f1d4147353dc62"
+  }
+}

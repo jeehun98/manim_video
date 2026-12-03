@@ -1,0 +1,33 @@
+{
+  "duration": 120,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 7200,
+  "scene_count": 9,
+  "caption_sentences": 18,
+  "audio": "silent; TTS not provided",
+  "decode_check": "passed by build.py after revised scene 02 assembly",
+  "caption_timing": "approved sentence boundaries within one frame",
+  "caption_bounds": {
+    "left": -7.1,
+    "right": 7.1,
+    "bottom": -3.9887915333891835,
+    "top": -3.3112084666108164
+  },
+  "source_sha256": {
+    "scene.py": "78233e675eb0249ef38727f16e09578cee46feff31df006b8b33089aa6a6f8b6",
+    "timing.json": "4bd3eb7b16790e24d29bdfc80ca3410d32fd8fe2abb12bb234ffb8da7d8dc241",
+    "build.py": "0844a10718eac0fb643168e5cd19add27ab74988e8ce8adb05a6942a76d3ed60",
+    "math_values.npz": "7487250ab2d27a197a72485a7bb8195e460ad7286b54dce2a90cd481e4d4ace8"
+  },
+  "visual_review": [
+    "integer arithmetic examples",
+    "revised average divisor count layout",
+    "same-scale infinite sets",
+    "reciprocal length bars",
+    "log-scale partial sums",
+    "actual prime reciprocal sums",
+    "function handoff"
+  ]
+}

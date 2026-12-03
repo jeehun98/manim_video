@@ -1,0 +1,56 @@
+title: 자연수의 유일분해와 오일러 곱
+duration: 152
+fps: 60
+scenes:
+  - id: '01'
+    start: 0
+    end: 16
+    class: Shot01
+  - id: '02'
+    start: 16
+    end: 23
+    class: Shot02
+  - id: '03'
+    start: 23
+    end: 41
+    class: Shot03
+  - id: '04'
+    start: 41
+    end: 52
+    class: Shot04
+  - id: '05'
+    start: 52
+    end: 66
+    class: Shot05
+  - id: '06'
+    start: 66
+    end: 74
+    class: Shot06
+  - id: '07'
+    start: 74
+    end: 91
+    class: Shot07
+  - id: '08'
+    start: 91
+    end: 97
+    class: Shot08
+  - id: '09'
+    start: 97
+    end: 110
+    class: Shot09
+  - id: '10'
+    start: 110
+    end: 118
+    class: Shot10
+  - id: '11'
+    start: 118
+    end: 128
+    class: Shot11
+  - id: '12'
+    start: 128
+    end: 136
+    class: Shot12
+  - id: '13'
+    start: 136
+    end: 152
+    class: Shot13

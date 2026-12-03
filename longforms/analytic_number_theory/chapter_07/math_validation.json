@@ -1,0 +1,35 @@
+{
+  "zero_pairs": 100,
+  "source": "mpmath.zetazero; computed, not arbitrary coordinates",
+  "first_zero": [
+    0.5,
+    14.134725141734695
+  ],
+  "last_zero": [
+    0.5,
+    236.5242296658162
+  ],
+  "sampled_zeta_residuals": [
+    6.668186342283779e-16,
+    2.8131536393153893e-14,
+    4.97620380686359e-14
+  ],
+  "pair_identity_max_error": 1.27675647831893e-15,
+  "approximation_RMS_away_from_integers": {
+    "0": 0.7148538526892961,
+    "1": 0.606077963913122,
+    "5": 0.4493006200194268,
+    "20": 0.2585606988228044,
+    "100": 0.09066197822011661
+  },
+  "grid": "3600 logarithmically spaced samples, 2.05 <= x <= 40",
+  "correction": "-ln(2pi)-0.5 ln(1-x^-2)",
+  "sum": "symmetric |Im rho|<T limit, counted with multiplicity",
+  "jump": "psi0 is the average of left and right limits",
+  "zero_residue": "-m*x^rho/rho; displayed computed zeros have m=1",
+  "RH": "hypothesis, not established by displaying computed zeros",
+  "sources": [
+    "https://dlmf.nist.gov/25.16",
+    "https://www.claymath.org/millennium/riemann-hypothesis/"
+  ]
+}

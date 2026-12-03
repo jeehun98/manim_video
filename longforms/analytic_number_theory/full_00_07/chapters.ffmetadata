@@ -1,0 +1,42 @@
+;FFMETADATA1
+title=정수를 연구하는데 왜 함수를 사용하는가?｜해석적 정수론과 리만 가설
+[CHAPTER]
+TIMEBASE=1/60
+START=0
+END=7213
+title=정수를 연구하는 데 왜 함수를 사용하는가?
+[CHAPTER]
+TIMEBASE=1/60
+START=7213
+END=11951
+title=산술함수와 디리클레 급수
+[CHAPTER]
+TIMEBASE=1/60
+START=11951
+END=18387
+title=곱셈 구조와 디리클레 합성곱
+[CHAPTER]
+TIMEBASE=1/60
+START=18387
+END=27538
+title=자연수의 유일분해와 오일러 곱
+[CHAPTER]
+TIMEBASE=1/60
+START=27538
+END=38291
+title=로그미분과 소수 분포의 새로운 표현
+[CHAPTER]
+TIMEBASE=1/60
+START=38291
+END=47208
+title=복소수로의 확장과 함수의 해석학적 구조
+[CHAPTER]
+TIMEBASE=1/60
+START=47208
+END=59545
+title=복소적분을 통한 산술적 정보의 복원
+[CHAPTER]
+TIMEBASE=1/60
+START=59545
+END=67346
+title=전체적인 규칙에서 세부적인 변동으로

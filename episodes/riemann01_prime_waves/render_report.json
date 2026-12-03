@@ -1,0 +1,34 @@
+{
+  "duration": 174,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 10440,
+  "scene_count": 12,
+  "caption_sentences": 31,
+  "audio": "silent; TTS not provided",
+  "decode_check": "passed by build.py",
+  "caption_timing": "all sentence starts within one frame; exact approved scene/sentence endpoints",
+  "caption_bounds": {
+    "left": -3.7250000000000005,
+    "right": 3.325,
+    "bottom": -6.765276479433103,
+    "top": -5.234723520566896
+  },
+  "zero_pairs": 500,
+  "source_sha256": {
+    "scene.py": "3d3fb4e5b3f6c16d4e0fa0ce1aafa167db06181f10ee0663ef5ed06548487132",
+    "timing.json": "8e0c731baa0cef3aa7a97cff322663f2f27a5c25e49b4af6aa2a9cd1a68aad3b",
+    "build.py": "c3c90d02f338144aeaa4a69158712bd5849f3b6b5f709126293ccff3ea19ec4f",
+    "waves.npz": "e83145d6fe8936e129e9cf380cf173b67d8d37f435e16ddbfe3cad8a99f7490e",
+    "zeta_gammas.npy": "432eb7ac8d5b60e668c2d0cb5c41565b5e5de03372c498058867dd9200b98199"
+  },
+  "visual_review": [
+    "trend removal",
+    "conjugate zeros to actual logarithmic wave",
+    "500-pair corrected reconstruction",
+    "long caption and hypothetical coordinates",
+    "same-scale amplitude comparison",
+    "RH conclusion"
+  ]
+}

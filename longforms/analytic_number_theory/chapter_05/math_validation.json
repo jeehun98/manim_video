@@ -1,0 +1,38 @@
+{
+  "zeros": [
+    [
+      0.5,
+      14.134725141734695
+    ],
+    [
+      0.5,
+      21.022039638771556
+    ],
+    [
+      0.5,
+      25.01085758014569
+    ]
+  ],
+  "zero_residuals": [
+    2.2836537869615232e-36,
+    1.1455108723347158e-35,
+    6.84204675682495e-36
+  ],
+  "signs": {
+    "zero_order_m": "-m/(s-a)-g prime/g",
+    "pole_order_q": "+q/(s-a)-g prime/g"
+  },
+  "contour_error": 8.769473929878376e-07,
+  "verified": [
+    "complex power decomposition",
+    "2^-s 6^-s=12^-s",
+    "local derivative signs for multiplicities1,2,3",
+    "counterclockwise residue integral"
+  ],
+  "conditions": "meromorphic functions, g analytic and g(a) nonzero; original zeta series Re(s)>1; analytic continuation on C except s=1; actual computed zeros shown as examples without claiming RH",
+  "sources": [
+    "https://dlmf.nist.gov/25.2",
+    "https://dlmf.nist.gov/1.10"
+  ],
+  "atlas": "No matching record"
+}
