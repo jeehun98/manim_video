@@ -1297,5 +1297,736 @@
     "questions": [
       "이 전략이 다른 정수환이나 표현 문제에서 유효하려면 어떤 추가 조건이 필요한가?"
     ]
+  },
+  {
+    "id": "generating-function--specialization--dirichlet-series",
+    "source": "generating-function",
+    "target": "dirichlet-series",
+    "type": "specialization",
+    "directed": true,
+    "description": "디리클레 급수는 산술 계수를 담는 생성함수의 한 종류다.",
+    "conditions": "수렴 영역 또는 형식적 해석을 명시한다.",
+    "evidence": "DLMF는 27.4.4를 Dirichlet generating function으로 정의한다.",
+    "limitations": "보통 생성함수의 변수 z와 같은 수렴 영역을 갖는다는 주장이 아니다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF §27.4, 27.4.4 뒤 설명",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §27.4, 27.4.4 뒤 설명 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "arithmetic-function--representation--dirichlet-series",
+    "source": "arithmetic-function",
+    "target": "dirichlet-series",
+    "type": "representation",
+    "directed": true,
+    "description": "산술 정보 a(n)를 n^{-s}의 계수로 옮긴다.",
+    "conditions": "수렴하는 s의 영역을 지정한다.",
+    "evidence": "계수 a(n)를 갖는 디리클레 생성함수의 정의.",
+    "limitations": "모든 산술함수에 비어 있지 않은 수렴 반평면이 보장되는 것은 아니다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF 27.4.4",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 27.4.4 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "dirichlet-convolution--transformation--dirichlet-series",
+    "source": "dirichlet-convolution",
+    "target": "dirichlet-series",
+    "type": "transformation",
+    "directed": true,
+    "description": "급수의 곱은 계수의 디리클레 합성곱에 대응한다.",
+    "conditions": "두 급수가 모두 절대수렴하는 공통 반평면에서 해석적 곱을 취한다.",
+    "evidence": "곱 mn=k로 묶으면 h(k)=Σ_{d|k}a(d)b(k/d)이다.",
+    "limitations": "조건 없는 재배열과 일반적인 점별 곱 a(n)b(n)를 구별한다.",
+    "sourceIds": [
+      "ref-annt-convolution"
+    ],
+    "sourceLocator": "DLMF §27.5, 27.5.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §27.5, 27.5.1 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "divisor-function--representation--riemann-zeta-function",
+    "source": "divisor-function",
+    "target": "riemann-zeta-function",
+    "type": "representation",
+    "directed": true,
+    "description": "d(n)의 디리클레 급수는 ζ(s)^2이다.",
+    "conditions": "Re(s)>1.",
+    "evidence": "27.4.10의 k=2인 경우.",
+    "limitations": "d(n) 자체가 ζ(s)^2의 함수값이라는 뜻은 아니다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF 27.4.10, k=2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 27.4.10, k=2 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "unique-factorization--derivation--euler-product",
+    "source": "unique-factorization",
+    "target": "euler-product",
+    "type": "derivation",
+    "directed": true,
+    "description": "자연수의 소인수분해 유일성으로 급수를 소수별 곱으로 재구성한다.",
+    "conditions": "산술함수가 곱셈적이며 급수는 절대수렴한다.",
+    "evidence": "DLMF의 산술의 기본정리와 Euler product 연결 설명.",
+    "limitations": "오일러 곱이 모든 임의의 계수에 성립하지 않는다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF §27.4 서두, 27.4.1–27.4.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §27.4 서두, 27.4.1–27.4.3 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "multiplicative-function--representation--euler-product",
+    "source": "multiplicative-function",
+    "target": "euler-product",
+    "type": "representation",
+    "directed": true,
+    "description": "곱셈적 함수는 소수 거듭제곱별 국소 인자로 분해된다.",
+    "conditions": "Σ|f(n)|<∞인 형태 또는 대응하는 디리클레 급수의 절대수렴 반평면.",
+    "evidence": "27.4.1의 소수 거듭제곱 인자; 완전 곱셈적이면 27.4.2.",
+    "limitations": "곱셈적 함수와 완전 곱셈적 함수를 구별한다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF 27.4.1–27.4.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 27.4.1–27.4.2 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "riemann-zeta-function--representation--von-mangoldt-function",
+    "source": "riemann-zeta-function",
+    "target": "von-mangoldt-function",
+    "type": "representation",
+    "directed": true,
+    "description": "제타함수의 음의 로그미분은 Λ(n)를 계수로 갖는다.",
+    "conditions": "Re(s)>1.",
+    "evidence": "−ζ′/ζ=ΣΛ(n)n^{-s}.",
+    "limitations": "소수 거듭제곱을 빠뜨리거나 ln(p^k)로 가중하지 않는다.",
+    "sourceIds": [
+      "ref-annt-series"
+    ],
+    "sourceLocator": "DLMF 27.4.12",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 27.4.12 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "analytic-continuation--application--riemann-zeta-function",
+    "source": "analytic-continuation",
+    "target": "riemann-zeta-function",
+    "type": "application",
+    "directed": true,
+    "description": "제타함수는 s=1의 유일한 단순 극점을 제외하고 유리형으로 확장된다.",
+    "conditions": "원래 급수는 Re(s)>1에서 사용하며 확장된 함수와 구별한다.",
+    "evidence": "DLMF의 정의 및 유리형 연속 설명.",
+    "limitations": "해석적 연속이 원래 급수의 발산을 수렴으로 바꾸지는 않는다.",
+    "sourceIds": [
+      "ref-annt-zeta"
+    ],
+    "sourceLocator": "DLMF §25.2(i), 25.2.1 다음 문단",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §25.2(i), 25.2.1 다음 문단 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "dirichlet-series--application--perron-formula",
+    "source": "dirichlet-series",
+    "target": "perron-formula",
+    "type": "application",
+    "directed": true,
+    "description": "페론 적분으로 급수의 계수 누적합을 복원한다.",
+    "conditions": "x>0은 비정수, c>0이며 F의 절대수렴 경계보다 오른쪽; 적분은 대칭 T 극한.",
+    "evidence": "Theorem 7.1과 절대수렴 영역의 적분·합 교환 설명.",
+    "limitations": "정수 x에는 경계 항의 반 가중치; 유한 T에서는 절단 오차가 있다.",
+    "sourceIds": [
+      "ref-annt-perron"
+    ],
+    "sourceLocator": "Boase/Tomczak §7, Theorems 7.1–7.2와 증명",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: Boase/Tomczak §7, Theorems 7.1–7.2와 증명 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "perron-formula--representation--summatory-function",
+    "source": "perron-formula",
+    "target": "summatory-function",
+    "type": "representation",
+    "directed": true,
+    "description": "페론의 커널은 n<x인 계수를 선택한다.",
+    "conditions": "c>0, x/n>0; n=x는 별도 반 가중치.",
+    "evidence": "§7에서 커널이 0, 1/2, 1이 되는 세 경우를 제시한다.",
+    "limitations": "유한한 직사각형 경로만으로 정확한 0과 1을 주장하지 않는다.",
+    "sourceIds": [
+      "ref-annt-perron"
+    ],
+    "sourceLocator": "Boase/Tomczak §7, Theorems 7.1–7.2 뒤 커널 계산",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: Boase/Tomczak §7, Theorems 7.1–7.2 뒤 커널 계산 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "von-mangoldt-function--derivation--chebyshev-functions",
+    "source": "von-mangoldt-function",
+    "target": "chebyshev-functions",
+    "type": "derivation",
+    "directed": true,
+    "description": "Λ의 누적합이 ψ이며 소수만 누적한 θ와 구별된다.",
+    "conditions": "ψ에는 p^k, k≥1의 기여가 모두 포함된다.",
+    "evidence": "ψ=Σ_{p^k≤x}ln p의 정의.",
+    "limitations": "ψ/ln x를 그대로 π의 정확한 값으로 취하지 않는다.",
+    "sourceIds": [
+      "ref-annt-prime-distribution"
+    ],
+    "sourceLocator": "DLMF 25.16.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 25.16.1 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "divisor-function--derivation--divisor-average-order",
+    "source": "divisor-function",
+    "target": "divisor-average-order",
+    "type": "derivation",
+    "directed": true,
+    "description": "누적 약수 함수에서 평균 약수 개수 ~ln N을 얻는다.",
+    "conditions": "정수 N→∞; 전체 합을 N으로 나눈다.",
+    "evidence": "Σ_{n≤x}d(n)=xln x+(2γ−1)x+O(√x).",
+    "limitations": "개별 d(n)~ln n 또는 오차 없는 유한 등식이 아니다.",
+    "sourceIds": [
+      "ref-annt-divisor-sum"
+    ],
+    "sourceLocator": "DLMF 27.11.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF 27.11.2 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "chebyshev-functions--representation--prime-number-theorem",
+    "source": "chebyshev-functions",
+    "target": "prime-number-theorem",
+    "type": "representation",
+    "directed": true,
+    "description": "소수 정리는 ψ(x)=x+o(x)로도 표현된다.",
+    "conditions": "x→∞; 함수의 정의와 점근 명제의 동치를 말한다.",
+    "evidence": "DLMF가 소수 정리와 25.16.3의 동치를 명시한다.",
+    "limitations": "그래프에서 두 곡선이 비슷하다는 관찰 자체가 증명은 아니다.",
+    "sourceIds": [
+      "ref-annt-prime-distribution"
+    ],
+    "sourceLocator": "DLMF §25.16(i), 25.16.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §25.16(i), 25.16.3 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "riemann-hypothesis--application--chebyshev-functions",
+    "source": "riemann-hypothesis",
+    "target": "chebyshev-functions",
+    "type": "application",
+    "directed": true,
+    "description": "리만 가설은 모든 ε>0에 대해 ψ(x)−x=O(x^{1/2+ε})라는 오차 조건과 동치다.",
+    "conditions": "각 고정 ε>0, x→∞; 상수는 ε에 의존할 수 있다.",
+    "evidence": "DLMF 25.16.4와 바로 뒤의 for every ε>0.",
+    "limitations": "확인한 것은 조건부 동치 명제이며 리만 가설의 참을 검증한 것이 아니다. 개별 영점의 진폭만으로 전체 오차를 제한하지 않는다.",
+    "sourceIds": [
+      "ref-annt-prime-distribution"
+    ],
+    "sourceLocator": "DLMF §25.16(i), 25.16.4 및 ε 조건",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-03: DLMF §25.16(i), 25.16.4 및 ε 조건 원문에서 이 관계의 명제와 조건을 확인. 검토 범위는 description과 conditions이며 다른 연결의 합성이나 관련 난제의 해결을 뜻하지 않는다."
+  },
+  {
+    "id": "representation--shared_strategy--analytic-number-theory",
+    "source": "representation",
+    "target": "analytic-number-theory",
+    "type": "shared_strategy",
+    "directed": true,
+    "description": "표현→분석→복원이라는 탐구 전략의 사례로 해석적 정수론을 연결한다.",
+    "conditions": "교육적·편집적 분류.",
+    "evidence": "확정 0장 도입과 7장 결론의 탐구 흐름.",
+    "limitations": "학문 전체를 하나의 정리나 동치 관계로 환원하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-00",
+      "src-annt-chapter-07"
+    ],
+    "sourceLocator": "0장 전체; 7장 87–130초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "absolute-convergence--prerequisite--dirichlet-convolution",
+    "source": "absolute-convergence",
+    "target": "dirichlet-convolution",
+    "type": "prerequisite",
+    "directed": true,
+    "description": "급수 곱의 재배열을 정당화하는 학습 조건으로 절대수렴을 연결한다.",
+    "conditions": "해석적 급수의 곱; 형식적 급수는 별도 해석.",
+    "evidence": "2장 급수의 곱 계산과 DLMF 합성곱 식을 종합했다.",
+    "limitations": "학습 선행 관계는 필요충분조건이라는 주장이 아니다.",
+    "sourceIds": [
+      "ref-annt-convolution",
+      "src-annt-chapter-02"
+    ],
+    "sourceLocator": "2장 전체; DLMF 27.5.1",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "harmonic-series--derivation--prime-reciprocal-divergence",
+    "source": "harmonic-series",
+    "target": "prime-reciprocal-divergence",
+    "type": "derivation",
+    "directed": true,
+    "description": "오일러 곱과 조화급수 발산으로 소수 역수 합의 발산을 연구한다.",
+    "conditions": "양의 실수 s>1에서 곱과 로그를 다룬 뒤 s↓1의 극한을 정당화한다.",
+    "evidence": "3장 확정 대본의 논증을 기록.",
+    "limitations": "외부 문헌에서 이 전체 증명 범위를 이번에 별도 검토하지 않아 후보로 유지한다.",
+    "sourceIds": [
+      "src-annt-chapter-03",
+      "ref-annt-series"
+    ],
+    "sourceLocator": "3장 소수 역수 합 논증; DLMF 27.4.3",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "euler-product--transformation--logarithmic-derivative",
+    "source": "euler-product",
+    "target": "logarithmic-derivative",
+    "type": "transformation",
+    "directed": true,
+    "description": "소수별 곱에 로그와 미분을 적용하여 소수 거듭제곱 정보를 추출한다.",
+    "conditions": "Re(s)>1의 영점 없는 영역; 로그의 가지와 항별 연산을 정당화한다.",
+    "evidence": "4장 논증과 DLMF 27.4.12를 연결한 재구성.",
+    "limitations": "상수 곱의 형식적 미분만으로 모든 복소 영역에서 항별 연산을 허용하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-04",
+      "ref-annt-series"
+    ],
+    "sourceLocator": "4장 전체; DLMF 27.4.3, 27.4.12",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "logarithmic-derivative--transformation--meromorphic-pole",
+    "source": "logarithmic-derivative",
+    "target": "meromorphic-pole",
+    "type": "transformation",
+    "directed": true,
+    "description": "−f′/f에서 f의 m중 영점은 유수 −m, m차 극점은 유수 +m의 단순 극점이 된다.",
+    "conditions": "고립된 영점·극점 주변에서 0이 아닌 해석 인자를 분리한다.",
+    "evidence": "5장 국소 인수분해 계산을 재구성.",
+    "limitations": "부호는 음의 로그미분에 대한 것이다. f′/f에는 반대 부호가 적용된다.",
+    "sourceIds": [
+      "src-annt-chapter-05",
+      "ref-annt-complex"
+    ],
+    "sourceLocator": "5장 영점과 극점의 로그미분 부분",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "perron-formula--application--chebyshev-functions",
+    "source": "perron-formula",
+    "target": "chebyshev-functions",
+    "type": "application",
+    "directed": true,
+    "description": "F=−ζ′/ζ를 넣어 ψ를 수직 경로 적분으로 표현한다.",
+    "conditions": "c>1, 비정수 x>1; 정수점에서는 ψ₀ 사용.",
+    "evidence": "6장 페론 공식 적용과 DLMF의 Λ 계수 표현.",
+    "limitations": "경로 이동에는 영점 회피와 남은 적분의 추정이 추가로 필요하다.",
+    "sourceIds": [
+      "src-annt-chapter-06",
+      "ref-annt-perron",
+      "ref-annt-series"
+    ],
+    "sourceLocator": "6장 76–93초; Theorem 7.1; DLMF 27.4.12",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "residue-theorem--application--prime-number-theorem",
+    "source": "residue-theorem",
+    "target": "prime-number-theorem",
+    "type": "application",
+    "directed": true,
+    "description": "s=1의 유수 x가 ψ의 주항이 되는 해석적 접근을 기록한다.",
+    "conditions": "ζ(1+it)≠0 (t≠0)와 잔여 적분의 o(x) 추정까지 필요하다.",
+    "evidence": "6장 유수 계산과 주항·나머지의 구분.",
+    "limitations": "유수 x만 계산하는 것으로 소수 정리가 증명되는 것은 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-06",
+      "ref-annt-perron",
+      "ref-annt-prime-distribution"
+    ],
+    "sourceLocator": "6장 93–152초; Boase/Tomczak §8",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "partial-summation--application--prime-number-theorem",
+    "source": "partial-summation",
+    "target": "prime-number-theorem",
+    "type": "application",
+    "directed": true,
+    "description": "ψ~x에서 소수 거듭제곱 기여를 제거하고 θ의 로그 가중치를 없애 π~x/ln x를 얻는다.",
+    "conditions": "ψ−θ=o(x), θ~x; 부분합 적분의 점근 추정.",
+    "evidence": "6장 138–152초의 계산 흐름.",
+    "limitations": "ψ를 단순히 ln x로 나누는 정확 등식이 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-06",
+      "ref-annt-perron"
+    ],
+    "sourceLocator": "6장 138–152초; Boase/Tomczak §8",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "meromorphic-pole--derivation--divisor-average-order",
+    "source": "meromorphic-pole",
+    "target": "divisor-average-order",
+    "type": "derivation",
+    "directed": true,
+    "description": "ζ²의 2차 극점은 유수 x ln x+(2γ−1)x를 만들며 누적 약수 함수의 주항과 연결된다.",
+    "conditions": "ζ(s)=1/(s−1)+γ+…; x^s/s까지 곱한 유수를 계산한다.",
+    "evidence": "6장 로랑 전개 및 유수 계산; DLMF의 약수 합 점근식.",
+    "limitations": "극점의 차수만으로 나머지 항의 크기를 보장하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-06",
+      "ref-annt-divisor-sum"
+    ],
+    "sourceLocator": "6장 161–182초; DLMF 27.11.2",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "zeta-zeros--representation--riemann-explicit-formula",
+    "source": "zeta-zeros",
+    "target": "riemann-explicit-formula",
+    "type": "representation",
+    "directed": true,
+    "description": "비자명 영점의 기여 −m x^ρ/ρ를 대칭 합하여 ψ₀의 변동을 표현한다.",
+    "conditions": "x>1; 영점은 중복도 포함, 높이 |Imρ|<T의 대칭 극한; 상수·자명한 영점의 보정항 포함.",
+    "evidence": "Croot §3의 명시적 공식, 반 가중치 설명과 절단 오차 식 (13).",
+    "limitations": "유한 합이 계단 불연속을 정확히 재현하지 않는다. 영점 합은 임의 순서의 절대수렴 합으로 취급하지 않는다.",
+    "sourceIds": [
+      "ref-annt-explicit",
+      "src-annt-chapter-07"
+    ],
+    "sourceLocator": "Croot §3, PDF 10쪽, 명시적 공식 및 식 (13)",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "zeta-zeros--transformation--zeta-zero-oscillation",
+    "source": "zeta-zeros",
+    "target": "zeta-zero-oscillation",
+    "type": "transformation",
+    "directed": true,
+    "description": "켤레 영점 쌍의 기여를 실수 코사인 진동으로 바꾼다.",
+    "conditions": "x>0, 실수 ln x를 사용; 단순 영점의 식이며 중복도 m이면 전체에 m을 곱한다.",
+    "evidence": "x^ρ=x^β exp(iγln x)와 켤레 합을 대수적으로 재구성.",
+    "limitations": "가상 β·γ 비교가 그 위치에 실제 영점이 존재한다는 뜻은 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-07",
+      "ref-annt-explicit"
+    ],
+    "sourceLocator": "7장 23–38초; Croot §3의 영점 항",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "zeta-zero-oscillation--specialization--oscillation",
+    "source": "zeta-zero-oscillation",
+    "target": "oscillation",
+    "type": "specialization",
+    "directed": true,
+    "description": "켤레 영점 쌍의 기여는 ln x 좌표에서 진동하는 구체적인 함수 사례다.",
+    "conditions": "β와 γ를 고정; 진폭은 2x^β/|ρ|.",
+    "evidence": "7장 크기·회전 분리 계산.",
+    "limitations": "일반 x 좌표에서 일정한 주기를 갖는 사인파는 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-07"
+    ],
+    "sourceLocator": "7장 23–38초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "riemann-explicit-formula--related_to--riemann-hypothesis",
+    "source": "riemann-explicit-formula",
+    "target": "riemann-hypothesis",
+    "type": "related_to",
+    "directed": true,
+    "description": "영점 위치로 소수 분포 오차를 연구하는 문제를 리만 가설과 연결한다.",
+    "conditions": "모든 비자명 영점에 대한 진술과 유한 개 수치 계산을 구별한다.",
+    "evidence": "7장 66–87초와 DLMF의 조건부 오차 동치.",
+    "limitations": "명시적 공식 자체의 성립과 리만 가설의 참은 서로 다른 주장이다.",
+    "sourceIds": [
+      "src-annt-chapter-07",
+      "ref-annt-rh",
+      "ref-annt-prime-distribution"
+    ],
+    "sourceLocator": "7장 66–87초; DLMF 25.16.4",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory--related_to--arithmetic-function",
+    "source": "analytic-number-theory",
+    "target": "arithmetic-function",
+    "type": "related_to",
+    "directed": true,
+    "description": "산술함수로 정수의 연구 질문을 표현하는 분야의 사례를 연결한다.",
+    "conditions": "분야와 연구 대상 사이의 편집적 연결.",
+    "evidence": "0–1장 도입의 연구 질문.",
+    "limitations": "모든 정수론 문제를 산술함수 하나로 환원한다는 뜻은 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-00"
+    ],
+    "sourceLocator": "0장 전체",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory--application--dirichlet-series",
+    "source": "analytic-number-theory",
+    "target": "dirichlet-series",
+    "type": "application",
+    "directed": true,
+    "description": "해석적 정수론에서 디리클레 급수를 표현 도구로 사용한다.",
+    "conditions": "수렴 영역을 가진 급수와 계수의 의미를 함께 지정한다.",
+    "evidence": "1장 계수 표현과 7장 전체 탐구 흐름.",
+    "limitations": "분야 전체의 유일한 방법이라는 분류가 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-01"
+    ],
+    "sourceLocator": "1장 전체",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory--related_to--prime-number-theorem",
+    "source": "analytic-number-theory",
+    "target": "prime-number-theorem",
+    "type": "related_to",
+    "directed": true,
+    "description": "소수 분포의 전체적인 성장률을 연구하는 대표 정리를 연결한다.",
+    "conditions": "x→∞의 점근 진술.",
+    "evidence": "6장 소수 정리 도출 과정.",
+    "limitations": "유한 구간의 정확한 소수 개수 공식을 뜻하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-06"
+    ],
+    "sourceLocator": "6장 119–152초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory--related_to--divisor-average-order",
+    "source": "analytic-number-theory",
+    "target": "divisor-average-order",
+    "type": "related_to",
+    "directed": true,
+    "description": "소수 외에 약수 개수의 평균 성장률도 연구 대상으로 연결한다.",
+    "conditions": "평균은 누적합을 정수 N으로 나눈 값.",
+    "evidence": "2장 관찰과 6장 극점 분석.",
+    "limitations": "개별 약수 개수의 불규칙성을 없애는 명제가 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-06"
+    ],
+    "sourceLocator": "6장 152–192초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory--related_to--riemann-explicit-formula",
+    "source": "analytic-number-theory",
+    "target": "riemann-explicit-formula",
+    "type": "related_to",
+    "directed": true,
+    "description": "함수의 영점에서 산술적 변동을 복원하는 정리를 연결한다.",
+    "conditions": "대칭 영점 합과 보정항, 불연속점의 평균값 조건.",
+    "evidence": "7장 명시적 공식과 전체 탐구 정리.",
+    "limitations": "유한 영점의 수치적 복원과 무한 합의 정리를 구별한다.",
+    "sourceIds": [
+      "src-annt-chapter-07"
+    ],
+    "sourceLocator": "7장 46–108초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "structure-preservation--shared_strategy--dirichlet-convolution",
+    "source": "structure-preservation",
+    "target": "dirichlet-convolution",
+    "type": "shared_strategy",
+    "directed": true,
+    "description": "곱셈 구조를 보존하는 표현이 계수의 새로운 연산을 만든다는 사례다.",
+    "conditions": "교육적 공통 전략의 사례.",
+    "evidence": "2장 급수 곱을 mn=k로 다시 묶는 과정.",
+    "limitations": "다른 분야의 구조 보존과 수학적으로 동치라는 주장이 아니다.",
+    "sourceIds": [
+      "src-annt-chapter-02"
+    ],
+    "sourceLocator": "2장 전체",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "prime-counting-function--related_to--prime-number-theorem",
+    "source": "prime-counting-function",
+    "target": "prime-number-theorem",
+    "type": "related_to",
+    "directed": true,
+    "description": "π(x)의 점근적 증가율을 소수 정리가 설명한다.",
+    "conditions": "x→∞에서 두 함수의 비가 1로 수렴한다.",
+    "evidence": "6장 π(x)~x/ln x의 진술.",
+    "limitations": "한정된 x에서의 정확 등식이나 특정 오차율은 별도다.",
+    "sourceIds": [
+      "src-annt-chapter-06"
+    ],
+    "sourceLocator": "6장 138–152초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "riemann-zeta-function--related_to--harmonic-series",
+    "source": "riemann-zeta-function",
+    "target": "harmonic-series",
+    "type": "related_to",
+    "directed": true,
+    "description": "ζ의 정의 급수에 s=1을 넣으면 조화급수가 되어 발산한다.",
+    "conditions": "원래 디리클레 급수의 경계값을 말한다.",
+    "evidence": "1장의 정의 급수 및 5장의 단순 극점 설명.",
+    "limitations": "ζ(1)을 유한한 수로 정의하거나 발산 급수와 유리형 연속을 혼동하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-01"
+    ],
+    "sourceLocator": "1장 제타 급수의 경계 설명",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "prime-reciprocal-divergence--derivation--prime-number",
+    "source": "prime-reciprocal-divergence",
+    "target": "prime-number",
+    "type": "derivation",
+    "directed": true,
+    "description": "소수 역수 합의 발산은 소수가 무한히 많음을 함의한다.",
+    "conditions": "유한한 소수 집합의 역수 합은 유한하다.",
+    "evidence": "3장 소수의 무한성과 역수 합의 구별.",
+    "limitations": "역방향 함의는 일반적인 양의 수열에서 성립하지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-03"
+    ],
+    "sourceLocator": "3장 전체",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "riemann-zeta-function--related_to--zeta-zeros",
+    "source": "riemann-zeta-function",
+    "target": "zeta-zeros",
+    "type": "related_to",
+    "directed": true,
+    "description": "해석적으로 확장한 ζ의 영점 위치를 연구한다.",
+    "conditions": "원래 급수의 수렴 영역 바깥에서는 연속된 함수를 사용한다.",
+    "evidence": "5장 비자명 영점과 7장 영점 기여 분석.",
+    "limitations": "Re(s)>1에서 원래 양의 계수 급수의 실수 값만 관찰하여 모든 영점을 탐색할 수 없다.",
+    "sourceIds": [
+      "src-annt-chapter-05"
+    ],
+    "sourceLocator": "5장 영점 도입 부분",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "meromorphic-pole--application--residue-theorem",
+    "source": "meromorphic-pole",
+    "target": "residue-theorem",
+    "type": "application",
+    "directed": true,
+    "description": "유리형 함수의 고립 극점에서 유수를 계산하여 경로 적분에 적용한다.",
+    "conditions": "경계에 극점이 없고 내부에서 유리형이며 경로의 감김수를 반영한다.",
+    "evidence": "5–6장 유수 계산과 적분 경로.",
+    "limitations": "극점의 위치·차수만으로 유수의 값을 결정할 수 없다.",
+    "sourceIds": [
+      "src-annt-chapter-06"
+    ],
+    "sourceLocator": "6장 41–60초 및 93–108초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
+  },
+  {
+    "id": "residue-theorem--application--riemann-explicit-formula",
+    "source": "residue-theorem",
+    "target": "riemann-explicit-formula",
+    "type": "application",
+    "directed": true,
+    "description": "−ζ′/ζ에 x^s/s를 곱한 적분의 극점 기여를 모아 명시적 공식을 연구한다.",
+    "conditions": "s=1, 비자명·자명 영점, s=0의 기여 및 남은 경로 추정을 모두 포함한다.",
+    "evidence": "6–7장의 유수 계산과 명시적 공식.",
+    "limitations": "정당화할 무한 합과 잔여 적분을 생략한 형식적 유수 합만으로 증명이 완성되지 않는다.",
+    "sourceIds": [
+      "src-annt-chapter-07"
+    ],
+    "sourceLocator": "7장 10–57초",
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": []
   }
 ]
