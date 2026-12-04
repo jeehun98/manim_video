@@ -281,7 +281,8 @@
       "src-precision-structure",
       "src-transcendental-01",
       "src-transcendental-05",
-      "src-algebraic-relations"
+      "src-algebraic-relations",
+      "src-annt-chapter-07"
     ],
     "learningStatus": "unassessed",
     "questions": [
@@ -1907,7 +1908,8 @@
     "description": "변환이나 발전에도 특정 구조가 유지되는 성질",
     "tags": [],
     "sourceIds": [
-      "src-precision-structure"
+      "src-precision-structure",
+      "src-annt-chapter-07"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -2516,7 +2518,8 @@
       "대수적 정수론"
     ],
     "sourceIds": [
-      "src-ant-chapter-01"
+      "src-ant-chapter-01",
+      "src-annt-chapter-03"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -2644,7 +2647,9 @@
     "domain": "이산수학과 논리",
     "description": "수열의 항을 형식적 급수의 계수에 담아 다루는 방법",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "src-annt-chapter-01"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -5547,6 +5552,582 @@
     "sourceIds": [
       "ref-ant-snowden-tori",
       "ref-ant-sutherland-tori"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "analytic-number-theory",
+    "name": "해석적 정수론",
+    "aliases": [
+      "Analytic number theory",
+      "해석적정수론"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "정수의 산술 정보를 급수·함수로 표현하고 해석학적 연산과 추정으로 분포 및 성장률을 연구한다.",
+    "formula": null,
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-00"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "arithmetic-function",
+    "name": "산술함수",
+    "aliases": [
+      "Arithmetic function"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "양의 정수를 입력으로 받는 함수. 약수 개수와 소수 거듭제곱의 로그 가중치 등이 사례다.",
+    "formula": "a:\\mathbb N\\to\\mathbb C",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-functions",
+      "src-annt-chapter-01"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "summatory-function",
+    "name": "산술함수의 누적합",
+    "aliases": [
+      "Summatory function",
+      "산술함수의누적합"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "범위 안의 산술함수 값을 합친 함수. 개별 값의 변동과 누적합의 주항·오차를 구별한다.",
+    "formula": "A(x)=\\sum_{n\\le x}a(n)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-divisor-sum",
+      "src-annt-chapter-00"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "dirichlet-series",
+    "name": "디리클레 급수",
+    "aliases": [
+      "Dirichlet series",
+      "디리클레급수"
+    ],
+    "type": "Structure",
+    "domain": "해석적 정수론",
+    "description": "산술 계수를 n의 복소수 거듭제곱 역수에 실어 표현하는 생성함수. 수렴 영역을 함께 지정한다.",
+    "formula": "F(s)=\\sum_{n\\ge1}a(n)n^{-s}",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-01"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "dirichlet-convolution",
+    "name": "디리클레 합성곱",
+    "aliases": [
+      "Dirichlet convolution",
+      "디리클레합성곱"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "자연수의 곱 mn=k를 기준으로 두 산술 계수를 결합하는 연산.",
+    "formula": "(a*b)(n)=\\sum_{d\\mid n}a(d)b(n/d)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-convolution",
+      "src-annt-chapter-02"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "divisor-function",
+    "name": "약수 개수 함수",
+    "aliases": [
+      "Divisor-counting function",
+      "약수개수함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "양의 약수 개수를 세는 함수 d(n). 1과 자기 자신을 포함한다.",
+    "formula": "d(n)=\\sum_{d\\mid n}1",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-functions",
+      "ref-annt-series",
+      "src-annt-chapter-02"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "divisor-average-order",
+    "name": "약수 개수의 평균적 증가",
+    "aliases": [
+      "Average order of the divisor function",
+      "약수개수의평균적증가"
+    ],
+    "type": "Theorem",
+    "domain": "해석적 정수론",
+    "description": "누적 약수 개수의 주항은 x ln x이며, 정수 N까지의 평균은 ln N과 점근적으로 같다. 개별 d(n)의 점근식은 아니다.",
+    "formula": "\\sum_{n\\le x}d(n)=x\\ln x+(2\\gamma-1)x+O(\\sqrt x)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-divisor-sum",
+      "src-annt-chapter-06"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "multiplicative-function",
+    "name": "곱셈적 산술함수",
+    "aliases": [
+      "Multiplicative arithmetic function",
+      "곱셈적산술함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "서로소인 입력의 곱에 대해 함수값이 곱으로 분리되는 산술함수. 완전 곱셈성은 서로소 조건 없이 성립한다.",
+    "formula": "(m,n)=1\\Rightarrow f(mn)=f(m)f(n),\\quad f(1)=1",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-03"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "euler-product",
+    "name": "오일러 곱",
+    "aliases": [
+      "Euler product",
+      "오일러곱"
+    ],
+    "type": "Structure",
+    "domain": "해석적 정수론",
+    "description": "소인수분해의 유일성을 반영해 곱셈적 산술함수의 급수를 소수별 인자의 곱으로 표현한다. 해석적 등식에는 절대수렴 조건이 필요하다.",
+    "formula": "\\zeta(s)=\\prod_p(1-p^{-s})^{-1}\\quad(\\Re s>1)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-03"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "riemann-zeta-function",
+    "name": "리만 제타함수",
+    "aliases": [
+      "Riemann zeta function",
+      "리만제타함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "Re(s)>1에서 모든 계수가 1인 디리클레 급수로 정의되며, s=1의 단순 극점을 제외한 복소평면으로 유리형 연속된다.",
+    "formula": "\\zeta(s)=\\sum_{n\\ge1}n^{-s}\\quad(\\Re s>1)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-zeta",
+      "src-annt-chapter-01"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "harmonic-series",
+    "name": "조화급수",
+    "aliases": [
+      "Harmonic series"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "자연수 역수의 합은 발산한다. 제타 급수의 s=1 경계를 설명하는 사례다.",
+    "formula": "\\sum_{n\\ge1}\\frac1n=\\infty",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-zeta",
+      "src-annt-chapter-01"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "prime-reciprocal-divergence",
+    "name": "소수 역수 합의 발산",
+    "aliases": [
+      "Divergence of the sum of reciprocals of primes",
+      "소수역수합의발산"
+    ],
+    "type": "Theorem",
+    "domain": "해석적 정수론",
+    "description": "소수의 역수를 모두 더해도 발산한다. 소수의 무한성보다 강한 주장이다.",
+    "formula": "\\sum_{p\\;\\mathrm{prime}}\\frac1p=\\infty",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-03"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "absolute-convergence",
+    "name": "절대수렴",
+    "aliases": [
+      "Absolute convergence"
+    ],
+    "type": "Concept",
+    "domain": "해석학",
+    "description": "항의 절댓값 합이 유한한 수렴. 급수의 재배열과 곱셈을 정당화하는 충분 조건이며 항별 미분에는 추가 국소 조건을 살핀다.",
+    "formula": "\\sum_{n\\ge1}|a(n)|n^{-\\sigma}<\\infty",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "src-annt-chapter-02"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "logarithmic-derivative",
+    "name": "로그미분",
+    "aliases": [
+      "Logarithmic derivative"
+    ],
+    "type": "Method",
+    "domain": "해석학",
+    "description": "f가 0이 아닌 영역에서 f′/f를 취한다. 곱을 합으로 바꾸며 영점과 극점의 차수를 국소적인 단순 극점의 유수로 드러낸다.",
+    "formula": "\\frac{d}{ds}\\log f(s)=\\frac{f\\prime(s)}{f(s)}",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-series",
+      "ref-annt-explicit",
+      "src-annt-chapter-04"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "von-mangoldt-function",
+    "name": "폰 망골트 함수",
+    "aliases": [
+      "Von Mangoldt function",
+      "폰망골트함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "n=p^k이면 ln p, 그 외에는 0인 함수. 소수뿐 아니라 소수의 거듭제곱도 기록한다.",
+    "formula": "\\Lambda(n)=\\begin{cases}\\ln p&n=p^k,\\ k\\ge1,\\\\0&\\text{otherwise}.\\end{cases}",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-functions",
+      "ref-annt-explicit",
+      "src-annt-chapter-04"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "chebyshev-functions",
+    "name": "체비쇼프 함수",
+    "aliases": [
+      "Chebyshev functions",
+      "체비쇼프함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "ψ는 소수 거듭제곱의 로그 가중치까지, θ는 소수의 로그 가중치만 누적한다.",
+    "formula": "\\psi(x)=\\sum_{n\\le x}\\Lambda(n),\\qquad\\vartheta(x)=\\sum_{p\\le x}\\ln p",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-prime-distribution",
+      "src-annt-chapter-04"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "prime-counting-function",
+    "name": "소수 계수 함수",
+    "aliases": [
+      "Prime-counting function",
+      "소수계수함수"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "x 이하인 소수의 개수를 세는 계단함수. π(x)는 원주율과 다른 함수 기호다.",
+    "formula": "\\pi(x)=\\#\\{p\\le x:p\\text{ prime}\\}",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-functions",
+      "src-annt-chapter-00"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "prime-number-theorem",
+    "name": "소수 정리",
+    "aliases": [
+      "Prime number theorem",
+      "소수정리"
+    ],
+    "type": "Theorem",
+    "domain": "해석적 정수론",
+    "description": "소수의 개수는 x/ln x와 점근적으로 같다. ψ(x)~x라는 가중 누적합 명제와 동치이며 유한 범위의 정확한 등식이 아니다.",
+    "formula": "\\pi(x)\\sim\\frac{x}{\\ln x}\\quad(x\\to\\infty)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-functions",
+      "ref-annt-prime-distribution",
+      "src-annt-chapter-06"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "analytic-continuation",
+    "name": "해석적 연속",
+    "aliases": [
+      "Analytic continuation",
+      "해석적연속"
+    ],
+    "type": "Method",
+    "domain": "해석학",
+    "description": "겹치는 영역에서 같은 해석함수를 이용해 정의 영역을 확장한다. 원래 급수가 확장 영역에서도 수렴한다는 뜻은 아니다.",
+    "formula": null,
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-complex",
+      "ref-annt-zeta",
+      "src-annt-chapter-05"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "meromorphic-pole",
+    "name": "유리형 함수의 극점",
+    "aliases": [
+      "Pole of a meromorphic function",
+      "유리형함수의극점"
+    ],
+    "type": "Concept",
+    "domain": "해석학",
+    "description": "고립 특이점의 로랑 급수에 유한 차수의 음의 거듭제곱 부분이 있는 경우. 극점의 위치·차수·유수를 구별한다.",
+    "formula": "f(s)=\\frac{g(s)}{(s-s_0)^m},\\quad g(s_0)\\ne0",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-complex",
+      "ref-annt-zeta",
+      "src-annt-chapter-05"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "residue-theorem",
+    "name": "유수 정리",
+    "aliases": [
+      "Residue theorem",
+      "유수정리"
+    ],
+    "type": "Theorem",
+    "domain": "해석학",
+    "description": "경로 내부 유리형 함수의 유수 합으로 닫힌 경로 적분을 계산한다. 경로 방향과 경계 위 특이점의 부재를 확인한다.",
+    "formula": "\\frac1{2\\pi i}\\oint_C f(s)\\,ds=\\sum_{s_k\\;\\mathrm{inside}\\;C}\\operatorname{Res}_{s=s_k}f(s)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-complex",
+      "src-annt-chapter-05"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "perron-formula",
+    "name": "페론 공식",
+    "aliases": [
+      "Perron formula",
+      "페론공식"
+    ],
+    "type": "Theorem",
+    "domain": "해석적 정수론",
+    "description": "디리클레 급수에서 산술 계수의 누적합을 복소적분으로 복원한다. 수직 적분은 T에 대한 대칭 극한으로 해석한다.",
+    "formula": "\\sum_{n<x}a(n)=\\frac1{2\\pi i}\\lim_{T\\to\\infty}\\int_{c-iT}^{c+iT}F(s)\\frac{x^s}{s}\\,ds",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-perron",
+      "src-annt-chapter-06"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "정수 x의 경계 항에 왜 1/2 가중치가 생기는가?"
+    ]
+  },
+  {
+    "id": "zeta-zeros",
+    "name": "제타함수의 영점",
+    "aliases": [
+      "Zeros of the Riemann zeta function",
+      "제타함수의영점"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "자명한 영점은 음의 짝수이며 비자명한 영점은 0<Re(s)<1에 놓인다. s=1은 영점이 아니라 극점이다.",
+    "formula": "\\zeta(\\rho)=0,\\quad\\rho=\\beta+i\\gamma",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-explicit",
+      "ref-annt-rh",
+      "src-annt-chapter-05"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "riemann-explicit-formula",
+    "name": "리만의 명시적 공식",
+    "aliases": [
+      "Riemann explicit formula",
+      "리만의명시적공식"
+    ],
+    "type": "Theorem",
+    "domain": "해석적 정수론",
+    "description": "ψ의 좌우 평균값 ψ₀를 주항, 비자명 영점의 대칭 합, 상수항과 자명한 영점의 보정항으로 표현한다. 유한 합에는 절단 오차가 있다.",
+    "formula": "\\psi_0(x)=x-\\lim_{T\\to\\infty}\\sum_{|\\Im\\rho|<T}\\frac{x^\\rho}{\\rho}-\\ln(2\\pi)-\\frac12\\ln(1-x^{-2})",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-explicit",
+      "ref-annt-prime-distribution",
+      "src-annt-chapter-07"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "zeta-zero-oscillation",
+    "name": "켤레 영점 쌍의 진동 기여",
+    "aliases": [
+      "Oscillatory contribution of conjugate zeta zeros",
+      "켤레영점쌍의진동기여"
+    ],
+    "type": "Concept",
+    "domain": "해석적 정수론",
+    "description": "단순 켤레 영점의 기여를 합하면 실수 진동이 된다. β는 진폭의 성장 지수, γ는 ln x에 대한 각주파수다.",
+    "formula": "-2\\Re\\frac{x^\\rho}{\\rho}=-\\frac{2x^\\beta}{|\\rho|}\\cos(\\gamma\\ln x-\\arg\\rho)",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-explicit",
+      "src-annt-chapter-07"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "riemann-hypothesis",
+    "name": "리만 가설",
+    "aliases": [
+      "Riemann hypothesis",
+      "리만가설"
+    ],
+    "type": "Problem",
+    "domain": "해석적 정수론",
+    "description": "모든 비자명 영점의 실수부가 1/2이라는 미해결 가설. 유한한 영점의 수치 확인은 전체 증명이 아니다.",
+    "formula": "\\Re\\rho=\\frac12\\quad\\text{for every nontrivial zero }\\rho",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-rh",
+      "ref-annt-prime-distribution",
+      "src-annt-chapter-07"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "영점 전체의 위치를 어떻게 제어할 수 있는가?"
+    ]
+  },
+  {
+    "id": "partial-summation",
+    "name": "부분합 공식",
+    "aliases": [
+      "Partial summation; Abel summation",
+      "부분합공식"
+    ],
+    "type": "Method",
+    "domain": "해석적 정수론",
+    "description": "가중 누적합을 다른 가중치의 합으로 바꾸는 방법. 소수 정리에서는 θ의 로그 가중치를 제거하는 데 사용한다.",
+    "formula": "\\pi(x)=\\frac{\\vartheta(x)}{\\ln x}+\\int_2^x\\frac{\\vartheta(t)}{t(\\ln t)^2}\\,dt",
+    "tags": [
+      "해석적 정수론"
+    ],
+    "sourceIds": [
+      "ref-annt-perron",
+      "src-annt-chapter-06"
     ],
     "learningStatus": "unassessed",
     "questions": []

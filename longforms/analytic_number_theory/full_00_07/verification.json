@@ -1,0 +1,359 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_full_00_07_longform.mp4",
+  "chapters": [
+    {
+      "number": 0,
+      "title": "정수를 연구하는 데 왜 함수를 사용하는가?",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_00_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_0.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_00_voiced.mp4",
+      "source_hashes": {
+        "video": "49ed5de987c6642b421c50a264008ed94b2a38db723285b715787acff4647add",
+        "audio": "f2dddfa3bf0551f45f37c04fc844daea2b918c1a95ba1a6e52ceca727d087112"
+      },
+      "source_video_duration": 120.0,
+      "source_video_frames": 7200,
+      "source_audio_duration": 120.200408,
+      "frames": 7213,
+      "duration": 120.21666666666667,
+      "hold_seconds": 0.21666666666666856,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_00.mp4",
+      "start_seconds": 0.0
+    },
+    {
+      "number": 1,
+      "title": "산술함수와 디리클레 급수",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_01_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_1.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_01_voiced.mp4",
+      "source_hashes": {
+        "video": "ab9db58cfded3cd7cb478675773c0bbd6331496a8fb0f131a96643f3de1e5b50",
+        "audio": "449cb17cb81e887af114f883f0b745f8ad682b0a95a3ca3841982d97cbf900f6"
+      },
+      "source_video_duration": 78.0,
+      "source_video_frames": 4680,
+      "source_audio_duration": 78.950317,
+      "frames": 4738,
+      "duration": 78.96666666666667,
+      "hold_seconds": 0.9666666666666686,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_01.mp4",
+      "start_seconds": 120.21666666666667
+    },
+    {
+      "number": 2,
+      "title": "곱셈 구조와 디리클레 합성곱",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_02_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_2.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_02_voiced.mp4",
+      "source_hashes": {
+        "video": "9e5f217baf3a2a9e1adde68872c1c6a78cd4031e308bc03ce77811017386239b",
+        "audio": "9db8f8f12dd86307d71385845b9485efa1d784f6cc2c23694bf6419bab51e56b"
+      },
+      "source_video_duration": 107.0,
+      "source_video_frames": 6420,
+      "source_audio_duration": 107.250385,
+      "frames": 6436,
+      "duration": 107.26666666666667,
+      "hold_seconds": 0.2666666666666657,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_02.mp4",
+      "start_seconds": 199.18333333333334
+    },
+    {
+      "number": 3,
+      "title": "자연수의 유일분해와 오일러 곱",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_03_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_3.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_03_voiced.mp4",
+      "source_hashes": {
+        "video": "2151914ee2f3c77bb1fa544004edf75faf5bd9b881489c1a979e2e9e0ae089d6",
+        "audio": "f55c47a0dcae9f52f9940a5a2a2cee9d873bb4fd695c50f575b80ae9dc389d11"
+      },
+      "source_video_duration": 152.0,
+      "source_video_frames": 9120,
+      "source_audio_duration": 152.500635,
+      "frames": 9151,
+      "duration": 152.51666666666668,
+      "hold_seconds": 0.5166666666666799,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_03.mp4",
+      "start_seconds": 306.45
+    },
+    {
+      "number": 4,
+      "title": "로그미분과 소수 분포의 새로운 표현",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_04_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_4.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_04_voiced.mp4",
+      "source_hashes": {
+        "video": "4f230d6d8c96f0acdb7df766215038f383701c80061864fa81d0d08c3e928b94",
+        "audio": "d5dfce56ae58109f37283a58c93c63c43763cf1cc996770a6298859389b576f7"
+      },
+      "source_video_duration": 179.0,
+      "source_video_frames": 10740,
+      "source_audio_duration": 179.201066,
+      "frames": 10753,
+      "duration": 179.21666666666667,
+      "hold_seconds": 0.21666666666666856,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_04.mp4",
+      "start_seconds": 458.96666666666664
+    },
+    {
+      "number": 5,
+      "title": "복소수로의 확장과 함수의 해석학적 구조",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_05_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_5.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_05_voiced.mp4",
+      "source_hashes": {
+        "video": "65a2553858364c526e70e06e55709f4fdba2f91602ec8123715e0920467ab459",
+        "audio": "d5686ccbbaa401974faac440f8f74b744b9f83dc6885701bfe3297739ee6b8d1"
+      },
+      "source_video_duration": 148.0,
+      "source_video_frames": 8880,
+      "source_audio_duration": 148.600544,
+      "frames": 8917,
+      "duration": 148.61666666666667,
+      "hold_seconds": 0.6166666666666742,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_05.mp4",
+      "start_seconds": 638.1833333333333
+    },
+    {
+      "number": 6,
+      "title": "복소적분을 통한 산술적 정보의 복원",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_06_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_6.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_06_voiced.mp4",
+      "source_hashes": {
+        "video": "bdbe77e271e9a68df7923958e5f6ad22316e9f2715446a16515d51e503d48e08",
+        "audio": "1c03b7a8a939788725586af708ebc8a67c5cc2f678c24773a53670bdfc2bc1dc"
+      },
+      "source_video_duration": 205.0,
+      "source_video_frames": 12300,
+      "source_audio_duration": 205.600748,
+      "frames": 12337,
+      "duration": 205.61666666666667,
+      "hold_seconds": 0.6166666666666742,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_06.mp4",
+      "start_seconds": 786.8
+    },
+    {
+      "number": 7,
+      "title": "전체적인 규칙에서 세부적인 변동으로",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_07_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\해석적_정수론_7.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\analytic_number_theory_07_voiced.mp4",
+      "source_hashes": {
+        "video": "2f46d1faad4fba0b227aeacd9bc5133fa1119a3895686dd5d8ad15e29e515863",
+        "audio": "a49cf737954e0bd3ab5a034e92ea65753fef560ac185bcb22ae3ad12683d9d1d"
+      },
+      "source_video_duration": 130.0,
+      "source_video_frames": 7800,
+      "source_audio_duration": 130.000454,
+      "frames": 7801,
+      "duration": 130.01666666666668,
+      "hold_seconds": 0.01666666666667993,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\analytic_number_theory_full_00_07\\picture_07.mp4",
+      "start_seconds": 992.4166666666666
+    }
+  ],
+  "duration_seconds": 1122.4333333333334,
+  "video_frames": 67346,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.64002a",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 0,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 42,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 67346000,
+    "duration": "1122.433333",
+    "bit_rate": "1405347",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "67346",
+    "extradata_size": 60,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.101 h264_nvenc"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 1,
+    "channel_layout": "mono",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 53876800,
+    "duration": "1122.433333",
+    "bit_rate": "200924",
+    "nb_frames": "52616",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "caption_cues": 184,
+  "full_decode": "passed",
+  "method": "Pair each numbered source without speed changes or voice cuts; hold last picture to preserve complete voice; join normalized voiced pictures and one-pass original soundtrack with exact 48k sample boundaries.",
+  "audio_alignment_check": [
+    {
+      "chapter": 0,
+      "source_offset": 0,
+      "final_offset": 0.0,
+      "correlation": 0.9999764494636647
+    },
+    {
+      "chapter": 1,
+      "source_offset": 0,
+      "final_offset": 120.21666666666667,
+      "correlation": 0.9999829196535803
+    },
+    {
+      "chapter": 2,
+      "source_offset": 0,
+      "final_offset": 199.18333333333334,
+      "correlation": 0.9999826464362502
+    },
+    {
+      "chapter": 3,
+      "source_offset": 0,
+      "final_offset": 306.45,
+      "correlation": 0.9999754578178636
+    },
+    {
+      "chapter": 4,
+      "source_offset": 0,
+      "final_offset": 458.96666666666664,
+      "correlation": 0.9999824267813405
+    },
+    {
+      "chapter": 5,
+      "source_offset": 0,
+      "final_offset": 638.1833333333333,
+      "correlation": 0.9999863924467548
+    },
+    {
+      "chapter": 6,
+      "source_offset": 0,
+      "final_offset": 786.8,
+      "correlation": 0.999977240241585
+    },
+    {
+      "chapter": 7,
+      "source_offset": 0,
+      "final_offset": 992.4166666666666,
+      "correlation": 0.9999783995801672
+    }
+  ],
+  "video_order_and_alignment_check": [
+    {
+      "chapter": 0,
+      "mean_pixel_error_255": 0.016937210648148147
+    },
+    {
+      "chapter": 1,
+      "mean_pixel_error_255": 0.025787037037037035
+    },
+    {
+      "chapter": 2,
+      "mean_pixel_error_255": 0.01966290509259259
+    },
+    {
+      "chapter": 3,
+      "mean_pixel_error_255": 0.020303819444444444
+    },
+    {
+      "chapter": 4,
+      "mean_pixel_error_255": 0.020894097222222224
+    },
+    {
+      "chapter": 5,
+      "mean_pixel_error_255": 0.02222366898148148
+    },
+    {
+      "chapter": 6,
+      "mean_pixel_error_255": 0.027980324074074074
+    },
+    {
+      "chapter": 7,
+      "mean_pixel_error_255": 0.019998553240740742
+    }
+  ]
+}

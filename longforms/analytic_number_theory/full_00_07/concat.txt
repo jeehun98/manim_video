@@ -1,0 +1,16 @@
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_00.mp4'
+duration 120.216666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_01.mp4'
+duration 78.966666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_02.mp4'
+duration 107.266666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_03.mp4'
+duration 152.516666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_04.mp4'
+duration 179.216666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_05.mp4'
+duration 148.616666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_06.mp4'
+duration 205.616666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/analytic_number_theory_full_00_07/picture_07.mp4'
+duration 130.016666666667

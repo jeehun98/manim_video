@@ -1,0 +1,44 @@
+{
+  "divisors": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    4,
+    2,
+    4,
+    3,
+    4,
+    2,
+    6
+  ],
+  "prime_indicator": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "s_values": [
+    1.1,
+    1.8,
+    2.95,
+    4
+  ],
+  "atlas_search": "ディリクレ/디리클레 급수: no existing record; elementary definitions verified directly",
+  "conditions": "Three displayed series absolutely converge for Re(s)>1. General coefficients require their own convergence region.",
+  "partial_sums": {
+    "1.1": 5.84076511455158,
+    "1.8": 2.738990751531868,
+    "2.95": 1.4547093960947615,
+    "4": 1.170789278447257
+  }
+}

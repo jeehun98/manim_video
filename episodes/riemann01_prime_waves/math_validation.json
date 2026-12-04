@@ -1,0 +1,18 @@
+{
+  "zeros": 500,
+  "sample_zero_residual_max": 1.5135436142307564e-13,
+  "mean_absolute_errors_away_from_jumps": {
+    "1": 0.6652665911612553,
+    "3": 0.5295411252317118,
+    "10": 0.3859209530741762,
+    "100": 0.11270223974860172,
+    "500": 0.03336449372404574
+  },
+  "domain": [
+    2,
+    40
+  ],
+  "correction": "-log(2*pi)-0.5*log(1-x^-2)",
+  "convention": "symmetric zero-pair truncation; midpoint at jumps",
+  "weights_check": "passed"
+}

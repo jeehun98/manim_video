@@ -368,5 +368,159 @@
     "path": "longforms/prime_geometry_07_v2/narration.md",
     "locator": "전체 원고; 같은 폴더의 brief.md·timing.json 및 math_verification.json(있는 경우) 참조",
     "notes": "사용자 확정 서술의 범위를 확인하는 보조 자료. 외부 문헌의 일반 정리와 영상의 직접 계산을 구별한다."
+  },
+  {
+    "id": "ref-annt-functions",
+    "title": "NIST DLMF — 산술함수의 정의",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/27.2",
+    "locator": "§27.2(i), 27.2.1–27.2.3 및 약수·Mangoldt 함수 정의",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-series",
+    "title": "NIST DLMF — 오일러 곱과 디리클레 급수",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/27.4",
+    "locator": "§27.4, 27.4.1–27.4.4, 27.4.10, 27.4.12",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-convolution",
+    "title": "NIST DLMF — 디리클레 합성곱",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/27.5",
+    "locator": "§27.5, 27.5.1",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-divisor-sum",
+    "title": "NIST DLMF — 산술함수의 부분합",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/27.11",
+    "locator": "§27.11, 27.11.1–27.11.2",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-zeta",
+    "title": "NIST DLMF — 제타함수의 정의와 해석적 연속",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/25.2",
+    "locator": "§25.2(i), 25.2.1 및 유일한 단순 극점 설명",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-prime-distribution",
+    "title": "NIST DLMF — 제타함수와 소수 분포",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/25.16",
+    "locator": "§25.16(i), 25.16.1–25.16.4",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-complex",
+    "title": "NIST DLMF — 해석적 연속과 유수 정리",
+    "kind": "external",
+    "url": "https://dlmf.nist.gov/1.10",
+    "locator": "§1.10(ii)–(iv)",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-perron",
+    "title": "Boase / Tomczak — Analytic Number Theory (Michaelmas 2022)",
+    "kind": "external",
+    "url": "https://math.berkeley.edu/~ltomczak/notes/Mich2022/AnaNT_Notes.pdf",
+    "locator": "§7, 인쇄 33–34쪽, Theorems 7.1–7.4; §8 소수 정리",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-explicit",
+    "title": "Ernie Croot — Notes on the Riemann Zeta Function",
+    "kind": "external",
+    "url": "https://ecroot.math.gatech.edu/riemann_notes.pdf",
+    "locator": "§2.4 및 §3, PDF 9–11쪽: 영점, 명시적 공식, 정수점의 반 가중치와 식 (13)의 절단 오차",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "ref-annt-rh",
+    "title": "Clay Mathematics Institute — Riemann Hypothesis",
+    "kind": "external",
+    "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "locator": "Active 문제 설명: 모든 비자명 영점의 실수부 1/2이라는 가설과 수치 확인의 구별",
+    "accessedAt": "2026-12-03",
+    "notes": "이번 추가 작업에서 해당 구간을 직접 확인. 검토 범위는 각 관계의 reviewNote에 한정한다."
+  },
+  {
+    "id": "src-annt-chapter-00",
+    "title": "해석적 정수론 0장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_00/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-01",
+    "title": "해석적 정수론 1장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_01/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-02",
+    "title": "해석적 정수론 2장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_02/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-03",
+    "title": "해석적 정수론 3장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_03/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-04",
+    "title": "해석적 정수론 4장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_04/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-05",
+    "title": "해석적 정수론 5장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_05/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-06",
+    "title": "해석적 정수론 6장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_06/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-annt-chapter-07",
+    "title": "해석적 정수론 7장 — 확정 대본",
+    "kind": "repository",
+    "path": "longforms/analytic_number_theory/chapter_07/master_script.md",
+    "locator": "확정 대본 전체",
+    "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
   }
 ]

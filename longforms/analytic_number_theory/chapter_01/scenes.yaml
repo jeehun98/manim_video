@@ -1,0 +1,44 @@
+title: 정수의 정보를 함수로 표현하는 방법
+duration: 78
+fps: 60
+scenes:
+  - id: '01'
+    start: 0
+    end: 9
+    class: Shot01
+    directory: scenes/01
+  - id: '02'
+    start: 9
+    end: 21
+    class: Shot02
+    directory: scenes/02
+  - id: '03'
+    start: 21
+    end: 35
+    class: Shot03
+    directory: scenes/03
+  - id: '04'
+    start: 35
+    end: 44
+    class: Shot04
+    directory: scenes/04
+  - id: '05'
+    start: 44
+    end: 47
+    class: Shot05
+    directory: scenes/05
+  - id: '06'
+    start: 47
+    end: 59
+    class: Shot06
+    directory: scenes/06
+  - id: '07'
+    start: 59
+    end: 67
+    class: Shot07
+    directory: scenes/07
+  - id: '08'
+    start: 67
+    end: 78
+    class: Shot08
+    directory: scenes/08

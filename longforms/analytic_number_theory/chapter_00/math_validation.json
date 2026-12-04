@@ -1,0 +1,13 @@
+{
+  "divisor_mean_24": 3.5,
+  "harmonic_10": 2.9289682539682538,
+  "harmonic_1000000": 14.392726722864989,
+  "powers_start": "2^0=1",
+  "prime_counts": {
+    "100": 25,
+    "500": 95,
+    "1000": 168
+  },
+  "source": "https://www.renyi.hu/~p_erdos/1983-27.pdf",
+  "finite_graph_is_not_divergence_proof": true
+}
