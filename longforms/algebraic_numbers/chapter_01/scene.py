@@ -110,13 +110,14 @@ def coordinates(cubic):
 class AlgebraScene(Scene):
     index = 1
     timing = TIMING
+    series_label = "대수적 수"
 
     def construct(self):
         spec = self.timing["scenes"][self.index - 1]
         self.body = {}
         self.caption = VGroup()
         self.add(panel(-0.24, -5.85, 7.55, 1.95, "#28394D", "#151F2D"))
-        self.add(label("대수적 수", -2.64, 6.93, 22, MINT),
+        self.add(label(self.series_label, -2.64, 6.93, 22, MINT),
                  label(spec["title"], 0, 6.17, 32), divider(5.65))
         shots = dict(getattr(self, f"shots_{self.index}")())
         captions = {row["start"]: row["text"] for row in self.timing["lines"]
