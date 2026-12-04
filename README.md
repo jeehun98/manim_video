@@ -2564,3 +2564,5 @@ python scripts/render.py riemann01
 `python scripts/render.py delta01 --preview` / `python scripts/render.py delta01`
 
 최종 출력: `exports/delta01_short.mp4` (1080×1920, 30fps, 177초, TTS 미제공으로 무음).
+
+- [소인수분해와 양자 푸리에 변환 — 쇼츠](episodes/shor01_period_qft/README.md): 확정175초·31문장·18개 독립 씬,9:16 1080×1920 30fps·무음·전체 자막. `python scripts/render.py shor01`.

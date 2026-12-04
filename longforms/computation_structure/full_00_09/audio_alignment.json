@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "chapter": 0,
+      "local_seconds": 1.0,
+      "correlation": 0.999916940353089
+    },
+    {
+      "chapter": 0,
+      "local_seconds": 53.0,
+      "correlation": 0.9999795892063317
+    },
+    {
+      "chapter": 1,
+      "local_seconds": 1.0,
+      "correlation": 0.9914266659062603
+    },
+    {
+      "chapter": 1,
+      "local_seconds": 48.0,
+      "correlation": 0.9905691064865132
+    },
+    {
+      "chapter": 2,
+      "local_seconds": 1.0,
+      "correlation": 0.990636552331263
+    },
+    {
+      "chapter": 2,
+      "local_seconds": 103.0,
+      "correlation": 0.9891424310139418
+    },
+    {
+      "chapter": 3,
+      "local_seconds": 1.0,
+      "correlation": 0.9931086813726646
+    },
+    {
+      "chapter": 3,
+      "local_seconds": 108.0,
+      "correlation": 0.9908885888401393
+    },
+    {
+      "chapter": 4,
+      "local_seconds": 1.0,
+      "correlation": 0.9999872021189802
+    },
+    {
+      "chapter": 4,
+      "local_seconds": 141.0,
+      "correlation": 0.9999548011657496
+    },
+    {
+      "chapter": 5,
+      "local_seconds": 1.0,
+      "correlation": 0.9922962065806589
+    },
+    {
+      "chapter": 5,
+      "local_seconds": 221.0,
+      "correlation": 0.9922800640623269
+    },
+    {
+      "chapter": 6,
+      "local_seconds": 1.0,
+      "correlation": 0.9913705519583905
+    },
+    {
+      "chapter": 6,
+      "local_seconds": 176.0,
+      "correlation": 0.9925052183802267
+    },
+    {
+      "chapter": 7,
+      "local_seconds": 1.0,
+      "correlation": 0.9914777850007728
+    },
+    {
+      "chapter": 7,
+      "local_seconds": 209.0,
+      "correlation": 0.9911282936898268
+    },
+    {
+      "chapter": 8,
+      "local_seconds": 1.0,
+      "correlation": 0.9999813936353823
+    },
+    {
+      "chapter": 8,
+      "local_seconds": 184.0,
+      "correlation": 0.9999888289900583
+    },
+    {
+      "chapter": 9,
+      "local_seconds": 1.0,
+      "correlation": 0.9943547148789281
+    },
+    {
+      "chapter": 9,
+      "local_seconds": 69.0,
+      "correlation": 0.9934342651129682
+    }
+  ]
+}

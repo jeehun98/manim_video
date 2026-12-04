@@ -1,3 +1,13 @@
+- [알고리즘과 계산 복잡도 · Chapter 4 — 계산 구조의 분해](computation_structure/chapter_04/README.md): 사용자 확정 22문장·145초, 20개 독립 씬, 16:9 1080p30, 무음·전체 자막. 단위근 대칭성·짝수/홀수 분해·버터플라이 FFT. `python longforms/computation_structure/chapter_04/build.py`.
+
+- [알고리즘과 계산 복잡도 · Chapter 3 — 계산의 재사용](computation_structure/chapter_03/README.md): 사용자 확정 18문장·112초, 16개 독립 씬, 16:9 1080p30, 무음·전체 자막. 반복 제곱법과 피보나치 트리→DAG. `python longforms/computation_structure/chapter_03/build.py`.
+
+- [알고리즘과 계산 복잡도 · Chapter 2 — 문제의 재표현](computation_structure/chapter_02/README.md): 사용자 확정 19문장·107초, 15개 독립 씬, 16:9 1080p30, 무음·전체 자막. 윌슨·페르마의 정리와 계산 구조 비교. `python longforms/computation_structure/chapter_02/build.py`.
+
+- [알고리즘과 계산 복잡도 · Chapter 1 — 탐색 공간의 축소](computation_structure/chapter_01/README.md): 사용자 확정 9문장·52초, 16:9 1080p30, 무음·전체 자막. 해석적 정수론 기준 상단 챕터·소제목·하단 자막 배치. `python longforms/computation_structure/chapter_01/build.py`.
+
+- [문제를 해결하는 방법은 어떻게 발전하는가? · Chapter 0 — 인트로](computation_structure/chapter_00/README.md): 사용자 확정 10문장·57초, 9개 독립 씬, 16:9 1080p30, 무음·전체 내레이션 자막. `python longforms/computation_structure/chapter_00/build.py`.
+
 - [대수적 정수론 1–7장 음성 통합 롱폼](prime_geometry_full_01_07/README.md): 번호별 MP3를 각 장에 먼저 결합한 뒤 통합. 1080p60·MP4 챕터·통합 SRT·유튜브 설명. `python longforms/prime_geometry_full_01_07/build.py`.
 
 - [복소 원환면 · 7장 / 화면 Chapter 7](prime_geometry_07_v2/README.md): 확정 25문장·160초, 16:9 1080p60, 무음·별도 SRT. `python longforms/prime_geometry_07_v2/build.py --jobs 3`.
@@ -518,3 +528,15 @@ longforms/<ID>_<slug>/
 - [해석적 정수론 Chapter 7 — 전체적인 규칙에서 세부적인 변동으로](analytic_number_theory/chapter_07/README.md): 확정 130초·20문장·17씬·1080p60·무음. `python longforms/analytic_number_theory/chapter_07/build.py`.
 
 - [해석적 정수론 0–7장 음성 통합 롱폼](analytic_number_theory/full_00_07/README.md): 장별 MP3 결합 후 연결·1080p60·통합 SRT·MP4 챕터·유튜브 설명. `python longforms/analytic_number_theory/full_00_07/build.py`.
+
+- [계산의 구조 Chapter 5 — 문제의 난이도를 정의한다](computation_structure/chapter_05/README.md): 확정 225초·36문장·25씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_05/build.py`.
+
+- [계산의 구조 Chapter 6 — 계산의 한계라고 생각했던 것](computation_structure/chapter_06/README.md): 확정 180초·27문장·21씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_06/build.py`.
+
+- [계산의 구조 Chapter 7 — 산술 회로와 VP vs VNP](computation_structure/chapter_07/README.md): 확정 213초·33문장·24씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_07/build.py`.
+
+- [계산의 구조 Chapter 8 — 양자 계산과 쇼어 알고리즘](computation_structure/chapter_08/README.md): 확정 188초·29문장·23씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_08/build.py`.
+
+- [계산의 구조 Chapter 9 — 결국 우리는 무엇을 계산해야 하는가?](computation_structure/chapter_09/README.md): 확정 73초·10문장·10씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_09/build.py`.
+
+- [계산의 구조 0–9장 음성 통합 롱폼](computation_structure/full_00_09/README.md): 계산_0~9.mp3 번호별 결합, 22분37.9초·1080p30·10개 MP4 챕터·213개 통합 SRT·갱신된 유튜브 설명. `python longforms/computation_structure/full_00_09/build.py`.

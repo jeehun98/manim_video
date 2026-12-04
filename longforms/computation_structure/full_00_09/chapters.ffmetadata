@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=문제를 해결하는 방법은 어떻게 발전하는가?｜알고리즘에서 P vs NP, 양자컴퓨팅까지
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1729
+title=1부터 100까지의 합, 계산을 바꾸는 질문
+[CHAPTER]
+TIMEBASE=1/30
+START=1729
+END=3317
+title=탐색 공간의 축소: 소수 판별
+[CHAPTER]
+TIMEBASE=1/30
+START=3317
+END=6535
+title=문제의 재표현: 윌슨의 정리와 페르마의 소정리
+[CHAPTER]
+TIMEBASE=1/30
+START=6535
+END=9897
+title=계산의 재사용: 반복 제곱법과 동적 계획법
+[CHAPTER]
+TIMEBASE=1/30
+START=9897
+END=14276
+title=계산 구조의 분해: 고속 푸리에 변환(FFT)
+[CHAPTER]
+TIMEBASE=1/30
+START=14276
+END=21055
+title=문제의 난이도를 정의한다: P vs NP
+[CHAPTER]
+TIMEBASE=1/30
+START=21055
+END=26465
+title=계산의 한계라고 생각했던 것: ETH
+[CHAPTER]
+TIMEBASE=1/30
+START=26465
+END=32883
+title=산술 회로와 VP vs VNP
+[CHAPTER]
+TIMEBASE=1/30
+START=32883
+END=38537
+title=계산 규칙의 변화: 양자컴퓨팅과 쇼어 알고리즘
+[CHAPTER]
+TIMEBASE=1/30
+START=38537
+END=40737
+title=결국 우리는 무엇을 계산해야 하는가?

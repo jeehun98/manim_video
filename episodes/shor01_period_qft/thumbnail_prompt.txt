@@ -1,0 +1,4 @@
+Tool: built-in image_gen.imagegen
+New portrait 9:16 Shorts thumbnail. No reference images.
+
+undefined

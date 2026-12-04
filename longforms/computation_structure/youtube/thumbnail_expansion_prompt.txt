@@ -1,0 +1,4 @@
+Tool: built-in image_gen.imagegen
+Reference: user supplied algebraic number theory cover, expansion composition and style only.
+
+undefined

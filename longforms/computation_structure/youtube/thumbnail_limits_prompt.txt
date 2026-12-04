@@ -1,0 +1,5 @@
+Tool: built-in image_gen.imagegen
+Edit target: thumbnail_morph.png
+Supporting reference: user-supplied computational complexity geometry image.
+
+undefined

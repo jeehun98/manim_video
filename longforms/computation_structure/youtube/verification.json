@@ -1,0 +1,11 @@
+{
+  "chapter_count": 10,
+  "subtitle_count": 213,
+  "duration_ms": 1357900,
+  "timestamps_basis": "Voiced chapters 00–09; hold last picture and caption to preserve complete audio; exact 30fps boundaries",
+  "srt_monotonic": true,
+  "srt_last_end_matches_duration": true,
+  "full_decode": "passed",
+  "audio_alignment_windows": 20,
+  "audio_correlation_min": 0.9891424310139418
+}

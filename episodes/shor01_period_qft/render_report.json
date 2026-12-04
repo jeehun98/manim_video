@@ -1,0 +1,37 @@
+{
+  "duration": 175,
+  "frames": 5250,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": false,
+  "scenes": 18,
+  "subtitle_sentences": 31,
+  "caption_bounds_checked": 48,
+  "status": "passed",
+  "full_decode": "passed",
+  "representative_animated_scenes": [
+    "03",
+    "09",
+    "11",
+    "12",
+    "17",
+    "18"
+  ],
+  "final_keyframes_seconds": [
+    84.5,
+    108.8,
+    119.5,
+    125.5,
+    154,
+    174
+  ],
+  "source_sha256": {
+    "scene.py": "1948e9f47b8a24d1aa1bd9dfb9102af524272f045fb307bc72e606d70ef32a95",
+    "timing.json": "b5168ccce42f1c9298c05119c226890a326b821b753edd4945ffd72b046f442e",
+    "build.py": "78ccdf4154b567e9af3a9f1aeb440278e8bd6270c1a2dbc87a60ce73333090ab",
+    "captions.srt": "fa3c358d5abed5cb541df69594df10be6dd8619b113863750b4bd3f9d40c3f4d"
+  }
+}

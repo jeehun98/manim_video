@@ -1,0 +1,5 @@
+Tool: built-in image_gen.imagegen
+Reference 1: algebraic number theory cover, style only.
+Reference 2: thumbnail_expansion.png, edit target.
+
+undefined

@@ -1,0 +1,51 @@
+title: 결국 우리는 무엇을 계산해야 하는가?
+format: 16:9
+resolution: [1920, 1080]
+fps: 30
+duration_seconds: 57
+scenes:
+  - id: "01"
+    source: scene.py
+    class: Shot01
+    spec: scenes/01/spec.md
+    duration_seconds: 3
+  - id: "02"
+    source: scene.py
+    class: Shot02
+    spec: scenes/02/spec.md
+    duration_seconds: 4
+  - id: "03"
+    source: scene.py
+    class: Shot03
+    spec: scenes/03/spec.md
+    duration_seconds: 7
+  - id: "04"
+    source: scene.py
+    class: Shot04
+    spec: scenes/04/spec.md
+    duration_seconds: 5
+  - id: "05"
+    source: scene.py
+    class: Shot05
+    spec: scenes/05/spec.md
+    duration_seconds: 7
+  - id: "06"
+    source: scene.py
+    class: Shot06
+    spec: scenes/06/spec.md
+    duration_seconds: 7
+  - id: "07"
+    source: scene.py
+    class: Shot07
+    spec: scenes/07/spec.md
+    duration_seconds: 8
+  - id: "08"
+    source: scene.py
+    class: Shot08
+    spec: scenes/08/spec.md
+    duration_seconds: 12
+  - id: "09"
+    source: scene.py
+    class: Shot09
+    spec: scenes/09/spec.md
+    duration_seconds: 4

@@ -1,0 +1,120 @@
+title: 계산의 규칙을 바꾸면 무엇이 가능해지는가 — 양자 계산과 쇼어 알고리즘
+resolution: [1920, 1080]
+fps: 30
+duration_seconds: 188
+scenes:
+  - id: "01"
+    source: scene.py
+    class: Shot01
+    duration_seconds: 12
+    spec: scenes/01/spec.md
+  - id: "02"
+    source: scene.py
+    class: Shot02
+    duration_seconds: 7
+    spec: scenes/02/spec.md
+  - id: "03"
+    source: scene.py
+    class: Shot03
+    duration_seconds: 10
+    spec: scenes/03/spec.md
+  - id: "04"
+    source: scene.py
+    class: Shot04
+    duration_seconds: 7
+    spec: scenes/04/spec.md
+  - id: "05"
+    source: scene.py
+    class: Shot05
+    duration_seconds: 8
+    spec: scenes/05/spec.md
+  - id: "06"
+    source: scene.py
+    class: Shot06
+    duration_seconds: 5
+    spec: scenes/06/spec.md
+  - id: "07"
+    source: scene.py
+    class: Shot07
+    duration_seconds: 8
+    spec: scenes/07/spec.md
+  - id: "08"
+    source: scene.py
+    class: Shot08
+    duration_seconds: 6
+    spec: scenes/08/spec.md
+  - id: "09"
+    source: scene.py
+    class: Shot09
+    duration_seconds: 10
+    spec: scenes/09/spec.md
+  - id: "10"
+    source: scene.py
+    class: Shot10
+    duration_seconds: 13
+    spec: scenes/10/spec.md
+  - id: "11"
+    source: scene.py
+    class: Shot11
+    duration_seconds: 7
+    spec: scenes/11/spec.md
+  - id: "12"
+    source: scene.py
+    class: Shot12
+    duration_seconds: 12
+    spec: scenes/12/spec.md
+  - id: "13"
+    source: scene.py
+    class: Shot13
+    duration_seconds: 9
+    spec: scenes/13/spec.md
+  - id: "14"
+    source: scene.py
+    class: Shot14
+    duration_seconds: 4
+    spec: scenes/14/spec.md
+  - id: "15"
+    source: scene.py
+    class: Shot15
+    duration_seconds: 4
+    spec: scenes/15/spec.md
+  - id: "16"
+    source: scene.py
+    class: Shot16
+    duration_seconds: 8
+    spec: scenes/16/spec.md
+  - id: "17"
+    source: scene.py
+    class: Shot17
+    duration_seconds: 5
+    spec: scenes/17/spec.md
+  - id: "18"
+    source: scene.py
+    class: Shot18
+    duration_seconds: 8
+    spec: scenes/18/spec.md
+  - id: "19"
+    source: scene.py
+    class: Shot19
+    duration_seconds: 8
+    spec: scenes/19/spec.md
+  - id: "20"
+    source: scene.py
+    class: Shot20
+    duration_seconds: 12
+    spec: scenes/20/spec.md
+  - id: "21"
+    source: scene.py
+    class: Shot21
+    duration_seconds: 7
+    spec: scenes/21/spec.md
+  - id: "22"
+    source: scene.py
+    class: Shot22
+    duration_seconds: 11
+    spec: scenes/22/spec.md
+  - id: "23"
+    source: scene.py
+    class: Shot23
+    duration_seconds: 7
+    spec: scenes/23/spec.md
