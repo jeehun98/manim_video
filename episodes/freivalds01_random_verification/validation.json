@@ -1,0 +1,54 @@
+{
+  "duration": 164,
+  "sentences": 28,
+  "scenes": 7,
+  "example_product": [
+    [
+      4,
+      7
+    ],
+    [
+      10,
+      15
+    ]
+  ],
+  "undetected_vectors": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "example_miss_probability": 0.5,
+  "independent_10_trial_bound": 0.0009765625,
+  "assumptions": [
+    "exact arithmetic",
+    "C fixed before r",
+    "independent uniform bits",
+    "independent trials"
+  ],
+  "audio": "not supplied; silent output",
+  "source_sha256": "d430c21409b20955b998c6805af3ad0efd9ab68ee399a6e900003aea84f52807",
+  "timing_sha256": "50dad6754a936a09de8ba88bf413e6ccd91a774808f2b0c834df35145a885649",
+  "caption_safe_band": {
+    "center_y": -6.0,
+    "required_bottom_above": -7.15,
+    "required_top_below": -4.85,
+    "body_bottom_above": -4.8
+  },
+  "final_video": "exports/freivalds01_short.mp4",
+  "frames": 4920,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "caption_sentences_verified": 28,
+  "all_clips_and_final_ffprobe_verified": true,
+  "full_decode_verified": true,
+  "final_video_sha256": "34d519681c77bc98a568b375d66144a78a52a1612669d952b0d7a465bf89a142",
+  "visual_review": "association, error cancellation, fixed-distance proof, longest captions, repetition bars, complexity and compression checked; corrected intro label and bar-label gaps"
+}

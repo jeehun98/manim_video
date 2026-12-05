@@ -11,6 +11,7 @@ EPISODES["coprime01"] = ("episodes/coprime01_visible_lattice/scene.py", "Shot01"
 EPISODES["normal01"] = ("episodes/normal01_pi_statistics/scene.py", "Shot01")
 EPISODES["mod01"] = ("episodes/mod01_residue_arithmetic/scene.py", "Shot01")
 EPISODES["padic01"] = ("episodes/padic01_local_global/scene.py", "Shot01")
+EPISODES["freivalds01"] = ("episodes/freivalds01_random_verification/scene.py", "Shot01")
 EPISODES["bernoulli01"] = ("episodes/bernoulli01_estimation/scene.py", "Shot01")
 EPISODES["solitary01"] = ("episodes/solitary01_kdv/scene.py", "SolitaryWaveShort")
 EPISODES["unity01"] = ("episodes/unity01_roots/scene.py", "Shot01")
@@ -850,6 +851,11 @@ def main():
         return
     if a.episode == "padic01":
         command = [sys.executable, str(ROOT / "episodes/padic01_local_global/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
+    if a.episode == "freivalds01":
+        command = [sys.executable, str(ROOT / "episodes/freivalds01_random_verification/build.py")]
         if a.preview: command.append("--preview")
         subprocess.run(command, cwd=ROOT, check=True)
         return

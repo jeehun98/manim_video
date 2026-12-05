@@ -2566,3 +2566,12 @@ python scripts/render.py riemann01
 최종 출력: `exports/delta01_short.mp4` (1080×1920, 30fps, 177초, TTS 미제공으로 무음).
 
 - [소인수분해와 양자 푸리에 변환 — 쇼츠](episodes/shor01_period_qft/README.md): 확정175초·31문장·18개 독립 씬,9:16 1080×1920 30fps·무음·전체 자막. `python scripts/render.py shor01`.
+
+
+### 프레이발즈 알고리즘 (164초 쇼츠)
+
+- 소스·대본·문장 시각: `episodes/freivalds01_random_verification/`
+- 최종 제작: `python scripts/render.py freivalds01`
+- 미리보기: `python scripts/render.py freivalds01 --preview`
+- 씬별 렌더: `python episodes/freivalds01_random_verification/build.py --scene 04 --preview`
+- 결과: `exports/freivalds01_short.mp4`, 1080×1920, 30fps, 164초. 음원 미제공으로 무음.
