@@ -1,0 +1,83 @@
+chapter: 5
+duration: 117
+scenes:
+  - id: '01'
+    class: Shot01
+    start: 0
+    end: 5
+  - id: '02'
+    class: Shot02
+    start: 5
+    end: 11
+  - id: '03'
+    class: Shot03
+    start: 11
+    end: 14
+  - id: '04'
+    class: Shot04
+    start: 14
+    end: 22
+  - id: '05'
+    class: Shot05
+    start: 22
+    end: 27
+  - id: '06'
+    class: Shot06
+    start: 27
+    end: 38
+  - id: '07'
+    class: Shot07
+    start: 38
+    end: 41
+  - id: '08'
+    class: Shot08
+    start: 41
+    end: 48
+  - id: '09'
+    class: Shot09
+    start: 48
+    end: 51
+  - id: '10'
+    class: Shot10
+    start: 51
+    end: 58
+  - id: '11'
+    class: Shot11
+    start: 58
+    end: 65
+  - id: '12'
+    class: Shot12
+    start: 65
+    end: 70
+  - id: '13'
+    class: Shot13
+    start: 70
+    end: 74
+  - id: '14'
+    class: Shot14
+    start: 74
+    end: 78
+  - id: '15'
+    class: Shot15
+    start: 78
+    end: 85
+  - id: '16'
+    class: Shot16
+    start: 85
+    end: 89
+  - id: '17'
+    class: Shot17
+    start: 89
+    end: 95
+  - id: '18'
+    class: Shot18
+    start: 95
+    end: 102
+  - id: '19'
+    class: Shot19
+    start: 102
+    end: 109
+  - id: '20'
+    class: Shot20
+    start: 109
+    end: 117

@@ -567,3 +567,25 @@ longforms/<ID>_<slug>/
 - 무작위 행렬 9장: [무작위 행렬에 규칙적인 정보를 삽입하면 어떻게 될까?](random_matrix/chapter_09/README.md) — 83초, 11씬. `python longforms/random_matrix/chapter_09/build.py`
 
 - 무작위 행렬 10장: [무작위 행렬을 연구하는 이유](random_matrix/chapter_10/README.md) — 130초, 17씬. `python longforms/random_matrix/chapter_10/build.py`
+
+- [기하학으로 바라보는 통계학 · Chapter 0](geometry_statistics/chapter_00/README.md): 확정 8문장·51초, 1080p30·전체 자막·무음. `py -3.12 longforms/geometry_statistics/chapter_00/build.py`.
+
+- [기하학으로 바라보는 통계학 · Chapter 1 — 데이터와 벡터 공간](geometry_statistics/chapter_01/README.md): 확정 14문장·83초, 1080p30·전체 자막·무음. `py -3.12 longforms/geometry_statistics/chapter_01/build.py`.
+
+- [기하학으로 바라보는 통계학 · Chapter 2 — 평균의 기하학적 의미](geometry_statistics/chapter_02/README.md): 확정 19문장·109초, 1080p30·전체 자막·무음. `py -3.12 longforms/geometry_statistics/chapter_02/build.py`.
+
+- [기하학으로 바라보는 통계학 · Chapter 3 — 표본분산](geometry_statistics/chapter_03/README.md): 확정 26문장·143초, 1080p30·전체 자막·무음. `py -3.12 longforms/geometry_statistics/chapter_03/build.py`.
+
+- [통계학의 기하학 · Chapter 4 — 공분산](geometry_statistics/chapter_04/README.md): 확정 19문장·115초, 19개 독립 씬, 1080p30, 무음·전체 자막. `py -3.12 longforms/geometry_statistics/chapter_04/build.py`.
+
+- [통계학의 기하학 · Chapter 5 — 상관계수](geometry_statistics/chapter_05/README.md): 확정 20문장·117초, 20개 독립 씬, 1080p30, 무음·전체 자막. `py -3.12 longforms/geometry_statistics/chapter_05/build.py`.
+
+- [통계학의 기하학 · Chapter 6 — 선형회귀](geometry_statistics/chapter_06/README.md): 확정 28문장·167초, 28개 독립 씬, 1080p30, 무음·전체 자막. `py -3.12 longforms/geometry_statistics/chapter_06/build.py`.
+
+- [통계학의 기하학 · Chapter 7 — 다중선형회귀와 결정계수](geometry_statistics/chapter_07/README.md): 확정 31문장·196초, 31개 독립 씬, 1080p30, 무음·전체 자막. `py -3.12 longforms/geometry_statistics/chapter_07/build.py`.
+
+- Chapter 8: [주성분 분석](geometry_statistics/chapter_08/README.md), 296초. `py -3.12 longforms/geometry_statistics/chapter_08/build.py`
+
+- Chapter 9: [통계학에서 발견하는 기하학적 구조](geometry_statistics/chapter_09/README.md), 94초. `py -3.12 longforms/geometry_statistics/chapter_09/build.py`
+
+- [기하학으로 바라보는 통계학 · 0–9장 음성 통합 롱폼](geometry_statistics/full_00_09/README.md): 장별 음성 결합 후 연결, 1080p30, 통합 SRT·MP4 챕터·설명란 문안. `py -3.12 longforms/geometry_statistics/full_00_09/build.py`.

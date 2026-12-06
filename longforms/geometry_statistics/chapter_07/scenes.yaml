@@ -1,0 +1,127 @@
+chapter: 7
+duration: 196
+scenes:
+  - id: '01'
+    class: Shot01
+    start: 0
+    end: 6
+  - id: '02'
+    class: Shot02
+    start: 6
+    end: 12
+  - id: '03'
+    class: Shot03
+    start: 12
+    end: 19
+  - id: '04'
+    class: Shot04
+    start: 19
+    end: 25
+  - id: '05'
+    class: Shot05
+    start: 25
+    end: 31
+  - id: '06'
+    class: Shot06
+    start: 31
+    end: 37
+  - id: '07'
+    class: Shot07
+    start: 37
+    end: 45
+  - id: '08'
+    class: Shot08
+    start: 45
+    end: 49
+  - id: '09'
+    class: Shot09
+    start: 49
+    end: 56
+  - id: '10'
+    class: Shot10
+    start: 56
+    end: 59
+  - id: '11'
+    class: Shot11
+    start: 59
+    end: 69
+  - id: '12'
+    class: Shot12
+    start: 69
+    end: 76
+  - id: '13'
+    class: Shot13
+    start: 76
+    end: 80
+  - id: '14'
+    class: Shot14
+    start: 80
+    end: 84
+  - id: '15'
+    class: Shot15
+    start: 84
+    end: 92
+  - id: '16'
+    class: Shot16
+    start: 92
+    end: 97
+  - id: '17'
+    class: Shot17
+    start: 97
+    end: 104
+  - id: '18'
+    class: Shot18
+    start: 104
+    end: 110
+  - id: '19'
+    class: Shot19
+    start: 110
+    end: 118
+  - id: '20'
+    class: Shot20
+    start: 118
+    end: 122
+  - id: '21'
+    class: Shot21
+    start: 122
+    end: 128
+  - id: '22'
+    class: Shot22
+    start: 128
+    end: 139
+  - id: '23'
+    class: Shot23
+    start: 139
+    end: 143
+  - id: '24'
+    class: Shot24
+    start: 143
+    end: 147
+  - id: '25'
+    class: Shot25
+    start: 147
+    end: 158
+  - id: '26'
+    class: Shot26
+    start: 158
+    end: 166
+  - id: '27'
+    class: Shot27
+    start: 166
+    end: 171
+  - id: '28'
+    class: Shot28
+    start: 171
+    end: 178
+  - id: '29'
+    class: Shot29
+    start: 178
+    end: 186
+  - id: '30'
+    class: Shot30
+    start: 186
+    end: 191
+  - id: '31'
+    class: Shot31
+    start: 191
+    end: 196

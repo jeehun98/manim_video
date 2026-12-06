@@ -1,0 +1,44 @@
+title: 기하학으로 바라보는 통계학
+duration_seconds: 51
+audio: null
+scenes:
+  - id: "01"
+    start: 0
+    duration_seconds: 4
+    source: scene.py
+    class: Shot01
+  - id: "02"
+    start: 4
+    duration_seconds: 4
+    source: scene.py
+    class: Shot02
+  - id: "03"
+    start: 8
+    duration_seconds: 4
+    source: scene.py
+    class: Shot03
+  - id: "04"
+    start: 12
+    duration_seconds: 6
+    source: scene.py
+    class: Shot04
+  - id: "05"
+    start: 18
+    duration_seconds: 5
+    source: scene.py
+    class: Shot05
+  - id: "06"
+    start: 23
+    duration_seconds: 8
+    source: scene.py
+    class: Shot06
+  - id: "07"
+    start: 31
+    duration_seconds: 6
+    source: scene.py
+    class: Shot07
+  - id: "08"
+    start: 37
+    duration_seconds: 14
+    source: scene.py
+    class: Shot08

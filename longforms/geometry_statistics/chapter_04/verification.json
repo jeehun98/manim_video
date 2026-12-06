@@ -1,0 +1,199 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_04_long.mp4",
+  "duration": 115,
+  "frames": 3450,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "caption_coverage": [
+    0,
+    115
+  ],
+  "full_decode": true,
+  "baseline_covariance": 0.5,
+  "scaled_covariance": 1.0,
+  "rotation_stays_centered": true,
+  "length_invariant_during_rotation": true,
+  "captions": [
+    {
+      "scene": "01",
+      "start": 0,
+      "end": 4,
+      "caption_bottom": -3.81484375,
+      "caption_top": -3.4851562499999997,
+      "caption_width": 11.0847656,
+      "text": "두 벡터는 각각 서로 다른 변수의 관측값에서 평균을 제거한 결과입니다."
+    },
+    {
+      "scene": "02",
+      "start": 4,
+      "end": 11,
+      "caption_bottom": -4.05722655,
+      "caption_top": -3.2427734499999996,
+      "caption_width": 13.2535156,
+      "text": "하나의 변수에 대한 분산을 계산할 때는 각각의 편차를 자기 자신과 곱한 뒤, 그 결과를 모두 더했습니다."
+    },
+    {
+      "scene": "03",
+      "start": 11,
+      "end": 15,
+      "caption_bottom": -3.8141601499999997,
+      "caption_top": -3.48583985,
+      "caption_width": 12.3347656,
+      "text": "그런데 이번에는 첫 번째 변수의 편차를 두 번째 변수의 편차와 곱해 보겠습니다."
+    },
+    {
+      "scene": "04",
+      "start": 15,
+      "end": 23,
+      "caption_bottom": -4.0635742,
+      "caption_top": -3.2364257999999997,
+      "caption_width": 10.8316406,
+      "text": "동일한 관측 대상에 대해 두 변수의 값이 모두 자신의 평균보다 크거나, 모두 평균보다 작다면, 두 편차의 곱은 양수가 됩니다."
+    },
+    {
+      "scene": "05",
+      "start": 23,
+      "end": 29,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.1535156,
+      "text": "반대로 하나의 값은 평균보다 크고 다른 하나의 값은 평균보다 작다면, 두 편차의 곱은 음수가 됩니다."
+    },
+    {
+      "scene": "06",
+      "start": 29,
+      "end": 38,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.395117200000001,
+      "text": "이러한 곱들을 모두 더하면, 두 변수가 평균을 기준으로 같은 방향으로 변동하는 성분과 반대 방향으로 변동하는 성분을 함께 고려할 수 있습니다."
+    },
+    {
+      "scene": "07",
+      "start": 38,
+      "end": 45,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 13.603515600000001,
+      "text": "그리고 그 결과를 관측값의 개수에서 1을 뺀 값으로 나누면 두 변수 사이의 표본공분산을 얻을 수 있습니다."
+    },
+    {
+      "scene": "08",
+      "start": 45,
+      "end": 48,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 7.0660156,
+      "text": "이 계산식을 벡터의 관점에서 바라보겠습니다."
+    },
+    {
+      "scene": "09",
+      "start": 48,
+      "end": 54,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.0503906,
+      "text": "각각의 벡터에서 대응하는 성분을 서로 곱한 뒤 모두 더하는 연산은 우리가 알고 있는 벡터의 내적과 동일합니다."
+    },
+    {
+      "scene": "10",
+      "start": 54,
+      "end": 61,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.3035156,
+      "text": "분산을 계산하기 위해 사용했던 벡터의 길이의 제곱 역시 벡터를 자기 자신과 내적하는 것으로 표현할 수 있습니다."
+    },
+    {
+      "scene": "11",
+      "start": 61,
+      "end": 65,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 11.070117150000002,
+      "text": "따라서 분산과 공분산은 동일한 내적 연산을 이용해 표현할 수 있습니다."
+    },
+    {
+      "scene": "12",
+      "start": 65,
+      "end": 75,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.5816406,
+      "text": "분산은 자기 자신과의 내적을 통해 하나의 변수가 가지는 변동의 크기를 측정하고, 공분산은 서로 다른 벡터 사이의 내적을 통해 두 변수의 공동 변동을 측정합니다."
+    },
+    {
+      "scene": "13",
+      "start": 75,
+      "end": 82,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 12.362109400000001,
+      "text": "두 편차 벡터가 이루는 각도가 90도보다 작다면 공분산은 양수가 되고, 90도보다 크다면 음수가 됩니다."
+    },
+    {
+      "scene": "14",
+      "start": 82,
+      "end": 85,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 8.6347656,
+      "text": "그리고 두 벡터가 서로 직교한다면 공분산은 0이 됩니다."
+    },
+    {
+      "scene": "15",
+      "start": 85,
+      "end": 92,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.3,
+      "text": "하지만 벡터의 내적은 두 벡터 사이의 각도뿐만 아니라 각각의 벡터의 길이에도 영향을 받습니다."
+    },
+    {
+      "scene": "16",
+      "start": 92,
+      "end": 98,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.103515600000001,
+      "text": "예를 들어, 하나의 변수에 대한 측정 단위를 변경하여 모든 값의 크기를 두 배로 증가시켜 보겠습니다."
+    },
+    {
+      "scene": "17",
+      "start": 98,
+      "end": 105,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.511132799999999,
+      "text": "두 벡터 사이의 각도는 그대로 유지되지만, 하나의 벡터의 길이가 두 배로 증가함에 따라 공분산 역시 두 배로 증가합니다."
+    },
+    {
+      "scene": "18",
+      "start": 105,
+      "end": 110,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 13.3785156,
+      "text": "두 변수 사이의 상대적인 변동 관계는 달라지지 않았지만, 이를 측정하는 수치는 달라진 것입니다."
+    },
+    {
+      "scene": "19",
+      "start": 110,
+      "end": 115,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 12.848437500000001,
+      "text": "따라서 이러한 관계를 비교하기 위해서는 벡터의 길이에 대한 영향을 제거할 필요가 있습니다."
+    }
+  ],
+  "sha256": {
+    "scene.py": "ed9f31723fbe0b56e73120a3d5c68e5f055e8c4de574b42d51b9737e433877d2",
+    "build.py": "b70c266b56b00dc0a6793d5dbb5cc3216b33129463f119213245c199556ca03d",
+    "timing.json": "ad24cbf53f41fb65ce4a11a196bacf0c77c7c994251abe7632fff5a317b54cd6",
+    "captions.srt": "260311b460fdd590c0767694b5ffb1923381976afab96edd7edfc0c2515e78d7"
+  }
+}

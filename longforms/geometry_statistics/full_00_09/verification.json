@@ -1,0 +1,536 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_full_00_09_longform.mp4",
+  "chapters": [
+    {
+      "number": 0,
+      "title": "기하학으로 바라보는 통계학",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_00_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_0.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_00_voiced.mp4",
+      "source_hashes": {
+        "video": "fed5bf735c356e24be922760579251c3e11c02c280bf06647190a06cf9cce658",
+        "audio": "3d8ddb6b40ff5a37536b2ae833556630940e11240e07d39379b7a01ae5c2967d"
+      },
+      "source_video_duration": 51.0,
+      "source_video_frames": 1530,
+      "source_audio_duration": 51.150181,
+      "frames": 1535,
+      "duration": 51.166666666666664,
+      "hold_seconds": 0.1666666666666643,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_00.mp4",
+      "start_seconds": 0.0
+    },
+    {
+      "number": 1,
+      "title": "데이터와 벡터 공간",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_01_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_1.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_01_voiced.mp4",
+      "source_hashes": {
+        "video": "6503178760f5d0a1c1eaf1c95242aeaca3a50f68e6a6a4c5d4985f30d5f116c7",
+        "audio": "7cca850dec5a4f613030fc745990185d7a6a2fec067a76af0b30913419036757"
+      },
+      "source_video_duration": 83.0,
+      "source_video_frames": 2490,
+      "source_audio_duration": 83.550317,
+      "frames": 2507,
+      "duration": 83.56666666666666,
+      "hold_seconds": 0.5666666666666629,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_01.mp4",
+      "start_seconds": 51.166666666666664
+    },
+    {
+      "number": 2,
+      "title": "평균의 기하학적 의미",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_02_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_2.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_02_voiced.mp4",
+      "source_hashes": {
+        "video": "6f59d638696ce6b42825c16a8b94fe70dc4bfa58499fd991bd36cb150d141fea",
+        "audio": "d64b7e2e53dfac6344e83c7f53ba1bc52209ca3fa415333b60a288376d2b3e1a"
+      },
+      "source_video_duration": 109.0,
+      "source_video_frames": 3270,
+      "source_audio_duration": 109.250431,
+      "frames": 3278,
+      "duration": 109.26666666666667,
+      "hold_seconds": 0.2666666666666657,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_02.mp4",
+      "start_seconds": 134.73333333333332
+    },
+    {
+      "number": 3,
+      "title": "표본분산과 자유도",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_03_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_3.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_03_voiced.mp4",
+      "source_hashes": {
+        "video": "4bcd933f850fd2f487a09d20a69b015e57f7f5ffbe623ee714de87dcd4434da7",
+        "audio": "cbe24d154bedf4f211f3e3d2d039013ebf26149748cdcfe728691fc2b26d668f"
+      },
+      "source_video_duration": 143.0,
+      "source_video_frames": 4290,
+      "source_audio_duration": 143.20059,
+      "frames": 4297,
+      "duration": 143.23333333333332,
+      "hold_seconds": 0.23333333333332007,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_03.mp4",
+      "start_seconds": 244.0
+    },
+    {
+      "number": 4,
+      "title": "공분산과 벡터의 내적",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_04_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_4.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_04_voiced.mp4",
+      "source_hashes": {
+        "video": "89650049a3e11c9bef73092d0c2d5a695e5e5fb01b499f766192be9fb675ed7b",
+        "audio": "49214e1264a16ea075fada2a11810c1bcca756253c5eafab7e43d23ebe7ba7e3"
+      },
+      "source_video_duration": 115.0,
+      "source_video_frames": 3450,
+      "source_audio_duration": 115.900431,
+      "frames": 3478,
+      "duration": 115.93333333333334,
+      "hold_seconds": 0.9333333333333371,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_04.mp4",
+      "start_seconds": 387.23333333333335
+    },
+    {
+      "number": 5,
+      "title": "상관계수와 벡터의 각도",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_05_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_5.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_05_voiced.mp4",
+      "source_hashes": {
+        "video": "a85efe5d984ebc1f84b8fa9e13c1cb65775abdd0f6d6f1ccc4701dd262a803cb",
+        "audio": "48187e3e39379ef37e3ead344a2d0b18a24c52c727898dfb2a642818b20cb088"
+      },
+      "source_video_duration": 117.0,
+      "source_video_frames": 3510,
+      "source_audio_duration": 117.500454,
+      "frames": 3526,
+      "duration": 117.53333333333333,
+      "hold_seconds": 0.5333333333333314,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_05.mp4",
+      "start_seconds": 503.1666666666667
+    },
+    {
+      "number": 6,
+      "title": "선형회귀와 정사영",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_06_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_6.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_06_voiced.mp4",
+      "source_hashes": {
+        "video": "ff0340f81a302f293c6545382849edd54431e41027b32479634cae60b5a845aa",
+        "audio": "3714c410c65a851569f087a10b2e371c5fb3f35d2abb59c936108949c8d430c8"
+      },
+      "source_video_duration": 167.0,
+      "source_video_frames": 5010,
+      "source_audio_duration": 167.550635,
+      "frames": 5027,
+      "duration": 167.56666666666666,
+      "hold_seconds": 0.5666666666666629,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_06.mp4",
+      "start_seconds": 620.7
+    },
+    {
+      "number": 7,
+      "title": "다중선형회귀와 결정계수",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_07_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_7.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_07_voiced.mp4",
+      "source_hashes": {
+        "video": "2e1d278bad9d88009b6ee93269695adabeb7ee29fdda07363e1a772754b2ead5",
+        "audio": "bd6e01803d50dbae41829a7ed6025bfd4b03b7f0385a29013bcba5675ae8142e"
+      },
+      "source_video_duration": 196.0,
+      "source_video_frames": 5880,
+      "source_audio_duration": 196.900703,
+      "frames": 5908,
+      "duration": 196.93333333333334,
+      "hold_seconds": 0.9333333333333371,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_07.mp4",
+      "start_seconds": 788.2666666666667
+    },
+    {
+      "number": 8,
+      "title": "주성분 분석과 새로운 좌표계",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_08_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_8.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_08_voiced.mp4",
+      "source_hashes": {
+        "video": "111bbee4f086731d440bdcd564b50d505185041f523b65609127ad162f46eb6d",
+        "audio": "a2e14e0f4bae2c49a4867fa3dea7bdc21c544479f05fc871db21b743719ef0ea"
+      },
+      "source_video_duration": 296.0,
+      "source_video_frames": 8880,
+      "source_audio_duration": 296.801066,
+      "frames": 8905,
+      "duration": 296.8333333333333,
+      "hold_seconds": 0.8333333333333144,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_08.mp4",
+      "start_seconds": 985.2
+    },
+    {
+      "number": 9,
+      "title": "통계학에서 발견하는 기하학적 구조",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_09_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\기하통계_9.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_09_voiced.mp4",
+      "source_hashes": {
+        "video": "d3d8ae4bbe0fcf6905c986d997f3829db54b69454db8c941f434b5584320e4dd",
+        "audio": "91a913790e453cba14910236a10882b21f20d29bf38b595d949b24619d59d1f2"
+      },
+      "source_video_duration": 94.0,
+      "source_video_frames": 2820,
+      "source_audio_duration": 94.800295,
+      "frames": 2845,
+      "duration": 94.83333333333333,
+      "hold_seconds": 0.8333333333333286,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\geometry_statistics_full_00_09\\picture_09.mp4",
+      "start_seconds": 1282.0333333333333
+    }
+  ],
+  "duration_seconds": 1376.8666666666666,
+  "video_frames": 41306,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 0,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/30000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 41306000,
+    "duration": "1376.866667",
+    "bit_rate": "1439719",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "41306",
+    "extradata_size": 58,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.101 h264_nvenc"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 1,
+    "channel_layout": "mono",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 66089600,
+    "duration": "1376.866667",
+    "bit_rate": "200684",
+    "nb_frames": "64542",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "caption_cues": 225,
+  "full_decode": "passed",
+  "method": "Pair each numbered source without speed changes or voice cuts; hold last picture to preserve complete voice; join normalized voiced pictures and one-pass original soundtrack with exact 48k sample boundaries; all original narration retained.",
+  "audio_alignment_check": {
+    "status": "passed",
+    "rate": 48000,
+    "checks": [
+      {
+        "chapter": 0,
+        "local_seconds": 1.0,
+        "final_seconds": 1.0,
+        "paired_correlation": 0.9999853976954891,
+        "final_correlation": 0.9999853976954891
+      },
+      {
+        "chapter": 0,
+        "local_seconds": 25.5,
+        "final_seconds": 25.5,
+        "paired_correlation": 0.9999680299722775,
+        "final_correlation": 0.9999680299722775
+      },
+      {
+        "chapter": 0,
+        "local_seconds": 47.0,
+        "final_seconds": 47.0,
+        "paired_correlation": 0.9999738999536958,
+        "final_correlation": 0.9999738999536958
+      },
+      {
+        "chapter": 1,
+        "local_seconds": 1.0,
+        "final_seconds": 52.166666666666664,
+        "paired_correlation": 0.9999911622173067,
+        "final_correlation": 0.999983662633682
+      },
+      {
+        "chapter": 1,
+        "local_seconds": 41.5,
+        "final_seconds": 92.66666666666666,
+        "paired_correlation": 0.999990593699799,
+        "final_correlation": 0.9999822893355955
+      },
+      {
+        "chapter": 1,
+        "local_seconds": 79.0,
+        "final_seconds": 130.16666666666666,
+        "paired_correlation": 0.9999843141227299,
+        "final_correlation": 0.9999730306940433
+      },
+      {
+        "chapter": 2,
+        "local_seconds": 1.0,
+        "final_seconds": 135.73333333333332,
+        "paired_correlation": 0.9999614625193437,
+        "final_correlation": 0.9999694561629913
+      },
+      {
+        "chapter": 2,
+        "local_seconds": 54.5,
+        "final_seconds": 189.23333333333332,
+        "paired_correlation": 0.9999619935525464,
+        "final_correlation": 0.999921126356163
+      },
+      {
+        "chapter": 2,
+        "local_seconds": 105.0,
+        "final_seconds": 239.73333333333332,
+        "paired_correlation": 0.9999880902141048,
+        "final_correlation": 0.9999853196064176
+      },
+      {
+        "chapter": 3,
+        "local_seconds": 1.0,
+        "final_seconds": 245.0,
+        "paired_correlation": 0.9999663660683353,
+        "final_correlation": 0.9999719999550815
+      },
+      {
+        "chapter": 3,
+        "local_seconds": 71.5,
+        "final_seconds": 315.5,
+        "paired_correlation": 0.9999766762522386,
+        "final_correlation": 0.9999728097616432
+      },
+      {
+        "chapter": 3,
+        "local_seconds": 139.0,
+        "final_seconds": 383.0,
+        "paired_correlation": 0.9999862062891562,
+        "final_correlation": 0.9999867917040607
+      },
+      {
+        "chapter": 4,
+        "local_seconds": 1.0,
+        "final_seconds": 388.23333333333335,
+        "paired_correlation": 0.999981059374918,
+        "final_correlation": 0.9999880638014629
+      },
+      {
+        "chapter": 4,
+        "local_seconds": 57.5,
+        "final_seconds": 444.73333333333335,
+        "paired_correlation": 0.9999812862081489,
+        "final_correlation": 0.9999398160513545
+      },
+      {
+        "chapter": 4,
+        "local_seconds": 111.0,
+        "final_seconds": 498.23333333333335,
+        "paired_correlation": 0.9999562402379628,
+        "final_correlation": 0.9999683333181136
+      },
+      {
+        "chapter": 5,
+        "local_seconds": 1.0,
+        "final_seconds": 504.1666666666667,
+        "paired_correlation": 0.9999792383822851,
+        "final_correlation": 0.9999705554600969
+      },
+      {
+        "chapter": 5,
+        "local_seconds": 58.5,
+        "final_seconds": 561.6666666666667,
+        "paired_correlation": 0.9999908687270628,
+        "final_correlation": 0.999991302851445
+      },
+      {
+        "chapter": 5,
+        "local_seconds": 113.0,
+        "final_seconds": 616.1666666666667,
+        "paired_correlation": 0.9999829489120806,
+        "final_correlation": 0.999972264656969
+      },
+      {
+        "chapter": 6,
+        "local_seconds": 1.0,
+        "final_seconds": 621.7,
+        "paired_correlation": 0.9999750061604232,
+        "final_correlation": 0.9999505821863667
+      },
+      {
+        "chapter": 6,
+        "local_seconds": 83.5,
+        "final_seconds": 704.2,
+        "paired_correlation": 0.9999814548885845,
+        "final_correlation": 0.9999849351987866
+      },
+      {
+        "chapter": 6,
+        "local_seconds": 163.0,
+        "final_seconds": 783.7,
+        "paired_correlation": 0.9999800423978588,
+        "final_correlation": 0.9999707770782457
+      },
+      {
+        "chapter": 7,
+        "local_seconds": 1.0,
+        "final_seconds": 789.2666666666667,
+        "paired_correlation": 0.9999587029383983,
+        "final_correlation": 0.9999763269585699
+      },
+      {
+        "chapter": 7,
+        "local_seconds": 98.0,
+        "final_seconds": 886.2666666666667,
+        "paired_correlation": 0.9999716698227643,
+        "final_correlation": 0.9999720463308136
+      },
+      {
+        "chapter": 7,
+        "local_seconds": 192.0,
+        "final_seconds": 980.2666666666667,
+        "paired_correlation": 0.999981989148387,
+        "final_correlation": 0.9999819548692866
+      },
+      {
+        "chapter": 8,
+        "local_seconds": 1.0,
+        "final_seconds": 986.2,
+        "paired_correlation": 0.9999235648871653,
+        "final_correlation": 0.9999778358854469
+      },
+      {
+        "chapter": 8,
+        "local_seconds": 148.0,
+        "final_seconds": 1133.2,
+        "paired_correlation": 0.9999823872926247,
+        "final_correlation": 0.9999811853322454
+      },
+      {
+        "chapter": 8,
+        "local_seconds": 292.0,
+        "final_seconds": 1277.2,
+        "paired_correlation": 0.9999757484503198,
+        "final_correlation": 0.999972113297717
+      },
+      {
+        "chapter": 9,
+        "local_seconds": 1.0,
+        "final_seconds": 1283.0333333333333,
+        "paired_correlation": 0.9999583218302096,
+        "final_correlation": 0.999961462635905
+      },
+      {
+        "chapter": 9,
+        "local_seconds": 47.0,
+        "final_seconds": 1329.0333333333333,
+        "paired_correlation": 0.9999824924830312,
+        "final_correlation": 0.9999596656331357
+      },
+      {
+        "chapter": 9,
+        "local_seconds": 90.0,
+        "final_seconds": 1372.0333333333333,
+        "paired_correlation": 0.9999231233807073,
+        "final_correlation": 0.9999539826803717
+      }
+    ],
+    "minimum_paired_correlation": 0.9999231233807073,
+    "minimum_final_correlation": 0.999921126356163
+  },
+  "visual_samples": [
+    0,
+    7,
+    9
+  ]
+}

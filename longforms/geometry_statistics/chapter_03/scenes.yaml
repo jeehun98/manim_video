@@ -1,0 +1,134 @@
+title: 표본분산
+duration_seconds: 143
+audio: null
+scenes:
+  - id: "01"
+    start: 0
+    duration_seconds: 5
+    source: scene.py
+    class: Shot01
+  - id: "02"
+    start: 5
+    duration_seconds: 6
+    source: scene.py
+    class: Shot02
+  - id: "03"
+    start: 11
+    duration_seconds: 2
+    source: scene.py
+    class: Shot03
+  - id: "04"
+    start: 13
+    duration_seconds: 7
+    source: scene.py
+    class: Shot04
+  - id: "05"
+    start: 20
+    duration_seconds: 9
+    source: scene.py
+    class: Shot05
+  - id: "06"
+    start: 29
+    duration_seconds: 6
+    source: scene.py
+    class: Shot06
+  - id: "07"
+    start: 35
+    duration_seconds: 5
+    source: scene.py
+    class: Shot07
+  - id: "08"
+    start: 40
+    duration_seconds: 4
+    source: scene.py
+    class: Shot08
+  - id: "09"
+    start: 44
+    duration_seconds: 7
+    source: scene.py
+    class: Shot09
+  - id: "10"
+    start: 51
+    duration_seconds: 4
+    source: scene.py
+    class: Shot10
+  - id: "11"
+    start: 55
+    duration_seconds: 6
+    source: scene.py
+    class: Shot11
+  - id: "12"
+    start: 61
+    duration_seconds: 3
+    source: scene.py
+    class: Shot12
+  - id: "13"
+    start: 64
+    duration_seconds: 4
+    source: scene.py
+    class: Shot13
+  - id: "14"
+    start: 68
+    duration_seconds: 6
+    source: scene.py
+    class: Shot14
+  - id: "15"
+    start: 74
+    duration_seconds: 7
+    source: scene.py
+    class: Shot15
+  - id: "16"
+    start: 81
+    duration_seconds: 5
+    source: scene.py
+    class: Shot16
+  - id: "17"
+    start: 86
+    duration_seconds: 5
+    source: scene.py
+    class: Shot17
+  - id: "18"
+    start: 91
+    duration_seconds: 8
+    source: scene.py
+    class: Shot18
+  - id: "19"
+    start: 99
+    duration_seconds: 7
+    source: scene.py
+    class: Shot19
+  - id: "20"
+    start: 106
+    duration_seconds: 5
+    source: scene.py
+    class: Shot20
+  - id: "21"
+    start: 111
+    duration_seconds: 8
+    source: scene.py
+    class: Shot21
+  - id: "22"
+    start: 119
+    duration_seconds: 4
+    source: scene.py
+    class: Shot22
+  - id: "23"
+    start: 123
+    duration_seconds: 3
+    source: scene.py
+    class: Shot23
+  - id: "24"
+    start: 126
+    duration_seconds: 8
+    source: scene.py
+    class: Shot24
+  - id: "25"
+    start: 134
+    duration_seconds: 4
+    source: scene.py
+    class: Shot25
+  - id: "26"
+    start: 138
+    duration_seconds: 5
+    source: scene.py
+    class: Shot26

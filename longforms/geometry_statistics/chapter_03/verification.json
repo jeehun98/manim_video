@@ -1,0 +1,294 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_03_long.mp4",
+  "duration": 143,
+  "frames": 4290,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "caption_coverage": [
+    0,
+    143
+  ],
+  "full_decode": true,
+  "orthonormal_basis": [
+    [
+      0.5773502691896258,
+      -0.7071067811865475,
+      0.4082482904638631
+    ],
+    [
+      0.5773502691896258,
+      0.0,
+      -0.8164965809277261
+    ],
+    [
+      0.5773502691896258,
+      0.7071067811865475,
+      0.4082482904638631
+    ]
+  ],
+  "theoretical_variances_before": [
+    1,
+    1,
+    1
+  ],
+  "theoretical_variances_after": [
+    0,
+    1,
+    1
+  ],
+  "empirical_variances_after": [
+    8.293899392308412e-32,
+    1.01830609873454,
+    0.9483777651182614
+  ],
+  "empirical_squared_norm": 1.9664931165649766,
+  "monte_carlo_samples": 1500,
+  "displayed_samples": 220,
+  "seed": 42,
+  "captions": [
+    {
+      "scene": "01",
+      "start": 0,
+      "end": 5,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.07734375,
+      "text": "이러한 성질을 확인하기 위해 3차원 공간 위에 여러 개의 데이터 벡터를 나타내 보겠습니다."
+    },
+    {
+      "scene": "02",
+      "start": 5,
+      "end": 11,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.3792969,
+      "text": "각각의 벡터에서 평균에 해당하는 성분을 제거하면, 모든 편차 벡터가 하나의 평면 위에 놓이게 됩니다."
+    },
+    {
+      "scene": "03",
+      "start": 11,
+      "end": 13,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 6.125,
+      "text": "왜 이러한 평면이 만들어지는 것일까요?"
+    },
+    {
+      "scene": "04",
+      "start": 13,
+      "end": 20,
+      "caption_bottom": -4.056738275,
+      "caption_top": -3.243261725,
+      "caption_width": 13.565234400000001,
+      "text": "평균을 제거하는 계산식을 살펴보면, 각각의 관측값에서 평균을 뺀 값들의 합은 항상 0이 됩니다."
+    },
+    {
+      "scene": "05",
+      "start": 20,
+      "end": 29,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 11.7535156,
+      "text": "따라서 세 개의 성분 중 두 개의 값을 자유롭게 결정하면, 나머지 하나의 값은 모든 성분의 합이 0이 되어야 한다는 조건에 의해 자동으로 결정됩니다."
+    },
+    {
+      "scene": "06",
+      "start": 29,
+      "end": 35,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.48496095,
+      "text": "편차 벡터는 여전히 세 개의 성분을 가지고 있지만, 이를 표현하기 위해 필요한 독립적인 좌표는 두 개뿐입니다."
+    },
+    {
+      "scene": "07",
+      "start": 35,
+      "end": 40,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 13.416015600000001,
+      "text": "이것이 평균을 제거한 벡터들이 3차원 공간 속의 2차원 평면 위에 존재하는 이유입니다."
+    },
+    {
+      "scene": "08",
+      "start": 40,
+      "end": 44,
+      "caption_bottom": -3.81484375,
+      "caption_top": -3.4851562499999997,
+      "caption_width": 8.3367187,
+      "text": "관측값이 더 많은 경우에도 동일한 성질이 나타납니다."
+    },
+    {
+      "scene": "09",
+      "start": 44,
+      "end": 51,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 8.8273437,
+      "text": "관측값이 n개라면, 평균을 제거한 벡터는 n차원 공간 속의 n 마이너스 1차원 부분공간에 존재합니다."
+    },
+    {
+      "scene": "10",
+      "start": 51,
+      "end": 55,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 11.416015600000001,
+      "text": "이처럼 자유롭게 결정할 수 있는 독립적인 값의 개수를 자유도라고 합니다."
+    },
+    {
+      "scene": "11",
+      "start": 55,
+      "end": 61,
+      "caption_bottom": -4.056347625,
+      "caption_top": -3.243652375,
+      "caption_width": 13.453515600000001,
+      "text": "그렇다면 이러한 편차 벡터를 이용하여 데이터가 평균으로부터 얼마나 흩어져 있는지를 측정할 수 있을까요?"
+    },
+    {
+      "scene": "12",
+      "start": 61,
+      "end": 64,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 7.2816406,
+      "text": "각각의 편차를 제곱한 뒤 모두 더해 보겠습니다."
+    },
+    {
+      "scene": "13",
+      "start": 64,
+      "end": 68,
+      "caption_bottom": -3.815820325,
+      "caption_top": -3.484179675,
+      "caption_width": 11.06523435,
+      "text": "벡터 공간에서 이 연산은 편차 벡터의 길이를 제곱하는 것과 동일합니다."
+    },
+    {
+      "scene": "14",
+      "start": 68,
+      "end": 74,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 13.988867149999999,
+      "text": "따라서 편차 벡터의 길이를 통해 데이터가 평균으로부터 얼마나 크게 변동하는지 측정할 수 있습니다."
+    },
+    {
+      "scene": "15",
+      "start": 74,
+      "end": 81,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 13.45234375,
+      "text": "하지만 모집단의 분산을 표본으로부터 추정하기 위해서는 이러한 편차 제곱합을 적절한 값으로 나누어야 합니다."
+    },
+    {
+      "scene": "16",
+      "start": 81,
+      "end": 86,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 12.6316406,
+      "text": "각각의 관측값이 동일한 모집단에서 독립적으로 추출되었다고 가정해 보겠습니다."
+    },
+    {
+      "scene": "17",
+      "start": 86,
+      "end": 91,
+      "caption_bottom": -3.8143554749999997,
+      "caption_top": -3.485644525,
+      "caption_width": 12.916015600000001,
+      "text": "이때 데이터 벡터의 무작위적인 변동은 모든 단위 방향에서 동일한 분산을 가집니다."
+    },
+    {
+      "scene": "18",
+      "start": 91,
+      "end": 99,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 11.6316406,
+      "text": "평균을 제거하기 전의 공간을 서로 직교하는 n개의 단위 방향으로 표현하고, 그중 하나를 평균에 해당하는 방향으로 설정해 보겠습니다."
+    },
+    {
+      "scene": "19",
+      "start": 99,
+      "end": 106,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 12.979296900000001,
+      "text": "표본평균을 제거하면, 평균 방향의 변동은 사라지고 나머지 n 마이너스 1개의 방향에 대한 변동만이 남게 됩니다."
+    },
+    {
+      "scene": "20",
+      "start": 106,
+      "end": 111,
+      "caption_bottom": -3.815820325,
+      "caption_top": -3.484179675,
+      "caption_width": 11.7570312,
+      "text": "남아 있는 각 방향에서 나타나는 변동의 분산은 모집단의 분산과 동일합니다."
+    },
+    {
+      "scene": "21",
+      "start": 111,
+      "end": 119,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 9.840234350000001,
+      "text": "따라서 피타고라스 정리에 의해 편차 벡터의 길이를 제곱한 값은 평균적으로 모집단 분산의 n 마이너스 1배가 됩니다."
+    },
+    {
+      "scene": "22",
+      "start": 119,
+      "end": 123,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 12.4660156,
+      "text": "이를 다시 n 마이너스 1로 나누면 모집단의 분산을 편향 없이 추정할 수 있습니다."
+    },
+    {
+      "scene": "23",
+      "start": 123,
+      "end": 126,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 5.2160156,
+      "text": "이렇게 얻은 값이 표본분산입니다."
+    },
+    {
+      "scene": "24",
+      "start": 126,
+      "end": 134,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 12.484765600000001,
+      "text": "표본분산의 계산식에 등장하는 n 마이너스 1이라는 값은 평균을 제거하는 과정에서 발생하는 공간의 차원 감소와 연결되어 있는 것입니다."
+    },
+    {
+      "scene": "25",
+      "start": 134,
+      "end": 138,
+      "caption_bottom": -3.815039075,
+      "caption_top": -3.4849609249999998,
+      "caption_width": 10.53085935,
+      "text": "지금까지는 하나의 편차 벡터가 가지는 변동의 크기를 측정했습니다."
+    },
+    {
+      "scene": "26",
+      "start": 138,
+      "end": 143,
+      "caption_bottom": -3.8143554749999997,
+      "caption_top": -3.485644525,
+      "caption_width": 12.2160156,
+      "text": "이제 동일한 부분공간 위에 존재하는 두 개의 편차 벡터를 함께 살펴보겠습니다."
+    }
+  ],
+  "sha256": {
+    "scene.py": "dc482e1bc4ade3edeb2f0cc5a4fe6737a42f210ded80e8808e73f1072c8ec969",
+    "build.py": "d2b2bc53644c0858242644ec97d747b6b9e2d53f240f832cc5f1f77e6263c821",
+    "timing.json": "173f9e27ea6ab36a2819d3c20fa3773bae395e63e07b75c85fbe05dc16e56b09",
+    "captions.srt": "13b2383f45312ee7fa67c7b1bd6eed24364d2314b40d97aa594ce0be01001224"
+  }
+}

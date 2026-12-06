@@ -1,0 +1,166 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_01_long.mp4",
+  "duration": 83,
+  "frames": 2490,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "caption_coverage": [
+    0,
+    83
+  ],
+  "full_decode": true,
+  "data_matrix": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      2.0,
+      3.0
+    ],
+    [
+      3.0,
+      2.0
+    ]
+  ],
+  "uncentered_angle_degrees": 21.78678929826181,
+  "projection_coefficient": 0.9285714285714286,
+  "captions": [
+    {
+      "scene": "01",
+      "start": 0,
+      "end": 4,
+      "caption_bottom": -3.8145507999999997,
+      "caption_top": -3.4854492,
+      "caption_width": 11.058398400000002,
+      "text": "먼저 세 사람을 대상으로 두 가지 시험을 실시했다고 가정해 보겠습니다."
+    },
+    {
+      "scene": "02",
+      "start": 4,
+      "end": 8,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 11.8816406,
+      "text": "각각의 사람이 얻은 두 시험의 점수는 하나의 순서쌍으로 표현할 수 있습니다."
+    },
+    {
+      "scene": "03",
+      "start": 8,
+      "end": 16,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 13.331835950000002,
+      "text": "첫 번째 시험의 점수를 가로축으로, 두 번째 시험의 점수를 세로축으로 사용하면, 2차원 공간 위에 세 개의 점을 나타낼 수 있습니다."
+    },
+    {
+      "scene": "04",
+      "start": 16,
+      "end": 22,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.60292965,
+      "text": "여기서 각각의 좌표축은 하나의 변수를 의미하고, 각각의 점은 하나의 관측 대상을 의미합니다."
+    },
+    {
+      "scene": "05",
+      "start": 22,
+      "end": 29,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.5554687,
+      "text": "일반적으로 우리는 이렇게 만들어진 산점도를 통해 데이터의 분포나 변수 사이의 관계를 관찰합니다."
+    },
+    {
+      "scene": "06",
+      "start": 29,
+      "end": 33,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 9.0347656,
+      "text": "그런데 데이터를 표현하는 관점을 조금 바꾸어 보겠습니다."
+    },
+    {
+      "scene": "07",
+      "start": 33,
+      "end": 40,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.578125,
+      "text": "각각의 사람이 얻은 두 시험의 점수를 하나로 묶는 것이 아니라, 각각의 시험에서 얻은 세 사람의 점수를 하나로 묶어 보겠습니다."
+    },
+    {
+      "scene": "08",
+      "start": 40,
+      "end": 44,
+      "caption_bottom": -3.8143554749999997,
+      "caption_top": -3.485644525,
+      "caption_width": 12.8660156,
+      "text": "이제 첫 번째 시험과 두 번째 시험은 각각 세 개의 성분을 가지는 벡터로 표현됩니다."
+    },
+    {
+      "scene": "09",
+      "start": 44,
+      "end": 49,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 11.5660156,
+      "text": "이를 공간 위에 나타내면 3차원 공간 위에 두 개의 벡터를 그릴 수 있습니다."
+    },
+    {
+      "scene": "10",
+      "start": 49,
+      "end": 57,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 13.623437500000001,
+      "text": "앞선 표현에서는 변수의 개수가 공간의 차원을 결정했지만, 이번 표현에서는 관측 대상의 개수가 공간의 차원을 결정합니다."
+    },
+    {
+      "scene": "11",
+      "start": 57,
+      "end": 62,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.4035156,
+      "text": "만약 관측 대상이 100명이라면, 각각의 변수는 100차원 공간 위의 하나의 벡터로 표현됩니다."
+    },
+    {
+      "scene": "12",
+      "start": 62,
+      "end": 70,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 14.011132799999999,
+      "text": "이처럼 동일한 데이터 행렬을 행을 기준으로 바라보느냐, 열을 기준으로 바라보느냐에 따라 서로 다른 기하학적 공간을 구성할 수 있습니다."
+    },
+    {
+      "scene": "13",
+      "start": 70,
+      "end": 79,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.7535156,
+      "text": "그리고 각각의 변수를 하나의 벡터로 표현하면, 해당 변수에 대해 수행하는 통계적 계산을 벡터에 대한 기하학적 연산으로 해석할 수 있게 됩니다."
+    },
+    {
+      "scene": "14",
+      "start": 79,
+      "end": 83,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 11.67753905,
+      "text": "가장 기본적인 통계적 연산인 평균을 구하는 것에서부터 시작해 보겠습니다."
+    }
+  ],
+  "sha256": {
+    "scene.py": "2391526f1f8b4197d9c8c0d6c6aee9e9865377a696e7dc7a798689369c1d2b11",
+    "build.py": "c3341b656a45b7e60ee4006ecfe8cfafaf1065e7f522bcc1283f7c2fac14a9fe",
+    "timing.json": "727a64ab5c2ff9541230213669fb982f003118b9d7e912447f77e7b395b7f2a4",
+    "captions.srt": "2b3ce8cefb3b2947d766fe3748dc32819ca237e2621bb4e4332586c4be27b109"
+  }
+}

@@ -1,0 +1,191 @@
+chapter: 8
+duration: 296
+scenes:
+  - id: "01"
+    start: 0
+    end: 5
+    class: Shot01
+  - id: "02"
+    start: 5
+    end: 12
+    class: Shot02
+  - id: "03"
+    start: 12
+    end: 20
+    class: Shot03
+  - id: "04"
+    start: 20
+    end: 27
+    class: Shot04
+  - id: "05"
+    start: 27
+    end: 33
+    class: Shot05
+  - id: "06"
+    start: 33
+    end: 37
+    class: Shot06
+  - id: "07"
+    start: 37
+    end: 43
+    class: Shot07
+  - id: "08"
+    start: 43
+    end: 48
+    class: Shot08
+  - id: "09"
+    start: 48
+    end: 53
+    class: Shot09
+  - id: "10"
+    start: 53
+    end: 60
+    class: Shot10
+  - id: "11"
+    start: 60
+    end: 69
+    class: Shot11
+  - id: "12"
+    start: 69
+    end: 77
+    class: Shot12
+  - id: "13"
+    start: 77
+    end: 80
+    class: Shot13
+  - id: "14"
+    start: 80
+    end: 83
+    class: Shot14
+  - id: "15"
+    start: 83
+    end: 91
+    class: Shot15
+  - id: "16"
+    start: 91
+    end: 95
+    class: Shot16
+  - id: "17"
+    start: 95
+    end: 101
+    class: Shot17
+  - id: "18"
+    start: 101
+    end: 107
+    class: Shot18
+  - id: "19"
+    start: 107
+    end: 116
+    class: Shot19
+  - id: "20"
+    start: 116
+    end: 119
+    class: Shot20
+  - id: "21"
+    start: 119
+    end: 123
+    class: Shot21
+  - id: "22"
+    start: 123
+    end: 129
+    class: Shot22
+  - id: "23"
+    start: 129
+    end: 140
+    class: Shot23
+  - id: "24"
+    start: 140
+    end: 142
+    class: Shot24
+  - id: "25"
+    start: 142
+    end: 150
+    class: Shot25
+  - id: "26"
+    start: 150
+    end: 157
+    class: Shot26
+  - id: "27"
+    start: 157
+    end: 166
+    class: Shot27
+  - id: "28"
+    start: 166
+    end: 170
+    class: Shot28
+  - id: "29"
+    start: 170
+    end: 177
+    class: Shot29
+  - id: "30"
+    start: 177
+    end: 183
+    class: Shot30
+  - id: "31"
+    start: 183
+    end: 186
+    class: Shot31
+  - id: "32"
+    start: 186
+    end: 192
+    class: Shot32
+  - id: "33"
+    start: 192
+    end: 201
+    class: Shot33
+  - id: "34"
+    start: 201
+    end: 207
+    class: Shot34
+  - id: "35"
+    start: 207
+    end: 213
+    class: Shot35
+  - id: "36"
+    start: 213
+    end: 220
+    class: Shot36
+  - id: "37"
+    start: 220
+    end: 223
+    class: Shot37
+  - id: "38"
+    start: 223
+    end: 230
+    class: Shot38
+  - id: "39"
+    start: 230
+    end: 237
+    class: Shot39
+  - id: "40"
+    start: 237
+    end: 246
+    class: Shot40
+  - id: "41"
+    start: 246
+    end: 252
+    class: Shot41
+  - id: "42"
+    start: 252
+    end: 261
+    class: Shot42
+  - id: "43"
+    start: 261
+    end: 269
+    class: Shot43
+  - id: "44"
+    start: 269
+    end: 279
+    class: Shot44
+  - id: "45"
+    start: 279
+    end: 282
+    class: Shot45
+  - id: "46"
+    start: 282
+    end: 288
+    class: Shot46
+  - id: "47"
+    start: 288
+    end: 296
+    class: Shot47

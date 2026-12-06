@@ -1,0 +1,74 @@
+title: 데이터와 벡터 공간
+duration_seconds: 83
+audio: null
+scenes:
+  - id: "01"
+    start: 0
+    duration_seconds: 4
+    source: scene.py
+    class: Shot01
+  - id: "02"
+    start: 4
+    duration_seconds: 4
+    source: scene.py
+    class: Shot02
+  - id: "03"
+    start: 8
+    duration_seconds: 8
+    source: scene.py
+    class: Shot03
+  - id: "04"
+    start: 16
+    duration_seconds: 6
+    source: scene.py
+    class: Shot04
+  - id: "05"
+    start: 22
+    duration_seconds: 7
+    source: scene.py
+    class: Shot05
+  - id: "06"
+    start: 29
+    duration_seconds: 4
+    source: scene.py
+    class: Shot06
+  - id: "07"
+    start: 33
+    duration_seconds: 7
+    source: scene.py
+    class: Shot07
+  - id: "08"
+    start: 40
+    duration_seconds: 4
+    source: scene.py
+    class: Shot08
+  - id: "09"
+    start: 44
+    duration_seconds: 5
+    source: scene.py
+    class: Shot09
+  - id: "10"
+    start: 49
+    duration_seconds: 8
+    source: scene.py
+    class: Shot10
+  - id: "11"
+    start: 57
+    duration_seconds: 5
+    source: scene.py
+    class: Shot11
+  - id: "12"
+    start: 62
+    duration_seconds: 8
+    source: scene.py
+    class: Shot12
+  - id: "13"
+    start: 70
+    duration_seconds: 9
+    source: scene.py
+    class: Shot13
+  - id: "14"
+    start: 79
+    duration_seconds: 4
+    source: scene.py
+    class: Shot14

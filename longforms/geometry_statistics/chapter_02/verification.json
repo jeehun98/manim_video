@@ -1,0 +1,208 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_02_long.mp4",
+  "duration": 109,
+  "frames": 3270,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "caption_coverage": [
+    0,
+    109
+  ],
+  "full_decode": true,
+  "mean_vector": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "deviation_vector": [
+    -1.0,
+    0.0,
+    1.0
+  ],
+  "distance_squared_minimum": 2,
+  "minimum_candidate": 2,
+  "orthogonality": 0.0,
+  "captions": [
+    {
+      "scene": "01",
+      "start": 0,
+      "end": 4,
+      "caption_bottom": -3.82265625,
+      "caption_top": -3.4773437499999997,
+      "caption_width": 10.820117150000002,
+      "text": "1, 2, 3이라는 세 개의 관측값으로 이루어진 벡터를 생각해 보겠습니다."
+    },
+    {
+      "scene": "02",
+      "start": 4,
+      "end": 9,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.2003906,
+      "text": "각각의 관측값을 모두 더한 뒤 관측값의 개수로 나누면, 2라는 평균값을 얻을 수 있습니다."
+    },
+    {
+      "scene": "03",
+      "start": 9,
+      "end": 15,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 12.013085950000002,
+      "text": "그리고 각각의 관측값을 평균값으로 대체하면, 모든 성분이 2인 새로운 벡터가 만들어집니다."
+    },
+    {
+      "scene": "04",
+      "start": 15,
+      "end": 19,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 11.516015600000001,
+      "text": "이 벡터는 원래의 데이터를 하나의 값으로 대표한 결과라고 볼 수 있습니다."
+    },
+    {
+      "scene": "05",
+      "start": 19,
+      "end": 23,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 9.66972655,
+      "text": "그런데 왜 여러 값 중에서 평균이라는 값을 사용하는 것일까요?"
+    },
+    {
+      "scene": "06",
+      "start": 23,
+      "end": 29,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 12.227343750000001,
+      "text": "이를 이해하기 위해 모든 성분이 동일한 값을 가지는 벡터들을 공간 위에 나타내 보겠습니다."
+    },
+    {
+      "scene": "07",
+      "start": 29,
+      "end": 35,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 10.56699215,
+      "text": "이러한 벡터들은 모든 성분이 1인 벡터의 실수배로 표현할 수 있으며, 따라서 원점을 지나는 하나의 직선을 이루게 됩니다."
+    },
+    {
+      "scene": "08",
+      "start": 35,
+      "end": 41,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 12.678710950000001,
+      "text": "이 직선 위의 각각의 벡터는 원래의 데이터를 하나의 값으로 대표할 수 있는 후보에 해당합니다."
+    },
+    {
+      "scene": "09",
+      "start": 41,
+      "end": 46,
+      "caption_bottom": -3.815039075,
+      "caption_top": -3.4849609249999998,
+      "caption_width": 11.766015600000001,
+      "text": "이제 직선 위에서 원래의 데이터 벡터와 가장 가까운 벡터를 찾아보겠습니다."
+    },
+    {
+      "scene": "10",
+      "start": 46,
+      "end": 51,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 13.1925781,
+      "text": "기하학적으로 이러한 벡터는 원래의 데이터 벡터를 직선 위에 정사영함으로써 구할 수 있습니다."
+    },
+    {
+      "scene": "11",
+      "start": 51,
+      "end": 59,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 11.752929650000002,
+      "text": "정사영 공식을 적용하면, 데이터 벡터와 모든 성분이 1인 벡터 사이의 내적을 해당 벡터의 길이의 제곱으로 나누게 됩니다."
+    },
+    {
+      "scene": "12",
+      "start": 59,
+      "end": 65,
+      "caption_bottom": -3.815820325,
+      "caption_top": -3.484179675,
+      "caption_width": 13.266015600000001,
+      "text": "이를 성분별로 전개하면 모든 관측값의 합을 관측값의 개수로 나누는 식이 등장합니다."
+    },
+    {
+      "scene": "13",
+      "start": 65,
+      "end": 68,
+      "caption_bottom": -3.8136718999999997,
+      "caption_top": -3.4863281,
+      "caption_width": 9.46386715,
+      "text": "바로 우리가 앞서 평균을 구하기 위해 사용했던 계산식입니다."
+    },
+    {
+      "scene": "14",
+      "start": 68,
+      "end": 77,
+      "caption_bottom": -4.0557617,
+      "caption_top": -3.2442382999999997,
+      "caption_width": 13.3816406,
+      "text": "즉, 평균값으로 이루어진 벡터는 모든 관측값을 동일한 값으로 표현하는 벡터들 중에서, 원래의 데이터 벡터와 가장 가까운 벡터에 해당합니다."
+    },
+    {
+      "scene": "15",
+      "start": 77,
+      "end": 82,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 11.8660156,
+      "text": "이제 원래의 데이터 벡터에서 정사영을 통해 얻은 평균 벡터를 빼 보겠습니다."
+    },
+    {
+      "scene": "16",
+      "start": 82,
+      "end": 87,
+      "caption_bottom": -3.815820325,
+      "caption_top": -3.484179675,
+      "caption_width": 12.5660156,
+      "text": "이렇게 만들어진 벡터의 각 성분은 해당 관측값에서 평균을 뺀 편차에 해당합니다."
+    },
+    {
+      "scene": "17",
+      "start": 87,
+      "end": 94,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 12.5769531,
+      "text": "그리고 정사영의 성질에 의해 편차 벡터는 평균 벡터가 놓인 직선과 수직을 이루게 됩니다."
+    },
+    {
+      "scene": "18",
+      "start": 94,
+      "end": 101,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.0990234,
+      "text": "결국 하나의 데이터 벡터를 평균에 해당하는 성분과 평균으로부터의 변동을 나타내는 성분으로 직교분해할 수 있습니다."
+    },
+    {
+      "scene": "19",
+      "start": 101,
+      "end": 109,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 10.61835935,
+      "text": "여기서 주목할 부분은 원래의 데이터가 어떠한 값을 가지고 있더라도, 평균을 제거한 벡터는 항상 동일한 방향과 직교한다는 사실입니다."
+    }
+  ],
+  "sha256": {
+    "scene.py": "1627bb5f46bcfdbb47e414125e3a81ac2805296774f15838c1d8cb019abcfaf7",
+    "build.py": "1a3939dced5b8f8ad4da47e96a7f012c48d27243be02dbc2f4810a911a96e4e6",
+    "timing.json": "44fe964c82a13d15c5089626bbb0d73a26c7f62ce84b0915041961cdff95f373",
+    "captions.srt": "03ff2c3fdf3499e73b9d616899bf86b7acf6104a1702344caeb5c7491063f12e"
+  }
+}

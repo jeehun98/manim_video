@@ -1,0 +1,99 @@
+title: 평균의 기하학적 의미
+duration_seconds: 109
+audio: null
+scenes:
+  - id: "01"
+    start: 0
+    duration_seconds: 4
+    source: scene.py
+    class: Shot01
+  - id: "02"
+    start: 4
+    duration_seconds: 5
+    source: scene.py
+    class: Shot02
+  - id: "03"
+    start: 9
+    duration_seconds: 6
+    source: scene.py
+    class: Shot03
+  - id: "04"
+    start: 15
+    duration_seconds: 4
+    source: scene.py
+    class: Shot04
+  - id: "05"
+    start: 19
+    duration_seconds: 4
+    source: scene.py
+    class: Shot05
+  - id: "06"
+    start: 23
+    duration_seconds: 6
+    source: scene.py
+    class: Shot06
+  - id: "07"
+    start: 29
+    duration_seconds: 6
+    source: scene.py
+    class: Shot07
+  - id: "08"
+    start: 35
+    duration_seconds: 6
+    source: scene.py
+    class: Shot08
+  - id: "09"
+    start: 41
+    duration_seconds: 5
+    source: scene.py
+    class: Shot09
+  - id: "10"
+    start: 46
+    duration_seconds: 5
+    source: scene.py
+    class: Shot10
+  - id: "11"
+    start: 51
+    duration_seconds: 8
+    source: scene.py
+    class: Shot11
+  - id: "12"
+    start: 59
+    duration_seconds: 6
+    source: scene.py
+    class: Shot12
+  - id: "13"
+    start: 65
+    duration_seconds: 3
+    source: scene.py
+    class: Shot13
+  - id: "14"
+    start: 68
+    duration_seconds: 9
+    source: scene.py
+    class: Shot14
+  - id: "15"
+    start: 77
+    duration_seconds: 5
+    source: scene.py
+    class: Shot15
+  - id: "16"
+    start: 82
+    duration_seconds: 5
+    source: scene.py
+    class: Shot16
+  - id: "17"
+    start: 87
+    duration_seconds: 7
+    source: scene.py
+    class: Shot17
+  - id: "18"
+    start: 94
+    duration_seconds: 7
+    source: scene.py
+    class: Shot18
+  - id: "19"
+    start: 101
+    duration_seconds: 8
+    source: scene.py
+    class: Shot19

@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=기하학으로 바라보는 통계학 | 평균·분산에서 회귀분석과 PCA까지
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1535
+title=기하학으로 바라보는 통계학
+[CHAPTER]
+TIMEBASE=1/30
+START=1535
+END=4042
+title=데이터와 벡터 공간
+[CHAPTER]
+TIMEBASE=1/30
+START=4042
+END=7320
+title=평균의 기하학적 의미
+[CHAPTER]
+TIMEBASE=1/30
+START=7320
+END=11617
+title=표본분산과 자유도
+[CHAPTER]
+TIMEBASE=1/30
+START=11617
+END=15095
+title=공분산과 벡터의 내적
+[CHAPTER]
+TIMEBASE=1/30
+START=15095
+END=18621
+title=상관계수와 벡터의 각도
+[CHAPTER]
+TIMEBASE=1/30
+START=18621
+END=23648
+title=선형회귀와 정사영
+[CHAPTER]
+TIMEBASE=1/30
+START=23648
+END=29556
+title=다중선형회귀와 결정계수
+[CHAPTER]
+TIMEBASE=1/30
+START=29556
+END=38461
+title=주성분 분석과 새로운 좌표계
+[CHAPTER]
+TIMEBASE=1/30
+START=38461
+END=41306
+title=통계학에서 발견하는 기하학적 구조

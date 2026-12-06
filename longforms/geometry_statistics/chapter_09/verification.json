@@ -1,0 +1,167 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\geometry_statistics_09_long.mp4",
+  "duration": 94,
+  "frames": 2820,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "caption_coverage": [
+    0,
+    94
+  ],
+  "full_decode": true,
+  "centering_rank": 2,
+  "centering_idempotent": true,
+  "centered_vector_correlation": 0.49999999999999994,
+  "regression_residual_orthogonal": true,
+  "pca_covariance": [
+    [
+      1.0833333333333328,
+      0.9166666666666664
+    ],
+    [
+      0.9166666666666664,
+      1.0833333333333328
+    ]
+  ],
+  "captions": [
+    {
+      "scene": "01",
+      "start": 0,
+      "end": 2,
+      "caption_bottom": -3.8134765749999997,
+      "caption_top": -3.486523425,
+      "caption_width": 5.5611328,
+      "text": "영상의 처음으로 돌아가 보겠습니다."
+    },
+    {
+      "scene": "02",
+      "start": 2,
+      "end": 10,
+      "caption_bottom": -4.05722655,
+      "caption_top": -3.2427734499999996,
+      "caption_width": 13.9753906,
+      "text": "우리는 각각의 관측값에서 평균을 제거하는 단순한 계산이 데이터가 존재할 수 있는 공간의 차원을 감소시키는 모습을 관찰했습니다."
+    },
+    {
+      "scene": "03",
+      "start": 10,
+      "end": 17,
+      "caption_bottom": -4.054394525,
+      "caption_top": -3.2456054749999996,
+      "caption_width": 13.3035156,
+      "text": "그리고 이러한 현상을 이해하기 위해 데이터를 벡터로 표현하고, 그 공간에서 나타나는 기하학적 구조들을 살펴보았습니다."
+    },
+    {
+      "scene": "04",
+      "start": 17,
+      "end": 30,
+      "caption_bottom": -4.239999999999999,
+      "caption_top": -3.0600000000000005,
+      "caption_width": 11.867947146225081,
+      "text": "부분공간의 차원을 통해 표본분산의 자유도를 이해할 수 있었고, 벡터의 길이와 내적, 그리고 각도를 통해 분산과 공분산, 상관계수를 하나의 기하학적 관계로 연결할 수 있었습니다."
+    },
+    {
+      "scene": "05",
+      "start": 30,
+      "end": 36,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 12.850000000000001,
+      "text": "하지만 이러한 기하학적 해석이 가지는 의미는 이미 존재하는 통계적 수치의 성질을 이해하는 데에만 있지 않습니다."
+    },
+    {
+      "scene": "06",
+      "start": 36,
+      "end": 43,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 14.240234350000001,
+      "text": "평균을 구할 때 사용했던 정사영을 다른 변수가 생성하는 공간으로 확장하면 회귀분석이라는 연구 방법이 등장합니다."
+    },
+    {
+      "scene": "07",
+      "start": 43,
+      "end": 51,
+      "caption_bottom": -4.057031225,
+      "caption_top": -3.2429687749999996,
+      "caption_width": 12.857812500000001,
+      "text": "그리고 정사영할 방향 자체를 최적화하는 문제로 확장하면, 데이터에 적합한 새로운 좌표계를 구성하는 주성분 분석으로 이어집니다."
+    },
+    {
+      "scene": "08",
+      "start": 51,
+      "end": 59,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.3035156,
+      "text": "즉, 데이터를 표현하는 관점에서 발견한 기하학적 구조를 이용하여, 데이터를 분석하는 새로운 방법까지 구성할 수 있는 것입니다."
+    },
+    {
+      "scene": "09",
+      "start": 59,
+      "end": 66,
+      "caption_bottom": -4.055273425,
+      "caption_top": -3.2447265749999996,
+      "caption_width": 13.90546875,
+      "text": "이러한 관점에서 선형대수학은 단순히 많은 양의 데이터를 행렬로 표현하고 계산하기 위한 도구가 아닙니다."
+    },
+    {
+      "scene": "10",
+      "start": 66,
+      "end": 76,
+      "caption_bottom": -4.24,
+      "caption_top": -3.06,
+      "caption_width": 12.36531651417312,
+      "text": "데이터가 존재하는 공간의 구조를 연구하고, 변수 사이의 관계를 측정하며, 어떠한 방식으로 데이터를 표현하고 분석할 것인지를 결정할 수 있게 해주는 수학적 언어이기도 합니다."
+    },
+    {
+      "scene": "11",
+      "start": 76,
+      "end": 81,
+      "caption_bottom": -3.8136718999999997,
+      "caption_top": -3.4863281,
+      "caption_width": 11.311132800000001,
+      "text": "영상의 처음에서 우리는 주어진 데이터를 하나의 공간 위에 표현했습니다."
+    },
+    {
+      "scene": "12",
+      "start": 81,
+      "end": 86,
+      "caption_bottom": -3.8161132749999997,
+      "caption_top": -3.483886725,
+      "caption_width": 12.134765600000001,
+      "text": "그리고 마지막에는 주어진 데이터에 적합한 공간을 직접 구성할 수 있었습니다."
+    },
+    {
+      "scene": "13",
+      "start": 86,
+      "end": 94,
+      "caption_bottom": -4.062207025,
+      "caption_top": -3.2377929749999996,
+      "caption_width": 12.921289100000003,
+      "text": "결국 데이터를 어떠한 공간 위에 표현하고, 그 공간에서 어떠한 구조를 발견하느냐에 따라, 데이터를 이해하는 새로운 방법이 만들어질 수 있는 것입니다."
+    }
+  ],
+  "sha256": {
+    "scene.py": "29a48706ab0f4ef5cdc1ebebab7fd67f2ae1d2136b9b86ed56715ee8c52d7b51",
+    "build.py": "9d7b39b4f11fc25cc0ab0b17c256dd028b84bdca84b0cc7aa990f667cf1fccce",
+    "timing.json": "2d2015b284e4ff026a3d451f97e5a65e8ab8b8a7f9404b64649571873ddc0583",
+    "captions.srt": "0d3ce43775cf089942fd0b61e84bda66a69a9a6ccb4ba0b930d8455e3591f4e8"
+  },
+  "body_text_formula_bounds": true,
+  "source_hashes_current": true,
+  "srt_sentences": 13,
+  "final_keyframes": [
+    8,
+    25,
+    40,
+    49,
+    72,
+    90
+  ],
+  "minimum_plane_label_gap": 0.1688
+}

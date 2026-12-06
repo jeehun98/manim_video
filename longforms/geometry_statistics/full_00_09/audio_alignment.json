@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "rate": 48000,
+  "checks": [
+    {
+      "chapter": 0,
+      "local_seconds": 1.0,
+      "final_seconds": 1.0,
+      "paired_correlation": 0.9999853976954891,
+      "final_correlation": 0.9999853976954891
+    },
+    {
+      "chapter": 0,
+      "local_seconds": 25.5,
+      "final_seconds": 25.5,
+      "paired_correlation": 0.9999680299722775,
+      "final_correlation": 0.9999680299722775
+    },
+    {
+      "chapter": 0,
+      "local_seconds": 47.0,
+      "final_seconds": 47.0,
+      "paired_correlation": 0.9999738999536958,
+      "final_correlation": 0.9999738999536958
+    },
+    {
+      "chapter": 1,
+      "local_seconds": 1.0,
+      "final_seconds": 52.166666666666664,
+      "paired_correlation": 0.9999911622173067,
+      "final_correlation": 0.999983662633682
+    },
+    {
+      "chapter": 1,
+      "local_seconds": 41.5,
+      "final_seconds": 92.66666666666666,
+      "paired_correlation": 0.999990593699799,
+      "final_correlation": 0.9999822893355955
+    },
+    {
+      "chapter": 1,
+      "local_seconds": 79.0,
+      "final_seconds": 130.16666666666666,
+      "paired_correlation": 0.9999843141227299,
+      "final_correlation": 0.9999730306940433
+    },
+    {
+      "chapter": 2,
+      "local_seconds": 1.0,
+      "final_seconds": 135.73333333333332,
+      "paired_correlation": 0.9999614625193437,
+      "final_correlation": 0.9999694561629913
+    },
+    {
+      "chapter": 2,
+      "local_seconds": 54.5,
+      "final_seconds": 189.23333333333332,
+      "paired_correlation": 0.9999619935525464,
+      "final_correlation": 0.999921126356163
+    },
+    {
+      "chapter": 2,
+      "local_seconds": 105.0,
+      "final_seconds": 239.73333333333332,
+      "paired_correlation": 0.9999880902141048,
+      "final_correlation": 0.9999853196064176
+    },
+    {
+      "chapter": 3,
+      "local_seconds": 1.0,
+      "final_seconds": 245.0,
+      "paired_correlation": 0.9999663660683353,
+      "final_correlation": 0.9999719999550815
+    },
+    {
+      "chapter": 3,
+      "local_seconds": 71.5,
+      "final_seconds": 315.5,
+      "paired_correlation": 0.9999766762522386,
+      "final_correlation": 0.9999728097616432
+    },
+    {
+      "chapter": 3,
+      "local_seconds": 139.0,
+      "final_seconds": 383.0,
+      "paired_correlation": 0.9999862062891562,
+      "final_correlation": 0.9999867917040607
+    },
+    {
+      "chapter": 4,
+      "local_seconds": 1.0,
+      "final_seconds": 388.23333333333335,
+      "paired_correlation": 0.999981059374918,
+      "final_correlation": 0.9999880638014629
+    },
+    {
+      "chapter": 4,
+      "local_seconds": 57.5,
+      "final_seconds": 444.73333333333335,
+      "paired_correlation": 0.9999812862081489,
+      "final_correlation": 0.9999398160513545
+    },
+    {
+      "chapter": 4,
+      "local_seconds": 111.0,
+      "final_seconds": 498.23333333333335,
+      "paired_correlation": 0.9999562402379628,
+      "final_correlation": 0.9999683333181136
+    },
+    {
+      "chapter": 5,
+      "local_seconds": 1.0,
+      "final_seconds": 504.1666666666667,
+      "paired_correlation": 0.9999792383822851,
+      "final_correlation": 0.9999705554600969
+    },
+    {
+      "chapter": 5,
+      "local_seconds": 58.5,
+      "final_seconds": 561.6666666666667,
+      "paired_correlation": 0.9999908687270628,
+      "final_correlation": 0.999991302851445
+    },
+    {
+      "chapter": 5,
+      "local_seconds": 113.0,
+      "final_seconds": 616.1666666666667,
+      "paired_correlation": 0.9999829489120806,
+      "final_correlation": 0.999972264656969
+    },
+    {
+      "chapter": 6,
+      "local_seconds": 1.0,
+      "final_seconds": 621.7,
+      "paired_correlation": 0.9999750061604232,
+      "final_correlation": 0.9999505821863667
+    },
+    {
+      "chapter": 6,
+      "local_seconds": 83.5,
+      "final_seconds": 704.2,
+      "paired_correlation": 0.9999814548885845,
+      "final_correlation": 0.9999849351987866
+    },
+    {
+      "chapter": 6,
+      "local_seconds": 163.0,
+      "final_seconds": 783.7,
+      "paired_correlation": 0.9999800423978588,
+      "final_correlation": 0.9999707770782457
+    },
+    {
+      "chapter": 7,
+      "local_seconds": 1.0,
+      "final_seconds": 789.2666666666667,
+      "paired_correlation": 0.9999587029383983,
+      "final_correlation": 0.9999763269585699
+    },
+    {
+      "chapter": 7,
+      "local_seconds": 98.0,
+      "final_seconds": 886.2666666666667,
+      "paired_correlation": 0.9999716698227643,
+      "final_correlation": 0.9999720463308136
+    },
+    {
+      "chapter": 7,
+      "local_seconds": 192.0,
+      "final_seconds": 980.2666666666667,
+      "paired_correlation": 0.999981989148387,
+      "final_correlation": 0.9999819548692866
+    },
+    {
+      "chapter": 8,
+      "local_seconds": 1.0,
+      "final_seconds": 986.2,
+      "paired_correlation": 0.9999235648871653,
+      "final_correlation": 0.9999778358854469
+    },
+    {
+      "chapter": 8,
+      "local_seconds": 148.0,
+      "final_seconds": 1133.2,
+      "paired_correlation": 0.9999823872926247,
+      "final_correlation": 0.9999811853322454
+    },
+    {
+      "chapter": 8,
+      "local_seconds": 292.0,
+      "final_seconds": 1277.2,
+      "paired_correlation": 0.9999757484503198,
+      "final_correlation": 0.999972113297717
+    },
+    {
+      "chapter": 9,
+      "local_seconds": 1.0,
+      "final_seconds": 1283.0333333333333,
+      "paired_correlation": 0.9999583218302096,
+      "final_correlation": 0.999961462635905
+    },
+    {
+      "chapter": 9,
+      "local_seconds": 47.0,
+      "final_seconds": 1329.0333333333333,
+      "paired_correlation": 0.9999824924830312,
+      "final_correlation": 0.9999596656331357
+    },
+    {
+      "chapter": 9,
+      "local_seconds": 90.0,
+      "final_seconds": 1372.0333333333333,
+      "paired_correlation": 0.9999231233807073,
+      "final_correlation": 0.9999539826803717
+    }
+  ],
+  "minimum_paired_correlation": 0.9999231233807073,
+  "minimum_final_correlation": 0.999921126356163
+}
