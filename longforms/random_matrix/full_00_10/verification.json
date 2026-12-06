@@ -1,0 +1,446 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_full_00_10_longform.mp4",
+  "chapters": [
+    {
+      "number": 0,
+      "title": "난수로 만든 행렬에서 발견하는 수학적 세계",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch00_51s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_0.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_00_voiced.mp4",
+      "source_hashes": {
+        "video": "feda94fcc3ccacd610b21df27db87dd7c26d732dffb6a6fa016383a399a908a2",
+        "audio": "1e5c83c2e33cca55d4e38706d6388287efb4aec9f2ee557bbbe236e94af5332d"
+      },
+      "source_video_duration": 51.0,
+      "source_video_frames": 1530,
+      "source_audio_duration": 51.750159,
+      "frames": 1553,
+      "duration": 51.766666666666666,
+      "hold_seconds": 0.7666666666666657,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_00.mp4",
+      "start_seconds": 0.0
+    },
+    {
+      "number": 1,
+      "title": "행렬을 확률적 대상으로 바라보기",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch01_54s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_1.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_01_voiced.mp4",
+      "source_hashes": {
+        "video": "7c4487539b2822b65b087c43a0552dc9ffa9a2b5399b2a907d818b4d8ae2e4a2",
+        "audio": "ffe84e40dee31cedf8037b932cf391de2153d54d3e8cf09b011dca5faa6d292a"
+      },
+      "source_video_duration": 54.0,
+      "source_video_frames": 1620,
+      "source_audio_duration": 54.600181,
+      "frames": 1639,
+      "duration": 54.63333333333333,
+      "hold_seconds": 0.6333333333333329,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_01.mp4",
+      "start_seconds": 51.766666666666666
+    },
+    {
+      "number": 2,
+      "title": "행렬의 구조와 고유값",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch02_71s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_2.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_02_voiced.mp4",
+      "source_hashes": {
+        "video": "1bc95cc93df62edf831e35356809c4e329fb6f972090bf56a810559822e047ed",
+        "audio": "4fb3e248bffd647f6be03b3b8308b28191bacf7f037bd3121297253ab1161bd0"
+      },
+      "source_video_duration": 71.0,
+      "source_video_frames": 2130,
+      "source_audio_duration": 71.100227,
+      "frames": 2134,
+      "duration": 71.13333333333334,
+      "hold_seconds": 0.13333333333333997,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_02.mp4",
+      "start_seconds": 106.4
+    },
+    {
+      "number": 3,
+      "title": "위그너 반원 법칙",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch03_87s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_3.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_03_voiced.mp4",
+      "source_hashes": {
+        "video": "b60930a4d1419b6f49d0700b9331224e633f37c24ba578ceecfaf3364ea5b9ab",
+        "audio": "8bed423d8d030228f001a4a7aa2c5c0540808cea9f862dac27bb5c1ea2467a46"
+      },
+      "source_video_duration": 87.0,
+      "source_video_frames": 2610,
+      "source_audio_duration": 87.450272,
+      "frames": 2624,
+      "duration": 87.46666666666667,
+      "hold_seconds": 0.46666666666666856,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_03.mp4",
+      "start_seconds": 177.53333333333333
+    },
+    {
+      "number": 4,
+      "title": "고유값 대신 대각합과 모멘트",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch04_91s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_4.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_04_voiced.mp4",
+      "source_hashes": {
+        "video": "29474e93e40b9e9737add82ac946a52e9dcc268f3633e32cd6f1ac5fe8cb1233",
+        "audio": "97a73682aa15410681c0eeb5488cdcbea5acbda853c022f2f328d901cee567fb"
+      },
+      "source_video_duration": 91.0,
+      "source_video_frames": 2730,
+      "source_audio_duration": 91.550295,
+      "frames": 2747,
+      "duration": 91.56666666666666,
+      "hold_seconds": 0.5666666666666629,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_04.mp4",
+      "start_seconds": 265.0
+    },
+    {
+      "number": 5,
+      "title": "무작위 값들은 어떻게 서로 상쇄되는가?",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch05_132s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_5.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_05_voiced.mp4",
+      "source_hashes": {
+        "video": "ce30ac661f270da093c967db44a6f92215cc8418c8ca5df2f312835901956e04",
+        "audio": "2e4152f996aec7ea8d0bf997e6cfa7bcabcf1d5bbed891b87296523402db3d6a"
+      },
+      "source_video_duration": 132.0,
+      "source_video_frames": 3960,
+      "source_audio_duration": 132.050363,
+      "frames": 3962,
+      "duration": 132.06666666666666,
+      "hold_seconds": 0.06666666666666288,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_05.mp4",
+      "start_seconds": 356.56666666666666
+    },
+    {
+      "number": 6,
+      "title": "난수의 종류를 바꾸어도 나타나는 보편성",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch06_80s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_6.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_06_voiced.mp4",
+      "source_hashes": {
+        "video": "4f46ac24fa5b2f1474ab66080859d668685cfe327e58137417c75377422fc656",
+        "audio": "abb5c5155aba02b44c3ca32cf5a807d46146fb56c541d1f7691949929d51a2d0"
+      },
+      "source_video_duration": 80.0,
+      "source_video_frames": 2400,
+      "source_audio_duration": 80.400272,
+      "frames": 2413,
+      "duration": 80.43333333333334,
+      "hold_seconds": 0.4333333333333371,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_06.mp4",
+      "start_seconds": 488.6333333333333
+    },
+    {
+      "number": 7,
+      "title": "난수 사이의 관계와 원형·타원 법칙",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch07_72s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_7.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_07_voiced.mp4",
+      "source_hashes": {
+        "video": "76fe415f58710860f7ae8a2e0db82b05e43ca593804468f6e010b721f97e6c71",
+        "audio": "f310df6feb5f251dc86298f1ed478be36a3f778b2cabccf3357d76202e52def7"
+      },
+      "source_video_duration": 72.0,
+      "source_video_frames": 2160,
+      "source_audio_duration": 72.15127,
+      "frames": 2165,
+      "duration": 72.16666666666667,
+      "hold_seconds": 0.1666666666666714,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_07.mp4",
+      "start_seconds": 569.0666666666667
+    },
+    {
+      "number": 8,
+      "title": "고유값들은 서로 독립적일까? — 고유값 반발",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch08_102s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_8.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_08_voiced.mp4",
+      "source_hashes": {
+        "video": "3d552093c295fc39ddbbc6eb619219733e93af696a1dca4c337af9b46895906f",
+        "audio": "15465eee175b277bafdeb0f9cc15ba1dee077bfbccc105eb747672e110ca6956"
+      },
+      "source_video_duration": 102.0,
+      "source_video_frames": 3060,
+      "source_audio_duration": 102.800363,
+      "frames": 3085,
+      "duration": 102.83333333333333,
+      "hold_seconds": 0.8333333333333286,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_08.mp4",
+      "start_seconds": 641.2333333333333
+    },
+    {
+      "number": 9,
+      "title": "무작위성 속에서 정보를 발견하는 조건",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch09_83s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_9.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_09_voiced.mp4",
+      "source_hashes": {
+        "video": "465370d6e6e66b28c95ad1d97f9f0659e144468bfecf2f46f8f93545289b2741",
+        "audio": "be836365c8a5908c8dd6eda77e91ee2652ef97aa78ed92caf34743f2753d3237"
+      },
+      "source_video_duration": 83.0,
+      "source_video_frames": 2490,
+      "source_audio_duration": 83.900249,
+      "frames": 2518,
+      "duration": 83.93333333333334,
+      "hold_seconds": 0.9333333333333371,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_09.mp4",
+      "start_seconds": 744.0666666666667
+    },
+    {
+      "number": 10,
+      "title": "무작위 행렬을 연구하는 이유",
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch10_130s_final.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\무작위행렬_10.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_10_voiced.mp4",
+      "source_hashes": {
+        "video": "682bbe6df4b75a98644d2df6b5c0454916a6a3cd87698fbd9ab71bc4f4e8b83c",
+        "audio": "7a5230bfbd128ecbd6c51afa6d64b6f313e122892d3acd1ab5a0318a2a8fb463"
+      },
+      "source_video_duration": 130.0,
+      "source_video_frames": 3900,
+      "source_audio_duration": 130.250385,
+      "frames": 3908,
+      "duration": 130.26666666666668,
+      "hold_seconds": 0.26666666666667993,
+      "join_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\random_matrix_full_00_10\\picture_10.mp4",
+      "start_seconds": 828.0
+    }
+  ],
+  "duration_seconds": 958.2666666666667,
+  "video_frames": 28748,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 0,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/30000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 28748000,
+    "duration": "958.266667",
+    "bit_rate": "1402736",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "28748",
+    "extradata_size": 58,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.101 h264_nvenc"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 1,
+    "channel_layout": "mono",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 45996800,
+    "duration": "958.266667",
+    "bit_rate": "199290",
+    "nb_frames": "44920",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "caption_cues": 133,
+  "full_decode": "passed",
+  "method": "Pair each numbered source without speed changes or voice cuts; hold last picture to preserve complete voice; join normalized voiced pictures and one-pass original soundtrack with exact 48k sample boundaries.",
+  "audio_alignment_check": [
+    {
+      "chapter": 0,
+      "source_offset": 0,
+      "final_offset": 0.0,
+      "correlation": 0.9999780892638627
+    },
+    {
+      "chapter": 1,
+      "source_offset": 0,
+      "final_offset": 51.766666666666666,
+      "correlation": 0.9999870707512911
+    },
+    {
+      "chapter": 2,
+      "source_offset": 0,
+      "final_offset": 106.4,
+      "correlation": 0.9999603913381946
+    },
+    {
+      "chapter": 3,
+      "source_offset": 0,
+      "final_offset": 177.53333333333333,
+      "correlation": 0.9999749263827081
+    },
+    {
+      "chapter": 4,
+      "source_offset": 0,
+      "final_offset": 265.0,
+      "correlation": 0.9999852153207626
+    },
+    {
+      "chapter": 5,
+      "source_offset": 0,
+      "final_offset": 356.56666666666666,
+      "correlation": 0.9999832318525956
+    },
+    {
+      "chapter": 6,
+      "source_offset": 0,
+      "final_offset": 488.6333333333333,
+      "correlation": 0.9999481226192652
+    },
+    {
+      "chapter": 7,
+      "source_offset": 0,
+      "final_offset": 569.0666666666667,
+      "correlation": 0.9999845497688724
+    },
+    {
+      "chapter": 8,
+      "source_offset": 0,
+      "final_offset": 641.2333333333333,
+      "correlation": 0.9999838910392925
+    },
+    {
+      "chapter": 9,
+      "source_offset": 0,
+      "final_offset": 744.0666666666667,
+      "correlation": 0.9999871967779534
+    },
+    {
+      "chapter": 10,
+      "source_offset": 0,
+      "final_offset": 828.0,
+      "correlation": 0.9999506307408922
+    }
+  ],
+  "chapter_picture_alignment": [
+    {
+      "chapter": 0,
+      "start_frame_mean_pixel_error": 0.016818576388888888
+    },
+    {
+      "chapter": 1,
+      "start_frame_mean_pixel_error": 0.017541956018518517
+    },
+    {
+      "chapter": 2,
+      "start_frame_mean_pixel_error": 0.015299479166666666
+    },
+    {
+      "chapter": 3,
+      "start_frame_mean_pixel_error": 0.004159432870370371
+    },
+    {
+      "chapter": 4,
+      "start_frame_mean_pixel_error": 0.042896412037037035
+    },
+    {
+      "chapter": 5,
+      "start_frame_mean_pixel_error": 0.04286024305555555
+    },
+    {
+      "chapter": 6,
+      "start_frame_mean_pixel_error": 0.014431423611111112
+    },
+    {
+      "chapter": 7,
+      "start_frame_mean_pixel_error": 0.040834780092592594
+    },
+    {
+      "chapter": 8,
+      "start_frame_mean_pixel_error": 0.03125
+    },
+    {
+      "chapter": 9,
+      "start_frame_mean_pixel_error": 0.029694733796296297
+    },
+    {
+      "chapter": 10,
+      "start_frame_mean_pixel_error": 0.026801215277777776
+    }
+  ]
+}

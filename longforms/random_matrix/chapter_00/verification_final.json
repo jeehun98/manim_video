@@ -1,0 +1,120 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch00_51s_final.mp4",
+  "duration": 51,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 1530,
+  "sentence_end_times": [
+    4,
+    14,
+    19,
+    28,
+    36,
+    44,
+    51
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "9e9f4ff95f5f69bb789a636b6b7de4f962f0eb805d4d054fdfb2b774ddbdb030",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -5.890429675,
+          "right": 5.890429675,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "7393f1a075fe8799c31120e6509a23c302715410becfe9f9df2ee4614b253238",
+      "frames": 300,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7131133260160833,
+          "top": -2.986886673983917
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "5acf33f778073da3d92852919f7f1aa38ee84ad162203583d457c96066d31c7b",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.4984787033797917,
+          "top": -3.2015212966202085
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "39d6c06f727eb8fcb0a5b574bed6bd56f9494d91666bd01fbd3defd0ca56f16f",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7029745677995036,
+          "top": -2.9970254322004966
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "d6f14beef8e33df69c531295b6e41b40bdce019292fa715eb4e3a37834c88c25",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7092025589559365,
+          "top": -2.9907974410440636
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "3bb58d81d101d98f9d7fd5dbc9ab19cb61001f75370a2eb5d2816626927fa867",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7039073760090715,
+          "top": -2.9960926239909287
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "e49254fc8fb14406795db6a9eb53fa21f7177d7075074c2391c6661040cc40e5",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "caption": true,
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7060016218207696,
+          "top": -2.9939983781792305
+        }
+      ]
+    }
+  ]
+}

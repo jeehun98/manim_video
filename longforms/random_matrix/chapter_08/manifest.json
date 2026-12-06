@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01",
+    "directory": "scenes/01",
+    "class_name": "Shot01",
+    "start": 0,
+    "duration_seconds": 4
+  },
+  {
+    "id": "02",
+    "directory": "scenes/02",
+    "class_name": "Shot02",
+    "start": 4,
+    "duration_seconds": 6
+  },
+  {
+    "id": "03",
+    "directory": "scenes/03",
+    "class_name": "Shot03",
+    "start": 10,
+    "duration_seconds": 7
+  },
+  {
+    "id": "04",
+    "directory": "scenes/04",
+    "class_name": "Shot04",
+    "start": 17,
+    "duration_seconds": 5
+  },
+  {
+    "id": "05",
+    "directory": "scenes/05",
+    "class_name": "Shot05",
+    "start": 22,
+    "duration_seconds": 7
+  },
+  {
+    "id": "06",
+    "directory": "scenes/06",
+    "class_name": "Shot06",
+    "start": 29,
+    "duration_seconds": 9
+  },
+  {
+    "id": "07",
+    "directory": "scenes/07",
+    "class_name": "Shot07",
+    "start": 38,
+    "duration_seconds": 7
+  },
+  {
+    "id": "08",
+    "directory": "scenes/08",
+    "class_name": "Shot08",
+    "start": 45,
+    "duration_seconds": 6
+  },
+  {
+    "id": "09",
+    "directory": "scenes/09",
+    "class_name": "Shot09",
+    "start": 51,
+    "duration_seconds": 4
+  },
+  {
+    "id": "10",
+    "directory": "scenes/10",
+    "class_name": "Shot10",
+    "start": 55,
+    "duration_seconds": 11
+  },
+  {
+    "id": "11",
+    "directory": "scenes/11",
+    "class_name": "Shot11",
+    "start": 66,
+    "duration_seconds": 6
+  },
+  {
+    "id": "12",
+    "directory": "scenes/12",
+    "class_name": "Shot12",
+    "start": 72,
+    "duration_seconds": 6
+  },
+  {
+    "id": "13",
+    "directory": "scenes/13",
+    "class_name": "Shot13",
+    "start": 78,
+    "duration_seconds": 8
+  },
+  {
+    "id": "14",
+    "directory": "scenes/14",
+    "class_name": "Shot14",
+    "start": 86,
+    "duration_seconds": 5
+  },
+  {
+    "id": "15",
+    "directory": "scenes/15",
+    "class_name": "Shot15",
+    "start": 91,
+    "duration_seconds": 6
+  },
+  {
+    "id": "16",
+    "directory": "scenes/16",
+    "class_name": "Shot16",
+    "start": 97,
+    "duration_seconds": 5
+  }
+]

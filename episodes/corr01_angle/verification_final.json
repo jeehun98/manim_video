@@ -1,0 +1,17 @@
+{
+  "duration": 163,
+  "frames": 4890,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "silent": true,
+  "caption_sentences": 28,
+  "subtitle_cards": 31,
+  "scene_count": 13,
+  "caption_bounds_passed": true,
+  "body_bounds_passed": true,
+  "data_sha256": "5eaa83918ab1c5b0e59ccb3457386e189c3a697b9874ec041fda8c8fbda69632",
+  "source_sha256": "d61a31dc57815e823a2ae3f8b05fa149e07660ff6b22b11fbe61daa61331c57c"
+}

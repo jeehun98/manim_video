@@ -1,0 +1,57 @@
+;FFMETADATA1
+title=무작위 행렬을 연구하는 이유｜반원 법칙에서 데이터 분석과 리만 제타함수까지
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1553
+title=난수로 만든 행렬에서 발견하는 수학적 세계
+[CHAPTER]
+TIMEBASE=1/30
+START=1553
+END=3192
+title=행렬을 확률적 대상으로 바라보기
+[CHAPTER]
+TIMEBASE=1/30
+START=3192
+END=5326
+title=행렬의 구조와 고유값
+[CHAPTER]
+TIMEBASE=1/30
+START=5326
+END=7950
+title=위그너 반원 법칙
+[CHAPTER]
+TIMEBASE=1/30
+START=7950
+END=10697
+title=고유값 대신 대각합과 모멘트
+[CHAPTER]
+TIMEBASE=1/30
+START=10697
+END=14659
+title=무작위 값들은 어떻게 서로 상쇄되는가?
+[CHAPTER]
+TIMEBASE=1/30
+START=14659
+END=17072
+title=난수의 종류를 바꾸어도 나타나는 보편성
+[CHAPTER]
+TIMEBASE=1/30
+START=17072
+END=19237
+title=난수 사이의 관계와 원형·타원 법칙
+[CHAPTER]
+TIMEBASE=1/30
+START=19237
+END=22322
+title=고유값들은 서로 독립적일까? — 고유값 반발
+[CHAPTER]
+TIMEBASE=1/30
+START=22322
+END=24840
+title=무작위성 속에서 정보를 발견하는 조건
+[CHAPTER]
+TIMEBASE=1/30
+START=24840
+END=28748
+title=무작위 행렬을 연구하는 이유

@@ -540,3 +540,30 @@ longforms/<ID>_<slug>/
 - [계산의 구조 Chapter 9 — 결국 우리는 무엇을 계산해야 하는가?](computation_structure/chapter_09/README.md): 확정 73초·10문장·10씬·1080p30·전체 자막·무음. `python longforms/computation_structure/chapter_09/build.py`.
 
 - [계산의 구조 0–9장 음성 통합 롱폼](computation_structure/full_00_09/README.md): 계산_0~9.mp3 번호별 결합, 22분37.9초·1080p30·10개 MP4 챕터·213개 통합 SRT·갱신된 유튜브 설명. `python longforms/computation_structure/full_00_09/build.py`.
+
+- [무작위 행렬 이론 · 0장 인트로](random_matrix/chapter_00/README.md): 사용자 확정 7문장·51초, 7개 독립 씬, 16:9 1080p30, 전체 자막 포함 무음. 실제 고유값 실험과 카메라 이동. 실행: python longforms/random_matrix/chapter_00/build.py.
+
+
+- [무작위 행렬 이론 · 1장](random_matrix/chapter_01/README.md): 사용자 확정 8문장·54초, 8개 독립 씬, 16:9 1080p30, 전체 자막 포함 무음. 독립 동전 시행·16개 행렬·선형변환. 실행: python longforms/random_matrix/chapter_01/build.py.
+
+
+- [무작위 행렬 이론 · 2장](random_matrix/chapter_02/README.md): 사용자 확정 10문장·71초, 10개 독립 씬, 16:9 1080p30, 전체 자막 포함 무음. 고유벡터·실수 대칭행렬·고유기저·실제 스펙트럼. 실행: python longforms/random_matrix/chapter_02/build.py.
+
+
+- [무작위 행렬 이론 · 3장](random_matrix/chapter_03/README.md): 사용자 확정 12문장·87초, 12개 독립 씬, 16:9 1080p30, 전체 자막 포함 무음. 실제 난수 행렬의 고유값·정규화·반원 분포. 실행: python longforms/random_matrix/chapter_03/build.py.
+
+
+- [무작위 행렬 이론 · 4장](random_matrix/chapter_04/README.md): 사용자 확정 13문장·91초, 13개 독립 씬, 16:9 1080p30, 전체 자막 포함 무음. 대각합·모멘트·대칭성과 정규화의 기댓값 계산. 실행: python longforms/random_matrix/chapter_04/build.py.
+
+
+- 무작위 행렬 5장: [무작위 값들은 어떻게 서로 상쇄되는가?](random_matrix/chapter_05/README.md) — 132초, 16씬. `python longforms/random_matrix/chapter_05/build.py`
+
+- 무작위 행렬 6장: [난수의 종류를 바꾸어도 반원이 나타날까? — 보편성](random_matrix/chapter_06/README.md) — 80초, 12씬. `python longforms/random_matrix/chapter_06/build.py`
+
+- 무작위 행렬 7장: [난수 사이의 관계를 바꾸면 어떻게 될까? — 원형 법칙과 타원 법칙](random_matrix/chapter_07/README.md) — 72초, 11씬. `python longforms/random_matrix/chapter_07/build.py`
+
+- 무작위 행렬 8장: [고유값들도 서로 독립적인 난수일까? — 고유값 반발](random_matrix/chapter_08/README.md) — 102초, 16씬. `python longforms/random_matrix/chapter_08/build.py`
+
+- 무작위 행렬 9장: [무작위 행렬에 규칙적인 정보를 삽입하면 어떻게 될까?](random_matrix/chapter_09/README.md) — 83초, 11씬. `python longforms/random_matrix/chapter_09/build.py`
+
+- 무작위 행렬 10장: [무작위 행렬을 연구하는 이유](random_matrix/chapter_10/README.md) — 130초, 17씬. `python longforms/random_matrix/chapter_10/build.py`

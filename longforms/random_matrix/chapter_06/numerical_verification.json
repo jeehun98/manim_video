@@ -1,0 +1,111 @@
+{
+  "seed": 42,
+  "matrix_sizes": [
+    100,
+    500,
+    1000
+  ],
+  "matrix_samples_per_setting": 1,
+  "clt_trials": 20000,
+  "clt_summands": [
+    1,
+    5,
+    30
+  ],
+  "population_mean": [
+    0,
+    0,
+    0
+  ],
+  "population_variance": [
+    1,
+    1,
+    1
+  ],
+  "fourth_moment": [
+    3,
+    1.8,
+    1
+  ],
+  "sixth_moment": [
+    15,
+    3.857142857142857,
+    1
+  ],
+  "matrix_checks": [
+    {
+      "kind": "normal",
+      "n": 100,
+      "mean_eigenvalue": -0.007713041877247608,
+      "m2": 1.0059630478487585,
+      "m4": 2.024707184877704,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "uniform",
+      "n": 100,
+      "mean_eigenvalue": -0.004543942666807483,
+      "m2": 0.985002948343703,
+      "m4": 1.9270905197467827,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "rademacher",
+      "n": 100,
+      "mean_eigenvalue": 0.012000000000000077,
+      "m2": 1.0000000000000004,
+      "m4": 1.9685440000000014,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "normal",
+      "n": 500,
+      "mean_eigenvalue": 0.0013123883229877152,
+      "m2": 1.0090524910810184,
+      "m4": 2.0347556739341575,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "uniform",
+      "n": 500,
+      "mean_eigenvalue": 0.006699760917724518,
+      "m2": 1.0001956700387893,
+      "m4": 1.9954224813931838,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "rademacher",
+      "n": 500,
+      "mean_eigenvalue": -0.0016099689437997994,
+      "m2": 1.0000000000000002,
+      "m4": 1.982974399999999,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "normal",
+      "n": 1000,
+      "mean_eigenvalue": 0.0011235140376986124,
+      "m2": 0.9980535346880957,
+      "m4": 1.9903154951210789,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "uniform",
+      "n": 1000,
+      "mean_eigenvalue": 3.964494685584441e-05,
+      "m2": 1.0015190916328445,
+      "m4": 2.008549273050331,
+      "histogram_area": 1.0
+    },
+    {
+      "kind": "rademacher",
+      "n": 1000,
+      "mean_eigenvalue": -0.0006324555320336458,
+      "m2": 0.9999999999999996,
+      "m4": 2.002055359999998,
+      "histogram_area": 1.0
+    }
+  ],
+  "population_standardization_not_sample_centering": true,
+  "source": "https://terrytao.wordpress.com/2010/02/02/254a-notes-4-the-semi-circular-law/"
+}

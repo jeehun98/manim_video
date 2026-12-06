@@ -1,0 +1,47 @@
+{
+  "rank": 2,
+  "projection_idempotence": 1.1102230246251565e-16,
+  "zero_sum_error": 2.1094237467877974e-15,
+  "orthogonality_error": 4.6629367034256575e-15,
+  "distributions": [
+    {
+      "distribution": "normal",
+      "total": 3.0097589549713972,
+      "remaining": 2.001661163277325,
+      "removed": 1.0080977916940723,
+      "expected": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "total": 2.995249540451703,
+      "remaining": 1.9948954503932899,
+      "removed": 1.0003540900584138,
+      "expected": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "distribution": "binary",
+      "total": 3.0,
+      "remaining": 1.9948533333333334,
+      "removed": 1.0051466666666666,
+      "expected": [
+        3,
+        2,
+        1
+      ]
+    }
+  ],
+  "ranks_verified": [
+    1,
+    2,
+    4,
+    9
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch09_83s_final.mp4",
+  "duration": 83,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 2490,
+  "sentence_end_times": [
+    5,
+    12,
+    19,
+    28,
+    33,
+    42,
+    50,
+    58,
+    67,
+    75,
+    83
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "fd2baf6e2c32e8644015aaca05690a5db98eedf0ce2338a362403e2e5910d992",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.509794696881073,
+          "top": -3.190205303118927
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "d766da85238fdd3d4b8415cae7a5c7307d2a0781c7fa9280c80be166704aefaf",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7033907206990975,
+          "top": -2.9966092793009027
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "ef7e627fa017748feec84c7e5617efa8f774e1c276bd40e2c3a51cf36987f779",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7086542622368914,
+          "top": -2.9913457377631087
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "41b160e738a1012f81cf642cf7d942a91a3e0b3270d114466ef5a53229091924",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7021860479074444,
+          "top": -2.9978139520925557
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "56cbacbfa70cb4b9a7ea0e8cf0d0dedf55c1f6c1b1443e22f9638dfd9b7110e4",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5055080708888955,
+          "top": -3.1944919291111047
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "45c4f24721ed79d3480f2ebc67c15c578a333ec05870b15f0b1ad33e21b0174d",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.707220031208054,
+          "top": -2.9927799687919463
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "deec0d0a8ccbac7557d85e6801d6cb67a5e6c6b92e3fbb9c10fe474b0c312483",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6945115213270348,
+          "top": -3.0054884786729654
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "da62a37e43eadc81099a59b131d831bf40634d369104db05a90d7b7aa6ca669a",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.697747223148665,
+          "top": -3.002252776851335
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "8ebb1a011f7bdeceda41daab5ccc75bf60d4538e5e6a59e3994eb16757a17292",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7102487745617316,
+          "top": -2.989751225438268
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "85fa36a59958cfe2dda111fcf6319b35413ab82d6f833388e9a49ca26ae2cee8",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.699785166166039,
+          "top": -3.000214833833961
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "26a65e1a19bbd10dda866a5932c0e06982e09aa4430bf8ec10f00542c1e4cd17",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7054485965142465,
+          "top": -2.9945514034857537
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "shots": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "longest_captions": "checked",
+    "spectrum_eigenvector_coherence": "same W and theta for all panels",
+    "finite_n_vs_asymptotic": "explicitly distinguished",
+    "direction_view": "high-dimensional angle preserving diagram; squared inner product and sign checked",
+    "color_scale": "common standard deviation unit 1/sqrt(n), applied to total matrix"
+  }
+}

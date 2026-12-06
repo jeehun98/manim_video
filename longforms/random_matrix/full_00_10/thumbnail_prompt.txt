@@ -1,0 +1,12 @@
+Use case: scientific-educational.
+Create a polished 16:9 landscape YouTube thumbnail for a Korean longform mathematics film about random matrix theory. Target 1920x1080 composition.
+Art direction: sophisticated contemporary mathematics book cover / scientific journal, understated, precise, spacious. Deep navy-charcoal matte background, ivory typography, muted steel blue, restrained antique gold. No neon, glow, 3D lettering, cartoon, oversized question mark, person, logo or watermark.
+Main visual in lower two thirds: at left a crisp square symmetric random-matrix heatmap of small muted blue and ochre cells, subtly bracketed; it visually flows through a few delicate lines into a large mathematically correct Wigner semicircle eigenvalue density at right. Semicircle has a horizontal baseline from -2 to 2 and a smooth upper semicircular arch, finely outlined in steel blue, filled faintly, with delicate histogram-like vertical bars below its arch. One restrained gold eigenvalue dot outside right edge suggests structure beyond noise. Intentional clean composition, ample space, readable at phone thumbnail size.
+Top-left exact Korean headline on two lines, moderate weight elegant Korean sans-serif, large enough to read but not oversized:
+"무작위성 속의"
+"수학적 구조"
+Small secondary line directly below headline: "무작위 행렬 이론"
+Small carefully typeset mathematical formula near bottom left: "ρ(x) = √(4 − x²) / 2π" with condition "−2 ≤ x ≤ 2", accurate LaTeX-like mathematical typography.
+Keep ALL text and visual elements inside generous 7 percent margins, avoid bottom-right duration-badge area. No extra labels or invented text. Editorial hierarchy and exceptional Korean glyph accuracy.
+
+Generation: built-in image_gen. Selected image copied into this directory as thumbnail.png; PNG verified, 1672 x 941 pixels.

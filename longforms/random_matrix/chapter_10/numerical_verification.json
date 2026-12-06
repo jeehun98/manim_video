@@ -1,0 +1,60 @@
+{
+  "seed": 20261210,
+  "synthetic_data": true,
+  "pca_variance": [
+    0.3416459408900019,
+    1.7802219513987065
+  ],
+  "independent_2d_cov_eigenvalues": [
+    0.8619559232871142,
+    1.5123582260781818
+  ],
+  "covariance": {
+    "p": 300,
+    "m": 601,
+    "centered": true,
+    "denominator": 600,
+    "gamma": 0.5,
+    "population_noise": "I",
+    "mp_support": [
+      0.08578643762690492,
+      2.914213562373095
+    ],
+    "sample_extremes": [
+      0.09150859219687475,
+      2.8499105761598154
+    ],
+    "structured_population_variance": 5,
+    "structured_sample_max": 5.7561765119953865
+  },
+  "gue": {
+    "n": 300,
+    "trials": 100,
+    "complex_hermitian": true,
+    "spacing_count": 25591,
+    "spacing_mean": 0.9988695396884069
+  },
+  "zeta": {
+    "indices": [
+      1001,
+      6001
+    ],
+    "count": 5001,
+    "spacing_count": 5000,
+    "zero_computation": "mpmath.fp.zetazero, root residual check, mp fallback; 12 roots rechecked at 25 digits",
+    "max_zeta_residual": 1.1473336239704982e-10,
+    "spacing_mean": 1.0000455303248692,
+    "unfolding": "(gamma_next-gamma)*log(mid/(2*pi))/(2*pi)",
+    "sha256": "3b6fa60e81135821e2964f5c4ac94fd7a752ed311bc8aec75293452732796e98"
+  },
+  "statuses": {
+    "mp": "theorem under stated iid covariance assumptions",
+    "wigner_nuclear": "statistical model, not detailed nuclear energy prediction",
+    "zeta_gue": "numerical evidence and conjectures; full spacing correspondence not proved"
+  },
+  "sources": [
+    "https://www.math.univ-toulouse.fr/~fchapon/files/RMT.pdf",
+    "https://www.cpt.univ-mrs.fr/~verga/pdfs/Wigner-1967ve.pdf",
+    "https://web.williams.edu/Mathematics/sjmiller/public_html/ntprob19/handouts/computational/Odlyzko_DistrSpacingsZerosZeta.pdf"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "seed": 42,
+  "n_elliptic": 1000,
+  "circular": [
+    {
+      "n": 10,
+      "real_count": 0,
+      "max_radius": 0.8839218495098621,
+      "mean_radius_squared": 0.3442075389098592
+    },
+    {
+      "n": 100,
+      "real_count": 8,
+      "max_radius": 1.0461971495531586,
+      "mean_radius_squared": 0.5189424786364712
+    },
+    {
+      "n": 1000,
+      "real_count": 28,
+      "max_radius": 1.030253986321073,
+      "mean_radius_squared": 0.5000689286022911
+    }
+  ],
+  "elliptic": [
+    {
+      "rho": 1,
+      "theoretical_semiaxes": [
+        2,
+        0
+      ],
+      "sample_pair_correlation": 1.0,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": -0.0005649245211240292,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9976627084713579,
+      "max_real": 2.0001467948152896,
+      "max_imag": 0.0,
+      "real_count": 1000
+    },
+    {
+      "rho": 0.9,
+      "theoretical_semiaxes": [
+        1.9,
+        0.09999999999999998
+      ],
+      "sample_pair_correlation": 0.8996945205005515,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": 0.00011959817318060968,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9965246114996426,
+      "max_real": 1.9034087639291397,
+      "max_imag": 0.10647242073321422,
+      "real_count": 110
+    },
+    {
+      "rho": 0.75,
+      "theoretical_semiaxes": [
+        1.75,
+        0.25
+      ],
+      "sample_pair_correlation": 0.749168474240148,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": 0.0005293063564501649,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9965684931166828,
+      "max_real": 1.7421473120704016,
+      "max_imag": 0.26169555191086785,
+      "real_count": 76
+    },
+    {
+      "rho": 0.5,
+      "theoretical_semiaxes": [
+        1.5,
+        0.5
+      ],
+      "sample_pair_correlation": 0.4984509930619428,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": 0.0009653073049365046,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9973513989811307,
+      "max_real": 1.4840110033750928,
+      "max_imag": 0.5090272900565764,
+      "real_count": 42
+    },
+    {
+      "rho": 0.25,
+      "theoretical_semiaxes": [
+        1.25,
+        0.75
+      ],
+      "sample_pair_correlation": 0.24809016745953802,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": 0.0012538176540740254,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9983950223591838,
+      "max_real": 1.2479019256824544,
+      "max_imag": 0.7620431021741355,
+      "real_count": 34
+    },
+    {
+      "rho": 0,
+      "theoretical_semiaxes": [
+        1,
+        1
+      ],
+      "sample_pair_correlation": -0.0018768006506134352,
+      "upper_mean": -0.0005649245211240292,
+      "lower_mean": 0.0014408001890543849,
+      "upper_variance": 0.9976627084713579,
+      "lower_variance": 0.9994116008483432,
+      "max_real": 1.0110086278053267,
+      "max_imag": 1.01091548047944,
+      "real_count": 22
+    }
+  ],
+  "model": "aij=Xij, aji=rho*Xij+sqrt(1-rho^2)*Zij for i<j; aii=Xii; X,Z iid N(0,1)",
+  "population_marginal": "N(0,1) for every rho",
+  "population_pair_correlation": "rho",
+  "ellipse_density": "1/[pi*(1-rho^2)] for 0<=rho<1; rho=1 semicircle on real axis",
+  "points_are_actual_eigenvalues": true,
+  "no_eigenvalue_trajectory_claim": true,
+  "sources": [
+    "https://arxiv.org/abs/1208.5883",
+    "https://terrytao.wordpress.com/2010/03/14/254a-notes-8-the-circular-law/"
+  ]
+}

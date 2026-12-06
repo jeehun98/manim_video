@@ -1,0 +1,269 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch10_130s_final.mp4",
+  "duration": 130,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 3900,
+  "sentence_end_times": [
+    4,
+    17,
+    26,
+    31,
+    38,
+    48,
+    51,
+    62,
+    69,
+    75,
+    82,
+    88,
+    100,
+    105,
+    111,
+    119,
+    130
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "1179f4474f19bf0c2af07ec3cbadf4abed1edc54818bdbec6a6da73cf17d4d01",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5106813585692995,
+          "top": -3.1893186414307007
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "6a634d8d0d4025116d55c1aed135c13e0b56936de05bf66f6ad276ef72630543",
+      "frames": 390,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6701116093101045,
+          "top": -3.0298883906898957
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "693234aaf613c7d217827472fd7a56541ae379bc1b5d33e27d15f23939628101",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6944817947032385,
+          "top": -3.0055182052967617
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "c7499e8180139a63e987219cff9ac6327744509893e8f36e88accee0a337ae83",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.489221876420878,
+          "top": -3.210778123579122
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "67b686cd640a7564b00bb71d71be3b1e1f0b51b340f37b0e721400e0133f2753",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6996753944679135,
+          "top": -3.0003246055320867
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "2d70bab3fa2f8705867b93318e47c05cc9b1f96e0f936e14c8eded5bb62b0d48",
+      "frames": 300,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7055788039872986,
+          "top": -2.9944211960127016
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "3f55ae50fcd19b2d77da55047ab12d257a6c4f1c165fe0d77c133670dca600f1",
+      "frames": 90,
+      "caption_bounds": [
+        {
+          "left": -4.686425775,
+          "right": 4.686425775,
+          "bottom": -3.515820325,
+          "top": -3.184179675
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "2467ba76a9c434b33fc722983cc8fb21b006cb37c7c1fb8c2c8d70090521ea65",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7017283666151712,
+          "top": -2.998271633384829
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "030703f5e8ecb067efffdc28e2d4d37915b6219a517a504110b0888ade54f8ee",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6949361726526107,
+          "top": -3.0050638273473895
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "02899c3010d24a1dbf184c533203daa283a08d885a4a20a3ed80ef41ae3e4213",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7130144779596215,
+          "top": -2.9869855220403787
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "bd6a22f513969bf6223bcf89fde0b30139b4cbb1c8efedcbe1b7c5f1a2a926e9",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.697161871466212,
+          "top": -3.002838128533788
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sha256": "5dfd5d1053536a2cd65c4ec481f89617a60179bf5c30a4954fcec007b27c1bb1",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.105566400000001,
+          "right": 6.105566400000001,
+          "bottom": -3.514355475,
+          "top": -3.1856445250000003
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "sha256": "53841b230ad45c9694f18512e810f0d3d879e07e960b053eb4a6a4f2dc9a9eb5",
+      "frames": 360,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6727829665474996,
+          "top": -3.0272170334525006
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "sha256": "f45625e53ee46bec768fe768771ec8a25292d7ab6ced87ed610bc3851e96eb88",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.496365951641431,
+          "top": -3.2036340483585692
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "sha256": "11757e568589e7676fa70368532ead53cb6d33efb501c21922175206763efb34",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.481948251761392,
+          "top": -3.218051748238608
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "sha256": "2f81f0afab28ca62fd8e0b94efa1834955f5a6fc9dbf28e714dd0e2e4436bfb2",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.69806741028189,
+          "top": -3.0019325897181104
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "sha256": "440226b27b4772a33723a5f0446a7b6d38bb7c3f49e020b4aeefce1ac3c2a919",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.691305304597421,
+          "top": -3.0086946954025793
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "status": "passed",
+    "reviewed_scenes": [
+      2,
+      5,
+      6,
+      8,
+      12,
+      13,
+      14,
+      16,
+      17
+    ],
+    "notes": "PCA equation/footer spacing corrected; caption bounds, numerical plots, deterministic zero labels and conjectural status reviewed."
+  }
+}

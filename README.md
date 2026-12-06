@@ -2575,3 +2575,31 @@ python scripts/render.py riemann01
 - 미리보기: `python scripts/render.py freivalds01 --preview`
 - 씬별 렌더: `python episodes/freivalds01_random_verification/build.py --scene 04 --preview`
 - 결과: `exports/freivalds01_short.mp4`, 1080×1920, 30fps, 164초. 음원 미제공으로 무음.
+
+
+## 위그너 반원 법칙 쇼츠
+
+- `episodes/wigner01_semicircle/`: 사용자 확정 26문장·174초, 13씬, 9:16 1080p30, 무음·전체 자막. 실제 무작위 대칭행렬의 고유값 사용.
+- 대표 씬: `python episodes/wigner01_semicircle/build.py --preview --scene 04`
+- 최종: `python scripts/render.py wigner01` → `exports/wigner01_short.mp4`
+
+
+## PCA와 공분산의 오차 쇼츠
+
+- `episodes/pca01_covariance_noise/`: 사용자 확정 24문장·175초, 15개 독립 씬, 9:16 1080p30, 무음·전체 자막. 실제 Gaussian 표본과 고유값으로 MP 법칙을 비교.
+- 대표 씬: `python episodes/pca01_covariance_noise/build.py --preview --scene 04`
+- 최종: `python scripts/render.py pca01` → `exports/pca01_short.mp4`
+
+
+## 표본분산과 사라진 한 차원 쇼츠
+
+- `episodes/variance01_lost_dimension/`: 사용자 확정 30문장·177초·13씬. 9:16 1080p30, 무음·전체 자막. 실제 3D 표본의 중심화·직교사영·피타고라스 분해.
+- 대표 씬: `python episodes/variance01_lost_dimension/build.py --preview --scene 06`
+- 최종: `python scripts/render.py variance01` → `exports/variance01_short.mp4`
+
+
+## 상관계수와 각도 쇼츠
+
+- `episodes/corr01_angle/`: 사용자 확정 28문장·163초·13씬. 9:16 1080p30, 무음·전체 자막. 실제 동일 데이터로 산점도·중심 벡터·코사인 동기화, 제곱함수의 무상관 예시.
+- 대표 씬: `python episodes/corr01_angle/build.py --preview --scene 09`
+- 최종: `python scripts/render.py corr01` → `exports/corr01_short.mp4`

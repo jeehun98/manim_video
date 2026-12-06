@@ -1,0 +1,261 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch08_102s_final.mp4",
+  "duration": 102,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 3060,
+  "sentence_end_times": [
+    4,
+    10,
+    17,
+    22,
+    29,
+    38,
+    45,
+    51,
+    55,
+    66,
+    72,
+    78,
+    86,
+    91,
+    97,
+    102
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "749d8872baebdf4a9f146e5b1e363eb0844bd67dbd6e186fe7b0e1bf717eaf23",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -5.8328125,
+          "right": 5.8328125,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "dcb12050b2819212ad478d6cdf5be6947a3abe4de08250463d7a5ec260d654db",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5010990725807676,
+          "top": -3.1989009274192326
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "ac693b19668b1192be78ac852f42e9fb6294e47c628a0dc6336eb5d26256e786",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7106744350463865,
+          "top": -2.9893255649536137
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "d0c1785a5c79e9d3776f311c50c08e1b6f9d02716f9c4033b432ec090f1baa5c",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.499747968863349,
+          "top": -3.2002520311366514
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "6431fded5f243db1ae5f03d19b4934e7895541e96a4cfa25b11c82c11e669bea",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.699701422885192,
+          "top": -3.0002985771148083
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "cb9e4f4a0786d48efd1fe9349d72b87f10e325273db5c4e5726f1d8c5bab4c06",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7015018432381157,
+          "top": -2.9984981567618845
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "ba58e386e4e47ee04fcd7f9de0cabdf2d14c40400b0d9b8c602c75ec404d8f84",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7025076079139594,
+          "top": -2.997492392086041
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "079559b25b9d1a8ca36134aab242141b2a27219db2157e2f9fe5c5f684a8b353",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.496068103068783,
+          "top": -3.203931896931217
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "e02c6d035571e62ab739da9fcaf072da3a105953bc388b2716b8d02738ac866e",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -5.1156250000000005,
+          "right": 5.1156250000000005,
+          "bottom": -3.5150390750000002,
+          "top": -3.184960925
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "05b155e6bedd5d2f9c9347a4d23a877e5c62b8cf7a4e75aea115eff00950eb51",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7238581032628995,
+          "top": -2.9761418967371007
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "9b560611b35b475f23e143e0af46b8cd3e51e5a17a60edda74e0c4ab33ec7fc7",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7079825057478355,
+          "top": -2.9920174942521642
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sha256": "c185cb2a0403b0dd19fde8d3b88188c0256c05ea0f6c1c7cc97a58bebf0ccc1b",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7088178066938715,
+          "top": -2.9911821933061287
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "sha256": "aff77d6c6a0389b1e703e6333ddcd90d432f16b6d455f9adaa30cd08ac4683c8",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.707254742643265,
+          "top": -2.9927452573567352
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "sha256": "963afa175b045cefc3d7ad365dfaf2491a5d6f5051f8cfb2708ab12e16967bb6",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -5.488378900000001,
+          "right": 5.488378900000001,
+          "bottom": -3.514355475,
+          "top": -3.1856445250000003
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "sha256": "3d1b4d3480104502177b366bc3d1d592eccd665356948867a4eb542ff46616af",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.4928050383365434,
+          "top": -3.2071949616634567
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "sha256": "2c943b9ed3d8a2bc49932ba43baa39f2e012dadba0bd35746df2617956955541",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.488336568086293,
+          "top": -3.211663431913707
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "shots": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16
+    ],
+    "longest_captions": "checked",
+    "spacing_data": "actual 150 trials; common bulk window; no forced equally spaced points",
+    "comparison_curves": "exponential limit / Wigner surmise approximation labeled",
+    "two_by_two": "exact gap formula checked on 1000 matrices; small-gap labels separated",
+    "geometry": "smooth positive density assumption stated; length vs area asymptotics"
+  }
+}

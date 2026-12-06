@@ -1,0 +1,50 @@
+{
+  "trace_identities": [
+    {
+      "k": 1,
+      "trace": 4.0,
+      "spectral_sum": 4,
+      "moment": 2.0
+    },
+    {
+      "k": 2,
+      "trace": 10.0,
+      "spectral_sum": 10,
+      "moment": 5.0
+    },
+    {
+      "k": 3,
+      "trace": 28.0,
+      "spectral_sum": 28,
+      "moment": 14.0
+    },
+    {
+      "k": 4,
+      "trace": 82.0,
+      "spectral_sum": 82,
+      "moment": 41.0
+    }
+  ],
+  "symmetric_square_identity": true,
+  "monte_carlo_trials": 200,
+  "monte_carlo": [
+    [
+      10,
+      10.087226317288323,
+      1.0087226317288323
+    ],
+    [
+      50,
+      50.07652423896889,
+      1.0015304847793778
+    ],
+    [
+      100,
+      100.07285789969603,
+      1.0007285789969602
+    ]
+  ],
+  "theoretical_E_m2_raw": "n",
+  "theoretical_E_m2_normalized": 1,
+  "off_diagonal_entries_counted_twice": true
+}

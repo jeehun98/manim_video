@@ -1,0 +1,84 @@
+{
+  "seed_products": 42,
+  "product_trials": 10000,
+  "final_mean_xy": -0.012800526160278434,
+  "final_mean_x2": 1.0127161079061888,
+  "seed_matrices": 2026,
+  "matrix_trials": 100,
+  "matrix_stats": [
+    {
+      "n": 10,
+      "mean": 2.032763887706957,
+      "sd": 0.8202379308506598,
+      "variance": 0.6727902632061716
+    },
+    {
+      "n": 30,
+      "mean": 1.9902302124209097,
+      "sd": 0.3147317462772211,
+      "variance": 0.09905607211470907
+    },
+    {
+      "n": 100,
+      "mean": 2.0270003475248553,
+      "sd": 0.0883965703379717,
+      "variance": 0.007813953647515979
+    },
+    {
+      "n": 300,
+      "mean": 2.0039261492754004,
+      "sd": 0.027141290139424377,
+      "variance": 0.000736649630432415
+    }
+  ],
+  "full_walk_enumeration": [
+    {
+      "n": 1,
+      "expected_trace4": 3,
+      "expected_m4": 3.0
+    },
+    {
+      "n": 2,
+      "expected_trace4": 20,
+      "expected_m4": 2.5
+    },
+    {
+      "n": 3,
+      "expected_trace4": 63,
+      "expected_m4": 2.3333333333333335
+    },
+    {
+      "n": 4,
+      "expected_trace4": 144,
+      "expected_m4": 2.25
+    },
+    {
+      "n": 5,
+      "expected_trace4": 275,
+      "expected_m4": 2.2
+    },
+    {
+      "n": 6,
+      "expected_trace4": 468,
+      "expected_m4": 2.1666666666666665
+    }
+  ],
+  "exact_E_m4": "2+1/n (independent upper triangle N(0,1), including diagonal)",
+  "semicircle_moments": [
+    1.0000000000000002,
+    0.0,
+    0.9999999999999997,
+    0.0,
+    1.9999999999999873,
+    0.0,
+    4.999999999999991,
+    0.0,
+    13.999999999999886
+  ],
+  "dyck_counts": [
+    2,
+    5,
+    14
+  ],
+  "source": "https://terrytao.wordpress.com/2010/02/02/254a-notes-4-the-semi-circular-law/"
+}

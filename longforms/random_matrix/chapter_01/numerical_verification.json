@@ -1,0 +1,11 @@
+{
+  "unique_matrices": 16,
+  "probability_each": 0.0625,
+  "probability_sum": 1,
+  "independent_entries": true,
+  "determinants": [
+    2.0,
+    2.0,
+    0.0
+  ]
+}

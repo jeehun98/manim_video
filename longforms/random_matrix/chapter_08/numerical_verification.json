@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "n": 300,
+  "trials": 150,
+  "bulk": [
+    -1.5,
+    1.5
+  ],
+  "counts": [
+    38428,
+    38355
+  ],
+  "mean_normalized_spacing": [
+    0.9950369149894341,
+    0.9990069524829681
+  ],
+  "small_gap_frequencies": [
+    {
+      "threshold": 0.1,
+      "independent": 0.0970646403663995,
+      "matrix": 0.008082388215356538
+    },
+    {
+      "threshold": 0.2,
+      "independent": 0.1823670240449672,
+      "matrix": 0.03261634728197106
+    },
+    {
+      "threshold": 0.5,
+      "independent": 0.3957010513167482,
+      "matrix": 0.18451310129057488
+    }
+  ],
+  "exact_gap_checks": 1000,
+  "diagonal_variance": 1,
+  "ensemble": "real symmetric Wigner, diagonal and upper triangle iid N(0,1); not exact finite-n GOE",
+  "unfolding": "n*rho_sc(midpoint)*(right-left); both points in bulk",
+  "wigner_surmise": "(pi/2)*s*exp(-pi*s^2/4), comparison approximation; not exact large-n law",
+  "geometry": "P(|X-Y|<eps)=Theta(eps); P(sqrt((a-c)^2+4b^2)<eps)=Theta(eps^2) for smooth positive densities near origin",
+  "source": "https://www.lancaster.ac.uk/staff/schomeru/publications/schomerus2017random.pdf"
+}

@@ -1,0 +1,203 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch06_80s_final.mp4",
+  "duration": 80,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 2400,
+  "sentence_end_times": [
+    6,
+    12,
+    19,
+    27,
+    31,
+    38,
+    47,
+    51,
+    58,
+    67,
+    75,
+    80
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "f0a6024e3a56610cd811394d1eeb8f20798d4e9ae26a033c8b634344db7f66d2",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7187525480087493,
+          "top": -2.981247451991251
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "81acbd64c017447af9a16f418596e64f18c7c0b83d533f7d56e75424c4218137",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5100432366972476,
+          "top": -3.1899567633027526
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "b1a9bc108203a730f5d1113a9ada1e5ec5a3f6681664e9c3da56c51f09df4d95",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6953264354553776,
+          "top": -3.0046735645446225
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "3f32fac6bf78e01feeb55db935582aa3ee467537c393a487c6ba40a137c47572",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.706314244322034,
+          "top": -2.993685755677966
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "347db5e47bf141fd350a799ec3e1e9aaf72eb40e215324b8e6a3d734a61cb9d5",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -5.311425775,
+          "right": 5.311425775,
+          "bottom": -3.516113275,
+          "top": -3.1838867250000003
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "867f8b01f703b47d1c17160b55812546e1547a11dc4f6199c803305427e570ca",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7102857914431837,
+          "top": -2.9897142085568165
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "45a877cb7c851c2137f81e9f37d7c2ca0bcfb556c6cfce77070c255fec5b0973",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6933307765062855,
+          "top": -3.0066692234937147
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "be76743e7e0359642d815e6f8f8ccd5a34da2a25c056392c2f116b05d83295df",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -4.610058575,
+          "right": 4.610058575,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "a4f0336a714ef2cf2f3e3cac62d314f77496d7b97cfb79139b42a2fda04c5aee",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7134441129880527,
+          "top": -2.9865558870119475
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "6637b66aded68866e5002a8555918639fd67aa6d3b512f48fa2e10d81de4d83d",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6945785328311787,
+          "top": -3.0054214671688215
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "23c3a04dfe824876ca4ded26f801742f98aa29fe813af181b685e17349c7ac1c",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.693667411301369,
+          "top": -3.006332588698631
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sha256": "d01e4ca7b74c695a548a3d26e9e096920deda06b40be1476c9d558b9bd874fae",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5099686249737867,
+          "top": -3.1900313750262135
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "shots": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "subtitle_overlap": "checked with longest captions",
+    "matrix_color_scale": "shared; exactly two colors for Rademacher",
+    "lattice_sums": "mass divided by lattice spacing, shown as stems and dots",
+    "latest_adjustments": [
+      "density formula and note spacing",
+      "upper diagram margin"
+    ]
+  }
+}

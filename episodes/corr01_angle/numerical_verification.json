@@ -1,0 +1,18 @@
+{
+  "correlation": 0.5,
+  "dot": 2.0,
+  "norms": [
+    2.8284271247461903,
+    1.4142135623730951
+  ],
+  "angle_degrees": 60,
+  "rotation_max_error": 2.220446049250313e-16,
+  "centered_sums": [
+    0.0,
+    0.0
+  ],
+  "nonlinear_dot": 0.0,
+  "nonlinear_correlation": 0.0,
+  "rotation_mean_constant": true,
+  "rotation_norm_constant": true
+}

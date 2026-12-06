@@ -1,0 +1,260 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch05_132s_final.mp4",
+  "duration": 132,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 3960,
+  "sentence_end_times": [
+    7,
+    10,
+    22,
+    25,
+    36,
+    43,
+    49,
+    56,
+    64,
+    73,
+    85,
+    95,
+    103,
+    112,
+    122,
+    132
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "411c96325738eff5dc31f5ab77f8dc89eae65487b41bc65957d5701c3d88a709",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6989705183621546,
+          "top": -3.0010294816378456
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "177d4b49668ab0b1948c31ef4ff62ad36adc6af05372f8bc8e7b7ab44b5b5864",
+      "frames": 90,
+      "caption_bounds": [
+        {
+          "left": -3.3414062500000004,
+          "right": 3.3414062500000004,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "fe32d458b81a3e3c17e9f49dc24f6a4d566ac8b3b901cb81c884791f92c7f462",
+      "frames": 360,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.68629277587788,
+          "top": -3.01370722412212
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "7fddcec78c31748e2e293e57aace850b49b757a43b278a50f18be9371b38c9c4",
+      "frames": 90,
+      "caption_bounds": [
+        {
+          "left": -4.1580078,
+          "right": 4.1580078,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "9f2088c757745a6bd5d1bf3a34bcf4c0de2d620b37770a6c8a62d87649e42506",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.700285600871386,
+          "top": -2.999714399128614
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "13e9e19dfcdac1e42a226791aefe93287757b27d304c772e973aa49996bfb6c0",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.694430828747935,
+          "top": -3.0055691712520654
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "9a7ebfaa8791bed60f79159ff837fa9f765db6d7e5ac8882965a9ece3a4dcdf0",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.704031728292922,
+          "top": -2.995968271707078
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "d668ea4b977e41d70bd73a48a9f92bb8b821156ee41b2b69b8c473b126cb5295",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6931737304309915,
+          "top": -3.0068262695690087
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "328517bb96a6818dc27f29b63cd256cc55380516321653c6eb780295bca2cca9",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7091922058370153,
+          "top": -2.990807794162985
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "9915cbb4c1a3a0bb55b624469fc58c13d74be14fccb7c225ed2b2e58117a1f0c",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7125313221493883,
+          "top": -2.987468677850612
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "ca9be53f2f33f32a5062f853d1cf21aaf8c721767481645bce030c7b76c9fd05",
+      "frames": 360,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6792832669788416,
+          "top": -3.0207167330211586
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sha256": "cd87bb4e2a2c5a70fab9c583f6542682227bf4545b6e19a9cc02f0538b5c2aef",
+      "frames": 300,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.71515822839719,
+          "top": -2.9848417716028104
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "sha256": "bdb7a44af56e0b495913515a386f3e9e2cfd5b955fbe2aa180bec7985559bcce",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7069603008679164,
+          "top": -2.993039699132084
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "sha256": "22714407d54b2eb9d4f5120c4ff15533880a88a0aadb2de7ba4dec13388133bc",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.709408789144926,
+          "top": -2.990591210855074
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "sha256": "c41310ce127b2c2c3bd419f6cce1712fda315b9bf23514bcd7f8520222aa5f26",
+      "frames": 300,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.706628343485107,
+          "top": -2.9933716565148933
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "sha256": "82295402aa4e9715a01efd65670fc3896e02d18056102ea44b8ad0f8c6d106f9",
+      "frames": 300,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.706764775955053,
+          "top": -2.9932352240449474
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "shots": [
+      3,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "corrections": [
+      "Dyck path label spacing",
+      "integral vertical spacing",
+      "final number and axis visibility",
+      "outlined path cursor preserves vertex labels"
+    ],
+    "subtitle_overlap": "checked on longest captions and representative content"
+  }
+}

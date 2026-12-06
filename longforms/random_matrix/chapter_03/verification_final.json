@@ -1,0 +1,183 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch03_87s_final.mp4",
+  "duration": 87,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 2610,
+  "sentence_end_times": [
+    2,
+    13,
+    21,
+    26,
+    37,
+    44,
+    53,
+    56,
+    62,
+    71,
+    80,
+    87
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "31e84596eab5d6e3ee6a415b9646b954087b7d0639189bb0f6feaa759f0a653b",
+      "frames": 60,
+      "caption_bounds": [
+        {
+          "left": -3.2143554500000002,
+          "right": 3.2143554500000002,
+          "bottom": -3.5150390750000002,
+          "top": -3.184960925
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "0cd8a26170739123ad7805ca7ec3be47cede146b16504a15f53ca6faf75668e3",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7126755682112176,
+          "top": -2.9873244317887826
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "567ce58bd5236733e3f50a0994a2661226e1598dd480e4afa4abe576dd1a877f",
+      "frames": 240,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.704076413445254,
+          "top": -2.995923586554746
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "632eed41bcbd23e8305c1e5567295f3a2beae398f609b389ebf7ba6e33ace4f4",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.508783334058299,
+          "top": -3.191216665941701
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "a6ed5d2349315395709c7991154fb242d62bfb7de94d7b3f541bfa4f76fb8d49",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.693593366838616,
+          "top": -3.0064066331613843
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "5258f3a03ca45e04b0339f05d4ba4f6c7a30934c3820b666e08f8d4436cef3c5",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.700739745925911,
+          "top": -2.9992602540740894
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "f22dc61b50f70e7bc1c8003b42b0215f6e3e54bba566b19d381b40c75ffce258",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.712366855279613,
+          "top": -2.9876331447203874
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "4f117d311dd645ce4635761aae221a2dac1a5e2cd47adaf8c35cf67a45aa9390",
+      "frames": 90,
+      "caption_bounds": [
+        {
+          "left": -4.5658203,
+          "right": 4.5658203,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "4a6c3eb8227efbe8992bb3296251b0eb20a4747b4c2649dddd09426bc22d2041",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.01640625,
+          "right": 6.01640625,
+          "bottom": -3.515820325,
+          "top": -3.184179675
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "4cbbd06533ec7e91b894a23a27e66e1a12e085a86d8dbbffb3288737e81aade7",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7088020708156035,
+          "top": -2.9911979291843966
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "cf7ac4b0c1e77f26c276b556d30270b8f6eab3cdee7949211f0073580e8934a8",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.701914482410722,
+          "top": -2.9980855175892778
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sha256": "bb0b16faa8ec7d92b923881c5cbe5f9cf4b231958ddeae482a0de3f0f821a352",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.704454887007888,
+          "top": -2.995545112992112
+        }
+      ]
+    }
+  ]
+}

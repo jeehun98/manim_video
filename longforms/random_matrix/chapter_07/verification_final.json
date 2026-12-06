@@ -1,0 +1,190 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\random_matrix_ch07_72s_final.mp4",
+  "duration": 72,
+  "silent": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 2160,
+  "sentence_end_times": [
+    5,
+    10,
+    13,
+    19,
+    28,
+    35,
+    41,
+    50,
+    54,
+    65,
+    72
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "sha256": "be24767fa863c1cdf5da8dba41b026f09fa3435e37e0be3545443eff4869b608",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5093816888194085,
+          "top": -3.1906183111805917
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "sha256": "78f77da740cb3d375f39ea9e1f8a14a6882026a26c4b893fd2f4498cd43e4503",
+      "frames": 150,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5019228918030647,
+          "top": -3.1980771081969355
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "sha256": "a313f6811c4f974b1c717fa7fbb088743bd664ce4d7de4ad6c00a7443180bd2e",
+      "frames": 90,
+      "caption_bounds": [
+        {
+          "left": -4.0908203,
+          "right": 4.0908203,
+          "bottom": -3.513476575,
+          "top": -3.1865234250000003
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "sha256": "6c46f09cca0c72bd54913baa0c4e6b5986c474a18796314a727c585778fff1fa",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.5038925051107395,
+          "top": -3.1961074948892607
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "sha256": "e28454c4d9b6e6e98b59387c9668d5c5250f1af751392a8af40ad924a1a9f497",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7007672486397065,
+          "top": -2.9992327513602937
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "sha256": "17cc5f656806eedb2473766d07baad559135bf12a279832c9995432a877b66a7",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7001998978575594,
+          "top": -2.9998001021424407
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "sha256": "0155fbe8d4f94ee3131422a13287efb965549484f5b9e131aea176c882727edf",
+      "frames": 180,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.714710605279613,
+          "top": -2.9852893947203873
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "sha256": "dc0fb278c22f6cae0bf25f71dd712de54599e8b9789abd2e0c6dc4bf0aab986c",
+      "frames": 270,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.6942847705689554,
+          "top": -3.0057152294310443
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "sha256": "2de822c67fd0329bcba9dd6d222ae822082c12c6e9132cea542139110542b87f",
+      "frames": 120,
+      "caption_bounds": [
+        {
+          "left": -4.7330078,
+          "right": 4.7330078,
+          "bottom": -3.515820325,
+          "top": -3.184179675
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sha256": "8b84f8f5dac703327d45be01990d6f1a35cc92d39ad7d67d93243092daa110bb",
+      "frames": 330,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.7043700726332274,
+          "top": -2.995629927366773
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "acc840a637250e8d0fa060a91ba00b158925466ef0e390ae96f1ac441608c694",
+      "frames": 210,
+      "caption_bounds": [
+        {
+          "left": -6.15,
+          "right": 6.15,
+          "bottom": -3.709363711102154,
+          "top": -2.9906362888978464
+        }
+      ]
+    }
+  ],
+  "full_decode": "passed",
+  "visual_review": {
+    "shots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "longest_captions": "checked",
+    "complex_plane": "equal x/y unit scale",
+    "clouds": "actual eigenvalues; crossfaded snapshots, no trajectory claim",
+    "latest_adjustments": [
+      "circular density formula spacing",
+      "Gaussian marginal label spacing",
+      "symmetric endpoint labeled before local spacing view"
+    ]
+  }
+}
