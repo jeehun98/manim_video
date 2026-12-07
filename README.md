@@ -2603,3 +2603,14 @@ python scripts/render.py riemann01
 - `episodes/corr01_angle/`: 사용자 확정 28문장·163초·13씬. 9:16 1080p30, 무음·전체 자막. 실제 동일 데이터로 산점도·중심 벡터·코사인 동기화, 제곱함수의 무상관 예시.
 - 대표 씬: `python episodes/corr01_angle/build.py --preview --scene 09`
 - 최종: `python scripts/render.py corr01` → `exports/corr01_short.mp4`
+
+
+### 함수의 직교성 쇼츠 (inner01)
+
+실제 소스: episodes/inner01_function_orthogonality/. 사용자 수정 확정 대본과 163초 문장 종료 시각, 무음 세로 영상.
+
+미리보기: py -3.12 scripts/render.py inner01 --preview
+
+최종: py -3.12 scripts/render.py inner01
+
+결과: exports/inner01_short.mp4 및 SRT. 씬별 교체는 build.py --scene 04 사용.

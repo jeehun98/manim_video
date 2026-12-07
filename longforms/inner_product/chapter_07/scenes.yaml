@@ -1,0 +1,59 @@
+resolution: [1920, 1080]
+fps: 30
+duration: 159
+scenes:
+  - id: '01'
+    start: 0
+    end: 16
+    duration_seconds: 16
+    class: Shot01
+  - id: '02'
+    start: 16
+    end: 26
+    duration_seconds: 10
+    class: Shot02
+  - id: '03'
+    start: 26
+    end: 38
+    duration_seconds: 12
+    class: Shot03
+  - id: '04'
+    start: 38
+    end: 52
+    duration_seconds: 14
+    class: Shot04
+  - id: '05'
+    start: 52
+    end: 68
+    duration_seconds: 16
+    class: Shot05
+  - id: '06'
+    start: 68
+    end: 79
+    duration_seconds: 11
+    class: Shot06
+  - id: '07'
+    start: 79
+    end: 97
+    duration_seconds: 18
+    class: Shot07
+  - id: '08'
+    start: 97
+    end: 109
+    duration_seconds: 12
+    class: Shot08
+  - id: '09'
+    start: 109
+    end: 129
+    duration_seconds: 20
+    class: Shot09
+  - id: '10'
+    start: 129
+    end: 145
+    duration_seconds: 16
+    class: Shot10
+  - id: '11'
+    start: 145
+    end: 159
+    duration_seconds: 14
+    class: Shot11

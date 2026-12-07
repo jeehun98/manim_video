@@ -1,0 +1,12 @@
+{
+  "orthogonality": true,
+  "coefficients": [
+    3,
+    2,
+    1
+  ],
+  "energy_pi": 14,
+  "area_preservation": true,
+  "normalization": "sin(kx)/sqrt(pi)",
+  "complete_basis_condition": true
+}

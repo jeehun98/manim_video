@@ -1,0 +1,37 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_04_long.mp4",
+  "duration": 124,
+  "frames": 3720,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\2f5359eaa8f5db6fab411a7ed4273d437a0dcbbe59b43196d0a6a0199e053206\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\70ab8561e203123629d3ecebb384604548ca19854a568a9e6117675065e8c421\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\b4ee3088f17fbfa54d359e6e8bf5c5415d659210f7941cb5c780f95ee927f733\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\411c6524527945c8d0619a0d9fdab33dee933cdef0d54fe5c2c5fc0509dcb0f9\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\24f9404ef78457453115b9df10fa22db8755be5f6d194e27cec72f66a2cb74eb\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\a973a74a794d2ac072c5243af34dbd1bd9a8d59cbc0285131a439ae1f51060ac\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\494bdc0241fac29aed01ab734f5cac882c90ddd161721fd75799b15b455db584\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\538fbbb6b0cb7bf11558d343a6e5c006968f30685cf4cd3604040874e3932f79\\Shot08\\Shot08.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\027deac8f267b45ab8ed4f41902dc6773bf56c48261807ee748818448c645798\\Shot09\\Shot09.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\91411d921dd5212cbc8f10898d491fefb8c5cbf4774197cee8c94385543ec049\\Shot10\\Shot10.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_04\\final\\776474b03a02c04de47c55294b529ad90c786ac9f5b3c002bf478875e76995ca\\Shot11\\Shot11.mp4"
+  ],
+  "caption_sentences": 20,
+  "caption_cards": 20,
+  "sentence_endpoints_passed": true,
+  "caption_bounds_passed": true,
+  "body_bounds_passed": true,
+  "full_decode_passed": true,
+  "mathematical_checks_passed": true,
+  "source_sha256": {
+    "scene.py": "bfb06a94d9b3351432841d6237664bf3a7fe4a22207c06f996477abb51862b61",
+    "timing.json": "e961a2bd1a66fd53da90b994bc2843e2cdf4aa51293da34bd955da54e6a21e2b",
+    "captions.srt": "a428ea14b87cd04f7bb469c982866c9e407fbf08ff8d8b816b64ef68d31abb34",
+    "build.py": "c1f68c9078b6833d0b48e1a42cbb57b19660aec5cc9a34f28b828b42babae7c3"
+  },
+  "shared_layout_sha256": "319da984996559870fff1184ecffd80caaf89f69bcfc11ec6dc878bb837d9bd9"
+}

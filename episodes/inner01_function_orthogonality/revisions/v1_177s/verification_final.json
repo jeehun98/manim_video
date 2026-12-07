@@ -1,0 +1,29 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner01_short.mp4",
+  "duration": 177,
+  "frames": 5310,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\43d402fd6897193bc73d259fb4b724171384fe115b4c5ba5740a2166937ea6cd\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\9ff52cbc92c9d9fd6901e742eb29ea84f303511ba35db4169cdf424e69e94c7a\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\42b858f83552197ded390c32ab1e7a7bc6d8b52bb5e0013c6f77587e5fbcb1d2\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\04fcc663679a1a0c52eb48de7cde4801ada194d6fc3990f95ffade47609a6982\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\21975136da6a2bf5726ec99736e466cda09a823147ea3604f0c492b9a43d7f15\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\73cdf2256d09282a0fe90f58c32341bb19c5798d88139d4c3afc04fdaa6e1a68\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\1b7646dbdfda4e401b7d9de9def582ba8cd83af27cef212fa671a9ec3c023e42\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\0b1d244c14daea4327be7010211bfdc4eb70da742d045806da1dcd412c2e8139\\Shot08\\Shot08.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\90201ec8d7861a3f187ec5566d349e191a2be61fdaccfe8e3f6e6a57772f0e17\\Shot09\\Shot09.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\609ec81593a4588442cf93d1cc5f29c14f9caeb2c4f541763bbccdf1cd083731\\Shot10\\Shot10.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner01\\final\\bac1118224b9a7b41c3edefde38ec19082e1cc2c15e252bd5acee35d6b334e21\\Shot11\\Shot11.mp4"
+  ],
+  "caption_sentences": 27,
+  "caption_min_y": -6.734375,
+  "caption_max_y": -5.265625,
+  "bounds_passed": true,
+  "full_decode_passed": true,
+  "source_sha256": "4331dc8edf9aaa39885f3f157657df1cd987fa2dbbffe4f513eef289e90d92ab"
+}

@@ -1,0 +1,36 @@
+{
+  "u": [
+    1,
+    1
+  ],
+  "v": [
+    1,
+    -1
+  ],
+  "M": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "old_dot": 0,
+  "new_dot": 2,
+  "new_angle_degrees": 60.00000000000001,
+  "unit_locus_max_error": 4.440892098500626e-16,
+  "normalized_state": [
+    0.8660254037844386,
+    0.5
+  ],
+  "born_probabilities": [
+    0.7499999999999999,
+    0.25
+  ],
+  "sources": [
+    "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+    "https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/cost-functions"
+  ]
+}

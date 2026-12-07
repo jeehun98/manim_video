@@ -1,0 +1,9 @@
+{
+  "area_max_error": 8.881784197001252e-16,
+  "T_transpose_T_equals_M": true,
+  "weighted_dot": 2,
+  "angle_degrees": 60.00000000000001,
+  "unit_locus_max_error": 6.661338147750939e-16,
+  "minimum_rotated_eigenvalue": 0.9999999999999998,
+  "normalized_direction_preserved": true
+}

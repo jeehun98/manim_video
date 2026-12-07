@@ -1,0 +1,21 @@
+{
+  "normalization": true,
+  "born_probabilities": [
+    0.25,
+    0.75
+  ],
+  "plus_minus_orthogonal": true,
+  "basis_rotation_cases": 501,
+  "relative_phase_cases": 1001,
+  "interference_identity": true,
+  "area_preservation": true,
+  "measurement_endpoint_plus": [
+    1,
+    0
+  ],
+  "measurement_endpoint_minus": [
+    0,
+    1
+  ],
+  "source": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information"
+}

@@ -1,0 +1,16 @@
+{
+  "initial_expectation": 3,
+  "probabilities": [
+    0.75,
+    0.25
+  ],
+  "applied_vector_norm_squared": 12,
+  "operator_application_is_not_measurement": true,
+  "parameter_expectations_passed": true,
+  "negative_expectation": -1.5,
+  "nonzero_state_zero_expectation": true,
+  "gaussian_normalization_and_position_expectation": true,
+  "metric_unit_ellipses": true,
+  "hermitian_expectations_real": true,
+  "random_cases": 100
+}

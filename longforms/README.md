@@ -589,3 +589,29 @@ longforms/<ID>_<slug>/
 - Chapter 9: [통계학에서 발견하는 기하학적 구조](geometry_statistics/chapter_09/README.md), 94초. `py -3.12 longforms/geometry_statistics/chapter_09/build.py`
 
 - [기하학으로 바라보는 통계학 · 0–9장 음성 통합 롱폼](geometry_statistics/full_00_09/README.md): 장별 음성 결합 후 연결, 1080p30, 통합 SRT·MP4 챕터·설명란 문안. `py -3.12 longforms/geometry_statistics/full_00_09/build.py`.
+
+
+- [내적이라는 연산에서 발견하는 수학적 세계 · Chapter 0](inner_product/chapter_00/README.md): 확정 대본 8문장·51초, 16:9 1080p30, 무음·전체 자막. 실행: py -3.12 longforms/inner_product/chapter_00/build.py
+
+
+- [내적과 공간의 기하학적 구조 · Chapter 1](inner_product/chapter_01/README.md): 확정 대본 23문장·137초, 16:9 1080p30, 무음·전체 자막. 고정 상단 챕터·소제목 레이아웃. 실행: py -3.12 longforms/inner_product/chapter_01/build.py
+
+
+- [함수를 벡터로 바라보기 · Chapter 2](inner_product/chapter_02/README.md): 확정 대본 22문장·139초, 16:9 1080p30, 무음·전체 자막. 부호 있는 넓이·리만 합·함수 노름·직교성. 실행: py -3.12 longforms/inner_product/chapter_02/build.py
+
+- 내적 Chapter 3: longforms/inner_product/chapter_03/ — 167초, 정보 추출과 파르세발 등식. 실행: py -3.12 longforms/inner_product/chapter_03/build.py
+
+- [내적 Chapter 4 — 무한차원 공간과 힐베르트 공간](inner_product/chapter_04/README.md): 확정 20문장·124초, 16:9 1080p30, 무음. 실행: py -3.12 longforms/inner_product/chapter_04/build.py
+
+- [내적 Chapter 5 — 확률변수의 기하학적 구조](inner_product/chapter_05/README.md): 확정 32문장·192초, 16:9 1080p30, 무음. 실행: py -3.12 longforms/inner_product/chapter_05/build.py
+
+- [내적 Chapter 6 — 복소수 공간에서의 내적](inner_product/chapter_06/README.md): 확정 26문장·145초, 16:9 1080p30, 무음. 실행: py -3.12 longforms/inner_product/chapter_06/build.py
+
+- [내적 Chapter 7 — 양자 상태의 분해와 측정](inner_product/chapter_07/README.md): 확정 28문장·159초, 16:9 1080p30, 무음. 실행: py -3.12 longforms/inner_product/chapter_07/build.py
+
+- [내적 Chapter 8 — 연산자와 물리량의 기댓값](inner_product/chapter_08/README.md): 확정 37문장·215초, 16:9 1080p30, 무음. 실행: py -3.12 longforms/inner_product/chapter_08/build.py
+
+
+### 내적 Chapter 9 — 내적에서 발견한 공통 구조
+
+65초 · 16:9 · 확정 대본 9문장 · 7개 독립 씬. 소스: inner_product/chapter_09/. 렌더: py -3.12 longforms/inner_product/chapter_09/build.py. 출력: exports/inner_product_09_long.mp4 (음원 미제공으로 무음).

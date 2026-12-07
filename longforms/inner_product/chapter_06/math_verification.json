@@ -1,0 +1,14 @@
+{
+  "nonzero_vector_bilinear_square": 0,
+  "hermitian_square": 2,
+  "conjugate_product": 4,
+  "relative_product_real": 1.5000000000000002,
+  "relative_product_imag": 2.5980762113533156,
+  "conjugate_symmetry_passed": true,
+  "sesquilinearity_passed": true,
+  "positive_norm_passed": true,
+  "function_integral_zero": true,
+  "phasor_polygon_closes": true,
+  "random_cases": 100,
+  "convention": "first conjugate-linear, second linear"
+}

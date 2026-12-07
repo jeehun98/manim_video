@@ -1,0 +1,38 @@
+{
+  "error_values": [
+    {
+      "N": 1,
+      "squared_error": 1.1902271282389352
+    },
+    {
+      "N": 3,
+      "squared_error": 0.4206245589767921
+    },
+    {
+      "N": 5,
+      "squared_error": 0.2538106100570934
+    },
+    {
+      "N": 10,
+      "squared_error": 0.12721821964404523
+    },
+    {
+      "N": 20,
+      "squared_error": 0.06364872590701953
+    },
+    {
+      "N": 40,
+      "squared_error": 0.03182933111686648
+    }
+  ],
+  "partial_sum_difference": true,
+  "tail_upper_bound": true,
+  "area_preservation": true,
+  "measure_zero_equivalence": true,
+  "source": "https://dlmf.nist.gov/1.18",
+  "conditions": [
+    "L2 norm on C([0,2pi])",
+    "orthonormal sequence for coefficient identities",
+    "closed linear subspace for projection"
+  ]
+}

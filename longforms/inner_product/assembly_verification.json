@@ -1,0 +1,424 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_full.mp4",
+  "duration": 1398.6333333333334,
+  "frames": 41959,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "sample_rate": 48000,
+  "caption_cards": 235,
+  "chapters": [
+    {
+      "chapter": 0,
+      "title": "내적에서 시작하는 수학적 질문",
+      "start": 0.0,
+      "end": 51.53333333333333,
+      "frames": 1546,
+      "original_frames": 1530,
+      "audio_samples": 2472009,
+      "hold_seconds": 0.5333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_00_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_0.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_00_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\00_padded.wav",
+      "video_sha256": "8f2303c7390453377c138355e9915fc63babf394eb7f8bd1577278734086280e",
+      "audio_sha256": "2c04ed89e7c89532aa095fb640164b2037db1295e3412c931e9d4bf26e4ec26e"
+    },
+    {
+      "chapter": 1,
+      "title": "내적과 공간의 기하학적 구조",
+      "start": 51.53333333333333,
+      "end": 188.7,
+      "frames": 4115,
+      "original_frames": 4110,
+      "audio_samples": 6583226,
+      "hold_seconds": 0.16666666666666666,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_01_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_1.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_01_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\01_padded.wav",
+      "video_sha256": "d945747ceaddb1527cd8aa912553560c69a0611f5cd5d8e65989f26b86451377",
+      "audio_sha256": "7a81dfa7b251fcf81728b8df635fe7ce5b02f015aeb029f4832ae79997c0497d"
+    },
+    {
+      "chapter": 2,
+      "title": "함수를 벡터로 바라보기",
+      "start": 188.7,
+      "end": 328.43333333333334,
+      "frames": 4192,
+      "original_frames": 4170,
+      "audio_samples": 6705624,
+      "hold_seconds": 0.7333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_02_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_2.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_02_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\02_padded.wav",
+      "video_sha256": "ecc77d1bec4d946a826075edaef4961da8042897849eb4b4ade7a590f98dd91c",
+      "audio_sha256": "2a9a0d8a7b956436c234014b4cf7f62823e804ffb9c45c1dcb0afeeea42fd566"
+    },
+    {
+      "chapter": 3,
+      "title": "내적을 이용한 정보의 분해와 추출",
+      "start": 328.43333333333334,
+      "end": 496.3666666666667,
+      "frames": 5038,
+      "original_frames": 5010,
+      "audio_samples": 8059232,
+      "hold_seconds": 0.9333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_03_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_3.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_03_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\03_padded.wav",
+      "video_sha256": "2ea4d3e9f322615ccc5f47c889e1707957b8e8522741b8f0b3da940e30d8ca43",
+      "audio_sha256": "60662ebce45901bba555838496bd65e8eed14c4a01f02781498a4c1045372d4f"
+    },
+    {
+      "chapter": 4,
+      "title": "무한차원 공간과 힐베르트 공간",
+      "start": 496.3666666666667,
+      "end": 620.8333333333334,
+      "frames": 3734,
+      "original_frames": 3720,
+      "audio_samples": 5973622,
+      "hold_seconds": 0.4666666666666667,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_04_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_4.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_04_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\04_padded.wav",
+      "video_sha256": "d0dcdb177ca2872d49de2b516b2bb8997a21b332fe1fec28a89bcf993bbb57de",
+      "audio_sha256": "7382b0c89cc7b3af9cf41df78e2e457e03bb178648ded6c0cc6f387193dff9c4"
+    },
+    {
+      "chapter": 5,
+      "title": "확률변수의 기하학적 구조",
+      "start": 620.8333333333334,
+      "end": 812.9666666666667,
+      "frames": 5764,
+      "original_frames": 5760,
+      "audio_samples": 9220835,
+      "hold_seconds": 0.13333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_05_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_5.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_05_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\05_padded.wav",
+      "video_sha256": "271f0141c12edcef9a9984757bf0949addc85df59c030cbfd0fb3e230cbcb691",
+      "audio_sha256": "f319a617295f9a1a19ddf00c60e007abd1f1a7cffbb74b2ded337d7c97114786"
+    },
+    {
+      "chapter": 6,
+      "title": "복소수 공간에서의 내적",
+      "start": 812.9666666666667,
+      "end": 958.6,
+      "frames": 4369,
+      "original_frames": 4350,
+      "audio_samples": 6988829,
+      "hold_seconds": 0.6333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_06_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_6.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_06_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\06_padded.wav",
+      "video_sha256": "aafabc1da9d785b4ad1aaadfc2e7fbd4e7c511d51704a4190500fe971aa9c149",
+      "audio_sha256": "62983ee11118b2f8f407b784cdb2408470ebcfe46b485c107fc56af86ddb5435"
+    },
+    {
+      "chapter": 7,
+      "title": "양자 상태의 분해와 측정",
+      "start": 958.6,
+      "end": 1117.9333333333334,
+      "frames": 4780,
+      "original_frames": 4770,
+      "audio_samples": 7646431,
+      "hold_seconds": 0.3333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_07_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_7.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_07_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\07_padded.wav",
+      "video_sha256": "f9f2a3fcff055fc924127241d93277dee1176f6211179eed4ff9515185adc5fd",
+      "audio_sha256": "6656f401f041a6b16d1709ebf7068948af2b188efc72f50315a549726fae6756"
+    },
+    {
+      "chapter": 8,
+      "title": "연산자와 물리량의 기댓값",
+      "start": 1117.9333333333334,
+      "end": 1333.5,
+      "frames": 6467,
+      "original_frames": 6450,
+      "audio_samples": 10346441,
+      "hold_seconds": 0.5666666666666667,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_08_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_8.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_08_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\08_padded.wav",
+      "video_sha256": "59e40cb70277b51e16905ae0033436013cacda5cfd443b859919f05cd057e304",
+      "audio_sha256": "be8505445d3adf925ddc6ea07c7aa272bc604b0722309febffcc83ddfcb79f30"
+    },
+    {
+      "chapter": 9,
+      "title": "내적에서 발견한 공통 구조",
+      "start": 1333.5,
+      "end": 1398.6333333333334,
+      "frames": 1954,
+      "original_frames": 1950,
+      "audio_samples": 3124810,
+      "hold_seconds": 0.13333333333333333,
+      "video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_09_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\내적_9.mp3",
+      "voiced": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_09_voiced.mp4",
+      "padded": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_full\\09_padded.wav",
+      "video_sha256": "92d33752a4475db3abd718dbc6cfe174eff362c1e4512b237c6d7ea61f7c566e",
+      "audio_sha256": "63d17aa03313dd3e0772dd41a76fa21e0921bc4434b15a5ee3987d484c548a46"
+    }
+  ],
+  "chapter_image_checks": [
+    {
+      "chapter": 0,
+      "mean_absolute_pixel_error": 0.007743055555555556
+    },
+    {
+      "chapter": 1,
+      "mean_absolute_pixel_error": 0.029149305555555557
+    },
+    {
+      "chapter": 2,
+      "mean_absolute_pixel_error": 0.013177083333333334
+    },
+    {
+      "chapter": 3,
+      "mean_absolute_pixel_error": 0.024774305555555556
+    },
+    {
+      "chapter": 4,
+      "mean_absolute_pixel_error": 0.015277777777777777
+    },
+    {
+      "chapter": 5,
+      "mean_absolute_pixel_error": 0.04524305555555556
+    },
+    {
+      "chapter": 6,
+      "mean_absolute_pixel_error": 0.013402777777777777
+    },
+    {
+      "chapter": 7,
+      "mean_absolute_pixel_error": 0.012170138888888888
+    },
+    {
+      "chapter": 8,
+      "mean_absolute_pixel_error": 0.02230902777777778
+    },
+    {
+      "chapter": 9,
+      "mean_absolute_pixel_error": 0.01
+    }
+  ],
+  "full_decode": "passed",
+  "decoded_audio_alignment": [
+    {
+      "chapter": 0,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9996871948242188
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9997668862342834
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.999643862247467
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9921755194664001
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.994239091873169
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9911434650421143
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9997763633728027
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9997565746307373
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.999752938747406
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9914244413375854
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9926109313964844
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9882591366767883
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9918637275695801
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9931668639183044
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9909417629241943
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9919728636741638
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9894466400146484
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9895861744880676
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9918452501296997
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9922423362731934
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.993016242980957
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9998317956924438
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9997708797454834
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9998005628585815
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.992615818977356
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9933399558067322
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9893640279769897
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "checks": [
+        {
+          "position": 0,
+          "lag_samples_16000": 0,
+          "correlation": 0.9998050928115845
+        },
+        {
+          "position": 0.5,
+          "lag_samples_16000": 0,
+          "correlation": 0.9998960494995117
+        },
+        {
+          "position": 1,
+          "lag_samples_16000": 0,
+          "correlation": 0.9996309876441956
+        }
+      ]
+    }
+  ],
+  "chapter_boundaries": "passed",
+  "final_sha256": "855e803e8eeed7dd2ee5cf5cbaeccd052b2e37d08daf1635a081999903fc31a1",
+  "assembly_source_sha256": "d4e1119342c9307b48b9189066e1cbd5f2441037bcb1f7d91640925b770e4718",
+  "subtitle_coverage": "passed",
+  "verification_source_sha256": "223b50139149372b50562658460ccfff0403c524c2469aacd97d079eb7d103c5"
+}

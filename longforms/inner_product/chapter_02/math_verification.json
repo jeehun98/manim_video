@@ -1,0 +1,48 @@
+{
+  "vector_products": [
+    2.0,
+    -2.0,
+    3.0
+  ],
+  "vector_dot": 3,
+  "area_max_error": 4.440892098500626e-16,
+  "midpoint_sums": [
+    {
+      "n": 4,
+      "dx": 0.5,
+      "sum": 0.3125
+    },
+    {
+      "n": 8,
+      "dx": 0.25,
+      "sum": 0.328125
+    },
+    {
+      "n": 16,
+      "dx": 0.125,
+      "sum": 0.33203125
+    },
+    {
+      "n": 32,
+      "dx": 0.0625,
+      "sum": 0.3330078125
+    },
+    {
+      "n": 64,
+      "dx": 0.03125,
+      "sum": 0.333251953125
+    }
+  ],
+  "example_integral": 0.3333333333333333,
+  "sine_norm": 1.7724538509055159,
+  "sine_cosine_dot": 0.0,
+  "lobe_areas": [
+    0.5,
+    -0.5,
+    0.5,
+    -0.5
+  ],
+  "coefficient_sin2x": 2.0,
+  "orthogonal_pair_dot": 0,
+  "arc_length_example": 7.640395578055424
+}

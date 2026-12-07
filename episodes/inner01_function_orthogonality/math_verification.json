@@ -1,0 +1,53 @@
+{
+  "vector_u": [
+    1,
+    2
+  ],
+  "vector_v": [
+    2,
+    -1
+  ],
+  "dot": 0,
+  "area_max_error": 2.220446049250313e-16,
+  "midpoint_sums": [
+    {
+      "n": 2,
+      "dx": 1.0,
+      "signed_sum": 0.0
+    },
+    {
+      "n": 4,
+      "dx": 0.5,
+      "signed_sum": -0.375
+    },
+    {
+      "n": 8,
+      "dx": 0.25,
+      "signed_sum": -0.46875
+    },
+    {
+      "n": 16,
+      "dx": 0.125,
+      "signed_sum": -0.4921875
+    },
+    {
+      "n": 32,
+      "dx": 0.0625,
+      "signed_sum": -0.498046875
+    },
+    {
+      "n": 64,
+      "dx": 0.03125,
+      "signed_sum": -0.49951171875
+    }
+  ],
+  "example_integral": -0.5,
+  "sine_cosine_lobes": [
+    0.5,
+    -0.5,
+    0.5,
+    -0.5
+  ],
+  "sine_cosine_integral": 0,
+  "space": "real C[a,b]"
+}

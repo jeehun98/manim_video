@@ -1,0 +1,30 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_00_long.mp4",
+  "duration": 51,
+  "frames": 1530,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\8da024d3bb180c57efd65b8f39d59f50c268494cfc0849523e403c2a08d723c0\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\8142952b7de3753f3e93e4ba312175795394b7c2d000f9e265fedf6f8789da65\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\61bc6a4b7d032c8b33cd98267edd5d9e6a992f3a707607405cce346b6debe22e\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\84fe1f111befc7944274fc71d24b1035ff218f0c895bdbd6dc3e13129655a8e7\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\64b64c754e6981ddec49a681c2ccf83921dbce1a601408cfecefd1a8ea209116\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\0097af549c4ee71056e646e13746a5b44a57f5de269545390493550c5e668214\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\a0a34868b1a493fc32f552a5b53c557f01814c7bc860bc94e2175f22d28a5ef1\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_00\\final\\a3c632a7e2f0111c056e8caa4f391cf782662f395043d9209b75bde2ee8e6708\\Shot08\\Shot08.mp4"
+  ],
+  "caption_sentences": 8,
+  "caption_cards": 8,
+  "caption_bounds_passed": true,
+  "full_decode_passed": true,
+  "source_sha256": {
+    "scene.py": "3e5244a620026b3f92a7813dafe7ba69d713cc8c95507f5a0dacbe1bb00a2f09",
+    "timing.json": "3aab900ea655f1ba5bca2cc0e172c4f12a6dd74073a00d7ba10899ef99083bb1",
+    "captions.srt": "c3774cac1c94ad9d16bc3fbb3ad11158d89dae536d0c734b49c1bf41877c3bdc",
+    "build.py": "a1287e2aa522b956fe5d18a8eeb8cc8cacfab53c93435fefad34eda1fe8ea894"
+  }
+}

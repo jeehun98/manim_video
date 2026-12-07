@@ -1,0 +1,35 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\inner_product_06_long.mp4",
+  "duration": 145,
+  "frames": 4350,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\22d016ef106cbdb8d1a0523c8d71c58a610dfe968b82ff43e664953dd2467f21\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\c8c59c4bd64f7bd0227f04adc65cc69db71e154f56f7f122ed90a6be791bcfb1\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\054e8b4f5cf25ff13c18e36f351c949819a1ad214d72ea79fe77cb186fea118a\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\985936f24742285e5b837edecc8e243607af4acb9e2b1811151f91186eb5e39f\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\af3537be218f7816e902364a49623a69eb48e8cfa6b759191633f6312f8ee376\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\afa4de357aeef53822fa49165114ef728f6b7c8adbadc55e65339ccf420397dd\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\42f3abda712d4994914733f10a638649d2c4d467cf4398957af2953af4d14e75\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\7ff64596d1f7891ea9e53285d5985dd5962920a03b409d82ca2eb98392466c1b\\Shot08\\Shot08.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\inner_product_06\\final\\4436c8fe6e3f294da9955b2dee96da4f7a1021b3673cc5bad2b6647d1674e4a4\\Shot09\\Shot09.mp4"
+  ],
+  "caption_sentences": 26,
+  "caption_cards": 26,
+  "sentence_endpoints_passed": true,
+  "caption_bounds_passed": true,
+  "body_bounds_passed": true,
+  "full_decode_passed": true,
+  "mathematical_checks_passed": true,
+  "source_sha256": {
+    "scene.py": "b9e2cfb5f844a3eff00c166a7d70a90b90baf4ea8cacadcfbbb113fb1c4c3a65",
+    "timing.json": "7dcb106adff21fe896b17c9182221c8491b9b3f7b7814977a8f296ae17698192",
+    "captions.srt": "32215a177176007e6b44b5c3fe134bc6d0dad38b97a36b859dae66063c617b40",
+    "build.py": "d4873c6d444e49e8435416946f81a82d8cab0e621bbe2a9df75e2822d192512a"
+  },
+  "shared_layout_sha256": "319da984996559870fff1184ecffd80caaf89f69bcfc11ec6dc878bb837d9bd9"
+}
