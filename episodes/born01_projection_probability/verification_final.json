@@ -1,0 +1,48 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\born01_short.mp4",
+  "duration": 167,
+  "frames": 5010,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\209fa62970ca6ef454d6f15260613dc9994039bc3138d4dcc04b19b0875135a8\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\12e73ca16fdca211dd02c6e07716abe22ebcada5e81bd811c3bacaf66cc77751\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\89d83323940e521bb53e161ec76bae390866e8d1e778175a72d53629727f606d\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\768342b8d304a8f76ffe76af8355bb99f57070d520020fa105efe5302e95a3bb\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\7a0395580d5f2097dc1676276e3be0f9148de393cdd8a7fd8e0b9c1690f7e101\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\ce3bc7e6a377e260fe3346ee20ac64746d7f6e898c83a68c75b95d8277aace74\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\5c07199c0afb8719d84be9dbd14dfaf948b6a81a0ab6b7acc386a8bd5b7021c9\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\a877f1cabb12d6068fb63a649b0492900ba1f62195209f7a5ffae8c86f7f8ad6\\Shot08\\Shot08.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\396e41da48b527375defc5fc5218b0210e0c06c3d65a04733ef02cf1c213ef3d\\Shot09\\Shot09.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\born01\\final\\847f8e17bf6b09ac5fe58487a0df7487838bfd96afff70934e057e95fcdf6bad\\Shot10\\Shot10.mp4"
+  ],
+  "caption_sentences": 28,
+  "caption_cards": 31,
+  "caption_coverage": "passed",
+  "caption_bounds": "passed",
+  "full_decode": "passed",
+  "caption_revision_intervals": [
+    [
+      120,
+      126
+    ],
+    [
+      151,
+      155
+    ],
+    [
+      161,
+      167
+    ]
+  ],
+  "source_sha256": {
+    "scene.py": "3d79cfb7c01555e892229d1bd12b917c2ec5ce2dfde48ffce23d382d0b346817",
+    "build.py": "73d8243ed036a3ceb50e2e45608c3a34a29287db017e4679af246acd621a1356",
+    "timing.json": "809f8155af27e8479227ad66d2aa1b75d783b08c2d1491f2b7a08d90f98236da",
+    "captions.srt": "ae8b9f0f69ed7039c0813a58ea6203d313e1c4882c70a492fc4af4fea227918f",
+    "tts_script.txt": "b143909214bee922c1958aae8aa37d93118a727e702c1b1995d831c47f0601fe"
+  }
+}
