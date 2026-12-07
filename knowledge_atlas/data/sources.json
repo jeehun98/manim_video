@@ -522,5 +522,103 @@
     "path": "longforms/analytic_number_theory/chapter_07/master_script.md",
     "locator": "확정 대본 전체",
     "notes": "영상에서 다룬 범위를 확인하는 보조 자료. 대본 자체를 외부 수학 증명의 대체 근거로 사용하지 않는다."
+  },
+  {
+    "id": "src-geometry-statistics-00",
+    "title": "기하학으로 바라보는 통계학",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_00/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-01",
+    "title": "데이터와 벡터 공간",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_01/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-02",
+    "title": "평균의 기하학적 의미",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_02/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-03",
+    "title": "표본분산과 자유도",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_03/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-04",
+    "title": "공분산과 벡터의 내적",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_04/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-05",
+    "title": "상관계수와 벡터의 각도",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_05/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-06",
+    "title": "선형회귀와 정사영",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_06/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-07",
+    "title": "다중선형회귀와 결정계수",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_07/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-08",
+    "title": "주성분 분석",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_08/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "src-geometry-statistics-09",
+    "title": "통계학에서 발견하는 기하학적 구조",
+    "kind": "repository",
+    "path": "longforms/geometry_statistics/chapter_09/narration.md",
+    "locator": "장별 내레이션과 구간별 발화 시각"
+  },
+  {
+    "id": "ref-psu-stat505-moments",
+    "title": "Penn State STAT 505 Lesson 1",
+    "kind": "external",
+    "url": "https://online.stat.psu.edu/stat505/Lesson01",
+    "locator": "Measures of dispersion and association"
+  },
+  {
+    "id": "ref-nist-dataplot-pearson",
+    "title": "NIST Dataplot — Correlation",
+    "kind": "external",
+    "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/correlat.htm",
+    "locator": "Description"
+  },
+  {
+    "id": "ref-mit-18642-regression",
+    "title": "MIT 18.642 — Regression Analysis",
+    "kind": "external",
+    "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec06_1.pdf",
+    "locator": "Hat matrix and least-squares residuals"
+  },
+  {
+    "id": "ref-psu-stat505-pca",
+    "title": "Penn State STAT 505 Lesson 11",
+    "kind": "external",
+    "url": "https://online.stat.psu.edu/stat505/Lesson11",
+    "locator": "§11.2 How do we find the coefficients?"
   }
 ]
