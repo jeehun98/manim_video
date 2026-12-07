@@ -2422,5 +2422,255 @@
     "verificationStatus": "proposed",
     "provenance": "ai_suggestion",
     "questions": []
+  },
+  {
+    "id": "inner-product--specialization--function-inner-product",
+    "source": "inner-product",
+    "target": "function-inner-product",
+    "type": "specialization",
+    "directed": true,
+    "description": "내적을 L² 함수 공간에서 적분으로 구현한다.",
+    "conditions": "제곱적분 가능 함수의 a.e. 동치류; 첫째 인자 선형.",
+    "evidence": "식 1.18.11–12는 함수 공간과 켤레를 포함한 적분 내적을 정의한다.",
+    "limitations": "임의의 함수에서 적분이 유한하거나 내적이 정의되는 것은 아니다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "function-inner-product--application--function-orthogonality",
+    "source": "function-inner-product",
+    "target": "function-orthogonality",
+    "type": "application",
+    "directed": true,
+    "description": "적분 내적이 0인 관계로 함수의 직교성을 정의한다.",
+    "conditions": "구간·측도·가중치를 고정한다.",
+    "evidence": "DLMF의 직교성 정의를 L² 내적에 적용. 대본 예는 sin x cos x의 0–2π 적분이 0이다.",
+    "limitations": "구간이 달라지면 직교성이 사라질 수 있다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "src-inner-function"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14; 대본 116–148초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert, src-inner-function의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14; 대본 116–148초를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "orthogonality--specialization--function-orthogonality",
+    "source": "orthogonality",
+    "target": "function-orthogonality",
+    "type": "specialization",
+    "directed": true,
+    "description": "함수 공간에서도 내적 0이라는 직교성 정의가 적용된다.",
+    "conditions": "함수들이 같은 내적 공간에 속한다.",
+    "evidence": "DLMF §1.18(i)의 정의와 (ii)의 함수 내적.",
+    "limitations": "그래프 접선의 수직성과 구별한다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "function-inner-product--application--fourier-analysis",
+    "source": "function-inner-product",
+    "target": "fourier-analysis",
+    "type": "application",
+    "directed": true,
+    "description": "직교 함수에 대한 내적으로 전개 계수를 추출한다.",
+    "conditions": "완비 정규직교계와 L² 노름 수렴.",
+    "evidence": "식 1.18.13은 계수 적분, 1.18.14는 제곱 노름 보존을 제시한다.",
+    "limitations": "점별·균등 수렴을 자동으로 보장하지 않는다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "orthonormal-basis--derivation--parseval-identity",
+    "source": "orthonormal-basis",
+    "target": "parseval-identity",
+    "type": "derivation",
+    "directed": true,
+    "description": "완비 정규직교 전개에서 제곱 노름이 계수의 절댓값 제곱합이다.",
+    "conditions": "완비인 정규직교계; 불완비 계는 Bessel 부등식만 보장.",
+    "evidence": "식 1.18.2와 1.18.4–7의 차이를 확인.",
+    "limitations": "단순히 직교한다는 조건만으로 등호가 성립하지 않는다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "hilbert-space--representation--pure-quantum-state",
+    "source": "hilbert-space",
+    "target": "pure-quantum-state",
+    "type": "representation",
+    "directed": true,
+    "description": "복소 힐베르트 공간의 ray로 순수 상태를 표현한다.",
+    "conditions": "0이 아닌 ray; 노름 1인 대표를 선택.",
+    "evidence": "Preskill Axiom 1은 ray와 전체 위상 동치를 명시한다.",
+    "limitations": "혼합 상태 전체를 벡터 하나로 나타낼 수 없다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "projection--application--probability-amplitude",
+    "source": "projection",
+    "target": "probability-amplitude",
+    "type": "application",
+    "directed": true,
+    "description": "일차원 정사영의 계수가 측정 결과의 확률 진폭이 된다.",
+    "conditions": "정규화된 순수 상태와 단위 측정벡터; Dirac 내적 관례.",
+    "evidence": "일차원 사영 |e_i⟩⟨e_i|를 상태에 적용하면 계수 ⟨e_i|ψ⟩를 얻는다.",
+    "limitations": "진폭 자체는 확률이 아니며 복소수일 수 있다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "quantum-observable--representation--projective-measurement",
+    "source": "quantum-observable",
+    "target": "projective-measurement",
+    "type": "representation",
+    "directed": true,
+    "description": "관측량의 고유공간 사영들로 이산 사영 측정을 표현한다.",
+    "conditions": "유한차원 자기수반 관측량으로 검토 범위를 제한.",
+    "evidence": "식 (2.4)–(2.7)의 스펙트럼 사영과 확률.",
+    "limitations": "축퇴한 결과는 일차원 벡터 하나가 아닌 고유공간에 대응한다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "projective-measurement--application--born-rule",
+    "source": "projective-measurement",
+    "target": "born-rule",
+    "type": "application",
+    "directed": true,
+    "description": "사영 성분의 제곱 노름을 해당 결과의 확률로 사용한다.",
+    "conditions": "순수 상태의 노름 1, 완전한 직교 사영계.",
+    "evidence": "Axiom 3, 식 (2.7)이 확률 규칙을 명시한다.",
+    "limitations": "사영 측정에 한정하며 일반 POVM은 이 기록의 범위 밖이다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "probability-amplitude--application--born-rule",
+    "source": "probability-amplitude",
+    "target": "born-rule",
+    "type": "application",
+    "directed": true,
+    "description": "일차원 결과의 확률은 진폭 절댓값의 제곱이다.",
+    "conditions": "P_i=|e_i⟩⟨e_i|, 정규직교 측정 기저.",
+    "evidence": "식 (2.6)–(2.7)에 일차원 사영을 대입하면 p_i=|⟨e_i|ψ⟩|².",
+    "limitations": "연속 위치의 |ψ(x)|²는 점 확률이 아니라 확률 밀도다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "parseval-identity--application--born-rule",
+    "source": "parseval-identity",
+    "target": "born-rule",
+    "type": "application",
+    "directed": true,
+    "description": "완비 정규직교 기저의 진폭 제곱합이 1임을 보장한다.",
+    "conditions": "순수 상태 노름 1, 완비 정규직교 측정 기저.",
+    "evidence": "DLMF 1.18.4의 노름 항등식과 Preskill (2.1),(2.7)을 결합.",
+    "limitations": "확률로 해석하는 보른 규칙 자체를 피타고라스 정리에서 도출하는 것은 아니다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "ref-preskill-states-measurement"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14; Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-dlmf-hilbert, ref-preskill-states-measurement의 DLMF §1.18(i)–(ii), equations 1.18.1–1.18.14; Preskill §2.1, axioms 1–3, equations (2.1)–(2.8)를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "orthonormal-basis--application--projective-measurement",
+    "source": "orthonormal-basis",
+    "target": "projective-measurement",
+    "type": "application",
+    "directed": true,
+    "description": "서로 다른 기저 방향의 사영을 측정하면 고정된 상태에서도 결과 확률이 달라질 수 있다.",
+    "conditions": "상태를 고정하고 실제 측정 사영들을 바꾼다.",
+    "evidence": "식 (2.7)의 확률은 상태와 사영에 함께 의존; 대본 130–146초의 회전 예.",
+    "limitations": "상태와 관측량을 함께 좌표변환하는 수동적 표현 변경은 물리적 확률을 바꾸지 않는다.",
+    "sourceIds": [
+      "ref-preskill-states-measurement",
+      "src-born-projection"
+    ],
+    "sourceLocator": "Preskill §2.1, axioms 1–3, equations (2.1)–(2.8); 대본 130–146초",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: AI 제안으로 작성 후 ref-preskill-states-measurement, src-born-projection의 Preskill §2.1, axioms 1–3, equations (2.1)–(2.8); 대본 130–146초를 직접 읽어 위 조건과 근거 범위를 검토. 물리적 규칙의 수학적 유도나 역사적 우선권을 검증한 것은 아니다."
+  },
+  {
+    "id": "function-orthogonality--application--orthonormal-basis",
+    "source": "function-orthogonality",
+    "target": "orthonormal-basis",
+    "type": "application",
+    "directed": true,
+    "description": "완비 직교 함수계를 정규화하면 함수 공간의 정규직교 기저를 얻는다.",
+    "conditions": "0이 아닌 함수들의 직교계이며 유한 선형결합이 L²에서 조밀해야 한다.",
+    "evidence": "DLMF §1.18(i)의 정규직교·완비 정의와 §1.18(ii)의 함수 전개 식 1.18.13–14를 적용한다.",
+    "limitations": "사인 하나와 코사인 하나가 직교한다는 사실만으로 L² 전체의 기저가 되지는 않는다.",
+    "sourceIds": [
+      "ref-dlmf-hilbert"
+    ],
+    "sourceLocator": "DLMF §1.18(i)–(ii), equations 1.18.2–7, 1.18.13–14",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-07: DLMF §1.18(i)–(ii)를 읽고 직교성 외에 정규화와 완비성이 필요함을 검토."
   }
 ]

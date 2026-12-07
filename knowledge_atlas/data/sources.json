@@ -620,5 +620,38 @@
     "kind": "external",
     "url": "https://online.stat.psu.edu/stat505/Lesson11",
     "locator": "§11.2 How do we find the coefficients?"
+  },
+  {
+    "id": "ref-preskill-states-measurement",
+    "title": "John Preskill — Quantum Information, Chapter 2: States and Ensembles",
+    "kind": "external",
+    "url": "https://www.preskill.caltech.edu/ph219/chap2_15.pdf",
+    "locator": "§2.1, printed pp. 3–6, axioms 1–3, equations (2.1)–(2.8)",
+    "accessedAt": "2026-12-07",
+    "notes": "순수 상태·전체 위상·복소 내적 관례·이산 사영 측정의 확률을 검토. 연속 스펙트럼이나 일반 POVM 전체를 검토한 것은 아니다."
+  },
+  {
+    "id": "src-born-projection",
+    "title": "정사영에서 보른 규칙으로",
+    "path": "episodes/born01_projection_probability/narration.md",
+    "locator": "확정 대본 0–167초",
+    "kind": "repository",
+    "notes": "대본 존재를 확인한 보조 자료. 렌더 완료나 역사적 주장 검증을 의미하지 않는다."
+  },
+  {
+    "id": "src-inner-function",
+    "title": "함수의 직교성",
+    "path": "episodes/inner01_function_orthogonality/narration.md",
+    "locator": "수정 확정본 0–163초; revisions의 177초 구본과 구별",
+    "kind": "repository",
+    "notes": "대본 존재를 확인한 보조 자료. 렌더 완료나 역사적 주장 검증을 의미하지 않는다."
+  },
+  {
+    "id": "src-quantum-born",
+    "title": "보른의 확률 해석",
+    "path": "quantum_series/episodes/ep09_born/narration.md",
+    "locator": "확정 대본, 0–75초 검토",
+    "kind": "repository",
+    "notes": "대본 존재를 확인한 보조 자료. 렌더 완료나 역사적 주장 검증을 의미하지 않는다."
   }
 ]

@@ -97,7 +97,9 @@
     "sourceIds": [
       "ref-dlmf-hilbert",
       "src-geometry-statistics-04",
-      "src-geometry-statistics-05"
+      "src-geometry-statistics-05",
+      "src-inner-function",
+      "src-born-projection"
     ],
     "learningStatus": "unassessed",
     "questions": [
@@ -140,7 +142,8 @@
       "ref-dlmf-hilbert",
       "src-geometry-statistics-02",
       "src-geometry-statistics-07",
-      "src-geometry-statistics-08"
+      "src-geometry-statistics-08",
+      "src-inner-function"
     ],
     "learningStatus": "unassessed",
     "questions": [],
@@ -195,7 +198,7 @@
     "name": "정사영",
     "type": "Method",
     "domain": "선형대수",
-    "description": "선택한 부분공간 방향의 성분을 내적으로 추출한다.",
+    "description": "선택한 부분공간의 직교 성분을 추출한다. 아래 수식은 첫째 인자에 선형인 내적 관례이며, Dirac 관례에서는 계수가 ⟨q|v⟩이다.",
     "formula": "\\operatorname{proj}_{q}v=\\langle v,q\\rangle q,\\quad\\|q\\|=1",
     "tags": [
       "선형대수"
@@ -205,7 +208,8 @@
       "src-geometry-statistics-02",
       "src-geometry-statistics-06",
       "src-geometry-statistics-07",
-      "src-geometry-statistics-08"
+      "src-geometry-statistics-08",
+      "src-born-projection"
     ],
     "learningStatus": "unassessed",
     "questions": [],
@@ -1244,7 +1248,10 @@
     "domain": "해석학",
     "description": "함수를 주파수 성분으로 분석",
     "tags": [],
-    "sourceIds": [],
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "src-inner-function"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2998,13 +3005,16 @@
     ],
     "type": "Concept",
     "domain": "해석학",
-    "description": "제곱적분 가능한 함수의 제곱 노름과 정규직교 푸리에 계수의 절댓값 제곱합이 같다는 항등식",
+    "description": "완비 정규직교계에 대한 계수의 절댓값 제곱합은 원래 벡터의 제곱 노름과 같다. L² 함수에서는 제곱적분과 정규직교 전개 계수의 제곱합이 같다는 뜻이다.",
     "tags": [],
     "sourceIds": [
-      "src-pi-analysis"
+      "src-pi-analysis",
+      "ref-dlmf-hilbert",
+      "src-born-projection"
     ],
     "learningStatus": "unassessed",
-    "questions": []
+    "questions": [],
+    "formula": "\\|v\\|^2=\\sum_n|\\langle v,e_n\\rangle|^2"
   },
   {
     "id": "gaussian-integral",
@@ -6467,5 +6477,157 @@
     ],
     "learningStatus": "unassessed",
     "questions": []
+  },
+  {
+    "id": "function-inner-product",
+    "name": "함수의 내적",
+    "aliases": [
+      "Function inner product",
+      "L2 inner product"
+    ],
+    "type": "Concept",
+    "domain": "해석학",
+    "description": "제곱적분 가능한 함수의 곱을 적분하여 내적을 정의한다. 첫째 인자에 선형인 관례를 사용하며 실수 함수에서는 켤레가 필요 없다. L²에서는 거의 모든 곳에서 같은 함수를 동일시한다.",
+    "formula": "\\langle f,g\\rangle=\\int_a^b f(x)\\overline{g(x)}\\,dx",
+    "tags": [
+      "해석학"
+    ],
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "src-inner-function"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "function-orthogonality",
+    "name": "함수의 직교성",
+    "aliases": [
+      "Orthogonal functions",
+      "직교 함수"
+    ],
+    "type": "Concept",
+    "domain": "해석학",
+    "description": "선택한 구간·측도·가중치의 내적이 0인 함수들의 관계. 그래프가 직각으로 만난다는 뜻이 아니다.",
+    "formula": "\\int_0^{2\\pi}\\sin x\\cos x\\,dx=0",
+    "tags": [
+      "해석학"
+    ],
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "src-inner-function"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "구간이나 가중치를 바꾸면 같은 함수들의 직교성은 유지되는가?"
+    ]
+  },
+  {
+    "id": "orthonormal-basis",
+    "name": "정규직교 기저",
+    "aliases": [
+      "Orthonormal basis",
+      "완비 정규직교계"
+    ],
+    "type": "Structure",
+    "domain": "선형대수",
+    "description": "서로 직교하고 노름이 1이며 전체 공간을 전개할 수 있는 계. 무한차원에서는 유한 선형결합의 조밀성과 노름 수렴을 뜻하며 Hamel 기저와 구별한다.",
+    "formula": "v=\\sum_n\\langle v,e_n\\rangle e_n",
+    "tags": [
+      "선형대수"
+    ],
+    "sourceIds": [
+      "ref-dlmf-hilbert",
+      "src-born-projection"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "pure-quantum-state",
+    "name": "순수 양자 상태",
+    "aliases": [
+      "Pure quantum state",
+      "상태벡터"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "복소 힐베르트 공간의 0이 아닌 벡터가 정하는 ray. 노름 1인 대표 벡터를 사용하며 전체 위상만 다른 벡터는 같은 상태다. 혼합 상태는 이 표현만으로 다루지 않는다.",
+    "formula": "\\langle\\psi|\\psi\\rangle=1,\\quad |\\psi\\rangle\\sim e^{i\\alpha}|\\psi\\rangle",
+    "tags": [
+      "양자역학"
+    ],
+    "sourceIds": [
+      "ref-preskill-states-measurement",
+      "src-born-projection"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "probability-amplitude",
+    "name": "확률 진폭",
+    "aliases": [
+      "Probability amplitude"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "순수 상태를 측정의 정규직교 기저로 전개한 복소 계수. Dirac 표기는 둘째 인자에 선형이므로 DLMF의 첫째 인자 선형 관례와 인자 순서를 구별한다.",
+    "formula": "c_i=\\langle e_i|\\psi\\rangle,\\quad |\\psi\\rangle=\\sum_i c_i|e_i\\rangle",
+    "tags": [
+      "양자역학"
+    ],
+    "sourceIds": [
+      "ref-preskill-states-measurement",
+      "src-born-projection"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "projective-measurement",
+    "name": "사영 측정",
+    "aliases": [
+      "Projective measurement",
+      "PVM",
+      "측정 기저"
+    ],
+    "type": "Method",
+    "domain": "양자역학",
+    "description": "서로 직교하고 합이 항등연산자인 사영 연산자로 결과를 표현하는 측정. 일차원 사영일 때 각 기저벡터에 결과를 대응시킨다.",
+    "formula": "P_iP_j=\\delta_{ij}P_i,\\quad P_i^\\dagger=P_i,\\quad\\sum_iP_i=I",
+    "tags": [
+      "양자역학"
+    ],
+    "sourceIds": [
+      "ref-preskill-states-measurement",
+      "src-born-projection"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "born-rule",
+    "name": "보른 규칙",
+    "aliases": [
+      "Born rule",
+      "보른의 확률 해석"
+    ],
+    "type": "Concept",
+    "domain": "양자역학",
+    "description": "정규화된 순수 상태의 사영 성분 노름 제곱을 측정 결과의 확률로 연결하는 물리적 규칙. 비음수성과 합 1이라는 수학적 성질만으로 물리적 확률 해석이 증명되지는 않는다.",
+    "formula": "p_i=\\|P_i|\\psi\\rangle\\|^2=\\langle\\psi|P_i|\\psi\\rangle",
+    "tags": [
+      "양자역학"
+    ],
+    "sourceIds": [
+      "ref-preskill-states-measurement",
+      "src-born-projection",
+      "src-quantum-born"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "확률 정규화와 물리적 확률 해석은 어떤 점에서 다른가?"
+    ]
   }
 ]
