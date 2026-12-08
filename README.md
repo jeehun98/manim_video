@@ -1,5 +1,7 @@
 # Manim 교육 영상 프로젝트
 
+- [정보 보호의 기하학｜타원곡선 암호학](episodes/ecc01_geometry/brief.md) · 177초, 9:16, 1080×1920, 30fps, 무음 및 한국어 자막. `python scripts/render.py ecc01`.
+
 - [대수적 수 3장 — 페르마의 마지막 정리에서 무너진 수학적 상식](longforms/algebraic_numbers/chapter_03/README.md): 179초·9:16·1080×1920·60fps·무음 자막. `py -3.12 longforms/algebraic_numbers/chapter_03/build.py --jobs 3`.
 
 

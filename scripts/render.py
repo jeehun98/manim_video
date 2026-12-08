@@ -61,6 +61,7 @@ EPISODES["fermat01"] = ("episodes/fermat01_modularity/scene.py", "Shot01")
 EPISODES["mathlang01"] = ("episodes/mathlang01_formal_language/scene.py", "Shot01")
 EPISODES["sqrt01"] = ("episodes/sqrt01_root_existence/scene.py", "RootExistence")
 EPISODES["perspective01"] = ("episodes/perspective01_analysis_algebra/scene.py", "Shot01")
+EPISODES["ecc01"] = ("episodes/ecc01_geometry/scene.py", "EllipticCurveCryptography")
 EPISODES["fta01"] = ("episodes/fta01_complex_roots/scene.py", "Shot01")
 EPISODES["galois01"] = ("episodes/galois01_quintic/scene.py", "Shot01")
 EPISODES["invariant01"] = ("episodes/invariant01_fifteen/scene.py", "Shot01")
@@ -966,6 +967,28 @@ def main():
         if env.get("SQRT01_CORE_PREVIEW") == "1":
             command.append("--core-preview")
         subprocess.run(command, cwd=ROOT, check=True)
+    elif a.episode == "ecc01":
+        # Reset Manim's concatenated timestamps without re-encoding the video.
+        import av
+        from fractions import Fraction
+
+        with av.open(str(latest)) as source_video:
+            source_stream = source_video.streams.video[0]
+            packets = [packet for packet in source_video.demux(source_stream) if packet.dts is not None]
+            presentation_order = {pts: index for index, pts in
+                                  enumerate(sorted(packet.pts for packet in packets))}
+            if len(packets) != 5310 or len(presentation_order) != len(packets):
+                raise RuntimeError("Expected 5310 frames with distinct presentation timestamps")
+            decode_delay = round(-packets[0].dts * source_stream.time_base * 30)
+            with av.open(str(output), "w", options={"movflags": "+faststart"}) as target:
+                video = target.add_stream_from_template(source_stream)
+                for index, packet in enumerate(packets):
+                    packet.pts = presentation_order[packet.pts]
+                    packet.dts = index - decode_delay
+                    packet.duration = 1
+                    packet.time_base = Fraction(1, 30)
+                    packet.stream = video
+                    target.mux(packet)
     else:
         shutil.copy2(latest, output)
     if a.episode in ("mult01", "reggeom01", "reggeom01v"):
