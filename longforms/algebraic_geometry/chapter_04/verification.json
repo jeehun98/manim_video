@@ -1,0 +1,166 @@
+{
+  "duration_seconds": 100,
+  "frames": 3000,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    4,
+    13,
+    19,
+    25,
+    32,
+    37,
+    42,
+    50,
+    56,
+    62,
+    67,
+    71,
+    78,
+    82,
+    88,
+    93,
+    100
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -6.2833008,
+      "right": 6.2833008,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 2,
+      "left": -6.893066400000001,
+      "right": 6.893066400000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 3,
+      "left": -6.645214850000001,
+      "right": 6.645214850000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 4,
+      "left": -7.00791015,
+      "right": 7.00791015,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 5,
+      "left": -6.98203125,
+      "right": 6.98203125,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 6,
+      "left": -6.606640625000001,
+      "right": 6.606640625000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 7,
+      "left": -6.293164075,
+      "right": 6.293164075,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 8,
+      "left": -6.6890625,
+      "right": 6.6890625,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 9,
+      "left": -6.904785175000001,
+      "right": 6.904785175000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 10,
+      "left": -6.908398424999999,
+      "right": 6.908398424999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 11,
+      "left": -6.558300800000001,
+      "right": 6.558300800000001,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 12,
+      "left": -7.00390625,
+      "right": 7.00390625,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 13,
+      "left": -7.00791015,
+      "right": 7.00791015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 14,
+      "left": -4.9833008,
+      "right": 4.9833008,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 15,
+      "left": -7.2,
+      "right": 7.2,
+      "bottom": -4.059442583112564,
+      "top": -3.240557416887435
+    },
+    {
+      "sentence": 16,
+      "left": -6.30791015,
+      "right": 6.30791015,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 17,
+      "left": -6.853710924999999,
+      "right": 6.853710924999999,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    }
+  ],
+  "full_decode": "passed by build.py",
+  "cached_clip_source_hashes": "all 17 match current sources and concat manifest",
+  "math_checks": "math_checks.json; exact symbolic identities and lex Groebner basis verified with SymPy",
+  "source_sha256": {
+    "brief.md": "82f2dbc22516a8f826ea05db6a9d398f4f3d96c0cf6be8ebfab3e8b4249b1034",
+    "build.py": "747b18d879bd896d3404d90e92f8fc0d854bf4be2664f3a87eb734cff8c3b88a",
+    "captions.srt": "ce037a383d722d62597a7315b7c4099360953f4da363ce4aa6c851ef85d77f1b",
+    "math_checks.json": "df0586ae1840192a76744f1d06de5850978898a119dc551958aa86f387942fb3",
+    "narration.md": "108e2093b7838b2cb891c9aca04b3feecdf561a23b997d923a4c39cb7992b33d",
+    "README.md": "1085b76c7061c87d364f341d99e483e05eddc145f983185f2d87485266fb840e",
+    "scene.py": "5bcaed91c5e86b442c5e5ae00a4bef71f89fc88c53c585bcce3425b6e4ba3903",
+    "spec.md": "82f2dbc22516a8f826ea05db6a9d398f4f3d96c0cf6be8ebfab3e8b4249b1034",
+    "timing.json": "04259f31c732dab6a2296f9760a67ddbcebb26472be3b40c60d704469bd76b30",
+    "tts_script.txt": "66b296ec0b697f4f6a1c6a8d036fef88611f6441bdd20ebbdf60bdb26f4be351"
+  },
+  "output_sha256": "db80ba83a61b2266fc4ecff335f7f55d017531f0a5ac9251864844702276629b"
+}

@@ -1,0 +1,19 @@
+{
+  "plane_parametrizations": "(u,u+v,v), (u,u-v,v) satisfy homogeneous equations",
+  "intersection_direction": [
+    1,
+    1,
+    0
+  ],
+  "nonzero_scaling_positive_and_negative": "passed",
+  "direction_parameter_includes_vertical": true,
+  "antipodal_boundary_identification": true,
+  "affine_to_disk": "(x,y)/sqrt(1+x*x+y*y)",
+  "real_projective_plane": "nonzero triples modulo all nonzero real scalars",
+  "caption_center_y": -6,
+  "frame": [
+    1080,
+    1920
+  ],
+  "duration": 173
+}

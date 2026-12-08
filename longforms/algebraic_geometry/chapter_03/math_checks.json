@@ -1,0 +1,45 @@
+{
+  "residuals": {
+    "horizontal_identity": 1.7763568394002505e-15,
+    "vertical_identity": 1.7763568394002505e-15,
+    "shifted_circle": 3.1086244689504383e-15,
+    "equal_functions_on_circle": 8.881784197001252e-16
+  },
+  "product_examples": [
+    {
+      "point": [
+        2,
+        0
+      ],
+      "f": 0,
+      "g": -2,
+      "fg": 0
+    },
+    {
+      "point": [
+        0,
+        0
+      ],
+      "f": -4,
+      "g": 0,
+      "fg": 0
+    },
+    {
+      "point": [
+        1,
+        0
+      ],
+      "f": -3,
+      "g": -1,
+      "fg": 3
+    }
+  ],
+  "circle_center_counterexample": {
+    "p": 0,
+    "q": 4
+  },
+  "ideal_zero_locus_reason": "f,g are included in I; every af+bg vanishes on V(f,g), so V(I)=V(f,g).",
+  "coordinate_ring_circle": "R[C]=R[x,y]/(x^2+y^2-4)",
+  "nullstellensatz_condition": "algebraically closed k, ideals in k[x1,...,xn], I(V(I))=radical(I)",
+  "source": "https://stacks.math.columbia.edu/tag/00FS"
+}

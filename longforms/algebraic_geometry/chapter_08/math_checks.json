@@ -1,0 +1,42 @@
+{
+  "factor_theorem_examples": "passed",
+  "prime_divisibility_examples": "passed",
+  "composite_ideal_6_counterexample": [
+    2,
+    3
+  ],
+  "V6": [
+    2,
+    3
+  ],
+  "V10": [
+    2,
+    5
+  ],
+  "V30": [
+    2,
+    3,
+    5
+  ],
+  "V1": [],
+  "V0_displayed": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "D6_displayed": [
+    0,
+    5,
+    7,
+    11,
+    13
+  ],
+  "closed_intersection_and_union": "passed",
+  "structure_sheaf_basic_open": "O_X(D(6)) = Z[1/6]",
+  "prime_ideal_definition": "proper ideal in commutative unital ring",
+  "R_x_linear_primes": "Only some spectrum points; (0) and (x^2+1) are also prime"
+}

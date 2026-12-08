@@ -1,0 +1,122 @@
+{
+  "duration_seconds": 58,
+  "frames": 1740,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    2,
+    7,
+    14,
+    25,
+    32,
+    40,
+    49,
+    54,
+    58
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -2.8558594,
+      "right": 2.8558594,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.1665038999999995,
+      "right": 6.1665038999999995,
+      "bottom": -4.06484375,
+      "top": -3.2351562499999997
+    },
+    {
+      "sentence": 3,
+      "left": -7.00791015,
+      "right": 7.00791015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 4,
+      "left": -7.1979492249999995,
+      "right": 7.1979492249999995,
+      "bottom": -4.07470705,
+      "top": -3.22529295
+    },
+    {
+      "sentence": 5,
+      "left": -6.4829101499999995,
+      "right": 6.4829101499999995,
+      "bottom": -4.06396485,
+      "top": -3.2360351499999997
+    },
+    {
+      "sentence": 6,
+      "left": -6.898046875,
+      "right": 6.898046875,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 7,
+      "left": -6.7329101499999995,
+      "right": 6.7329101499999995,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 8,
+      "left": -5.7864258,
+      "right": 5.7864258,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 9,
+      "left": -4.6583008,
+      "right": 4.6583008,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    }
+  ],
+  "current_source_cache_matches": 9,
+  "full_decode": "passed by build.py",
+  "mathematics": {
+    "circle_line": {
+      "radius": 2,
+      "f": "x^2+y^2-4",
+      "g": "y-x",
+      "displayed_basis": [
+        "x^2-2",
+        "y-x"
+      ],
+      "ideals_equal": true,
+      "intersections": [
+        "(-sqrt(2),-sqrt(2))",
+        "(sqrt(2),sqrt(2))"
+      ]
+    },
+    "elliptic_addition": "(0,1)+(1,1)=(-1,-1)",
+    "ecdh_identity": "a(bP)=b(aP)=abP",
+    "spectrum": "Spec(Z) contains (0) and (p) for every positive prime p",
+    "arrows": "Research perspectives, not arbitrary bijections or an equivalence between every algebraic and geometric object"
+  },
+  "source_sha256": {
+    "brief.md": "d2376e92bd48d672f7b9c69d3135d4be424345aa4519ed82f74039605a9fe729",
+    "build.py": "a6d27178256a722ac5f5437de368939203d6ca93b8011911eb5a03cc2c973eb5",
+    "captions.srt": "fe3ae9faf5032fac504ac621e54033f46b418b8c489dfeea93649b959ab2f3c4",
+    "math_checks.json": "840d4093e1ba9e1cc4f8d9dd784f12d813480f982bac9abb7029d26756818056",
+    "math_utils.py": "2dd5adcb15ce48d9d5a2707fe5b769f11d8c23fe1fbafdbb7d6ab4e39aee8655",
+    "narration.md": "bbbb2ba1246c53b10372fdceaaaf3a8a75d05bc9f52fa3eac6af8919d9e3e389",
+    "README.md": "f0ea02aead9b96dbb84c21b7016921b69a1d297ef9568a7052e4d7434c433771",
+    "scene.py": "0d420f9cd5bb4d9a08a84fe22b6be1321bf1b744c88f5a7df9af4106a870ba97",
+    "spec.md": "d2376e92bd48d672f7b9c69d3135d4be424345aa4519ed82f74039605a9fe729",
+    "timing.json": "2565f98b50279443ddb657051de04817ca72dba627b69e340b93341681f11ac8",
+    "tts_script.txt": "24b185e66c68900894ecf850f0df76316f2e767dd2a22a461a5d27347faea3e2"
+  },
+  "output_sha256": "6365ff5b356da8f6648c653fd1a7027339156fa85701f1a5c719b6cc4d6a89b3"
+}

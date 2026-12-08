@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=대수기하학이란 무엇인가?｜직선과 원에서 타원곡선, 암호학과 스킴까지
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1463
+title=직선과 원에서 시작하는 대수기하학
+[CHAPTER]
+TIMEBASE=1/30
+START=1463
+END=4260
+title=왜 다항식을 사용하는가?
+[CHAPTER]
+TIMEBASE=1/30
+START=4260
+END=7046
+title=다항식으로 만드는 기하학적 공간
+[CHAPTER]
+TIMEBASE=1/30
+START=7046
+END=11394
+title=공간을 표현하는 이데알과 좌표환
+[CHAPTER]
+TIMEBASE=1/30
+START=11394
+END=14401
+title=기하학적 문제를 계산하는 방법
+[CHAPTER]
+TIMEBASE=1/30
+START=14401
+END=17112
+title=공간을 구성하는 수 체계의 변화
+[CHAPTER]
+TIMEBASE=1/30
+START=17112
+END=20068
+title=타원곡선 위에서 새로운 연산을 정의한다
+[CHAPTER]
+TIMEBASE=1/30
+START=20068
+END=23565
+title=유한한 기하학적 공간을 이용한 암호학
+[CHAPTER]
+TIMEBASE=1/30
+START=23565
+END=27527
+title=대수적 구조로부터 공간을 구성한다
+[CHAPTER]
+TIMEBASE=1/30
+START=27527
+END=29281
+title=대수와 기하 사이에서 발견하는 수학적 구조

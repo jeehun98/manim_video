@@ -615,3 +615,26 @@ longforms/<ID>_<slug>/
 ### 내적 Chapter 9 — 내적에서 발견한 공통 구조
 
 65초 · 16:9 · 확정 대본 9문장 · 7개 독립 씬. 소스: inner_product/chapter_09/. 렌더: py -3.12 longforms/inner_product/chapter_09/build.py. 출력: exports/inner_product_09_long.mp4 (음원 미제공으로 무음).
+
+
+- [대수기하학 · 0장 인트로](algebraic_geometry/chapter_00/README.md): 사용자 확정 7문장·48초, 7개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_00/build.py`.
+
+- [대수기하학 · 1장 왜 다항식을 사용하는가?](algebraic_geometry/chapter_01/README.md): 사용자 확정 15문장·93초, 15개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_01/build.py`.
+
+- [대수기하학 · 2장 다항식이 만들어 내는 기하학적 공간](algebraic_geometry/chapter_02/README.md): 사용자 확정 15문장·92초, 15개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_02/build.py`.
+
+- [대수기하학 · 3장 기하학적 공간에 대응하는 대수적 구조](algebraic_geometry/chapter_03/README.md): 사용자 확정 24문장·144초, 24개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_03/build.py`.
+
+- [대수기하학 · 4장 기하학적 문제를 계산하는 방법](algebraic_geometry/chapter_04/README.md): 사용자 확정 17문장·100초, 17개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_04/build.py`.
+
+- [대수기하학 · 5장 공간을 구성하는 수 체계의 변화](algebraic_geometry/chapter_05/README.md): 사용자 확정 16문장·90초, 16개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_05/build.py`.
+
+- [대수기하학 · 6장 기하학적 공간에서 새로운 연산을 정의한다](algebraic_geometry/chapter_06/README.md): 사용자 확정 16문장·98초, 16개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/algebraic_geometry/chapter_06/build.py`.
+
+- [대수기하학 · 7장 — 유한한 기하학적 공간을 이용한 암호학](algebraic_geometry/chapter_07/README.md): 확정 19문장·116초·16:9 1080p30·무음·전체 자막. `python longforms/algebraic_geometry/chapter_07/build.py`.
+
+- [대수기하학 · 8장 — 대수적 구조로부터 공간을 구성한다](algebraic_geometry/chapter_08/README.md): 확정 23문장·132초·16:9 1080p30·무음·전체 자막. `python longforms/algebraic_geometry/chapter_08/build.py`.
+
+- [대수기하학 · 9장 — 대수와 기하 사이에서 발견하는 수학적 구조](algebraic_geometry/chapter_09/README.md): 확정 9문장·58초·16:9 1080p30·무음·전체 자막. `python longforms/algebraic_geometry/chapter_09/build.py`.
+
+- [대수기하학 0–9장 음성 포함 통합 롱폼](algebraic_geometry/full_00_09/README.md): 번호별 MP3와 영상을 먼저 결합한 뒤 통합. 1080p30·음성·전체 자막·MP4 챕터·유튜브 설명. `python longforms/algebraic_geometry/full_00_09/build.py`.

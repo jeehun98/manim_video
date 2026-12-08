@@ -1,0 +1,25 @@
+{
+  "symbolic_identities": "all exactly verified with SymPy",
+  "groebner_basis_y_before_x": [
+    "-x**2 + y",
+    "x**4 + x**2 - 1"
+  ],
+  "real_intersections": [
+    [
+      -0.7861513777574233,
+      0.6180339887498949
+    ],
+    [
+      0.7861513777574233,
+      0.6180339887498949
+    ]
+  ],
+  "gaussian_solution": [
+    2,
+    1
+  ],
+  "elimination_steps": [
+    "x**2*y + x**2 - 1",
+    "x**4 + x**2 - 1"
+  ]
+}

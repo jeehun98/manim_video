@@ -1,0 +1,222 @@
+{
+  "duration_seconds": 144,
+  "frames": 4320,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    3,
+    10,
+    14,
+    21,
+    25,
+    32,
+    39,
+    47,
+    55,
+    62,
+    65,
+    70,
+    74,
+    79,
+    86,
+    90,
+    94,
+    103,
+    107,
+    117,
+    118,
+    126,
+    137,
+    144
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -3.9612304750000003,
+      "right": 3.9612304750000003,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.4347656,
+      "right": 6.4347656,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 3,
+      "left": -5.668164075,
+      "right": 5.668164075,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 4,
+      "left": -6.75791015,
+      "right": 6.75791015,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 5,
+      "left": -5.508300800000001,
+      "right": 5.508300800000001,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 6,
+      "left": -6.9915039,
+      "right": 6.9915039,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 7,
+      "left": -6.55791015,
+      "right": 6.55791015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 8,
+      "left": -6.911523450000002,
+      "right": 6.911523450000002,
+      "bottom": -4.072851575,
+      "top": -3.2271484249999998
+    },
+    {
+      "sentence": 9,
+      "left": -6.970800775,
+      "right": 6.970800775,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 10,
+      "left": -6.93291015,
+      "right": 6.93291015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 11,
+      "left": -4.612304675,
+      "right": 4.612304675,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 12,
+      "left": -5.3333008,
+      "right": 5.3333008,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 13,
+      "left": -5.793164075,
+      "right": 5.793164075,
+      "bottom": -3.8291015749999997,
+      "top": -3.470898425
+    },
+    {
+      "sentence": 14,
+      "left": -6.460546900000001,
+      "right": 6.460546900000001,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 15,
+      "left": -7.023046875,
+      "right": 7.023046875,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 16,
+      "left": -5.4333008000000005,
+      "right": 5.4333008000000005,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 17,
+      "left": -5.663281250000001,
+      "right": 5.663281250000001,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 18,
+      "left": -7.08291015,
+      "right": 7.08291015,
+      "bottom": -4.072851575,
+      "top": -3.2271484249999998
+    },
+    {
+      "sentence": 19,
+      "left": -4.918164075,
+      "right": 4.918164075,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 20,
+      "left": -7.08291015,
+      "right": 7.08291015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 21,
+      "left": -2.0833008,
+      "right": 2.0833008,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 22,
+      "left": -7.068164075000002,
+      "right": 7.068164075000002,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 23,
+      "left": -7.1079101499999995,
+      "right": 7.1079101499999995,
+      "bottom": -4.308984375,
+      "top": -2.9910156249999997
+    },
+    {
+      "sentence": 24,
+      "left": -6.836132825000002,
+      "right": 6.836132825000002,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    }
+  ],
+  "full_decode": "passed by build.py",
+  "cached_clip_source_hashes": "all 24 match current sources and concat manifest",
+  "math_checks": "math_checks.json",
+  "source_sha256": {
+    "brief.md": "6220db03ec042c65dfbb770a43e34b73887bd92453416e4b4e432ccd657dd4b3",
+    "build.py": "2f3ecd2b07473d78b4e8892272d52307251df081fe3521b5c9573c242748646f",
+    "captions.srt": "2c5a8bd25bde1655f138d9fc2ce123111acbc6bb9550a1f5510aebe19fe5994a",
+    "math_checks.json": "84310b20d76de716e8ed1a02ae54f6a9eee40e964ec24d34a95d947100980542",
+    "narration.md": "4b54acb1e75b6bd7e23a11b8055aa7b2381d725034df3f694b48b3d896b9d095",
+    "README.md": "4453c8c4dcfeb2f38d3a7b27789b4479cc9b49c8fb2a078ac6fd20acce342a1f",
+    "scene.py": "f1192c8e97918eb60a596f0c030f6da157a8768415af09f8a83f953f630645ef",
+    "spec.md": "6220db03ec042c65dfbb770a43e34b73887bd92453416e4b4e432ccd657dd4b3",
+    "timing.json": "18d38de6c271d2808fe3ef669268dbf01f89163c59db8aac8b7a7495ebc3ce0f",
+    "tts_script.txt": "b7bf0ee76bdbe5b57b6f8e9c7f80ca91d8d8b4c8070563c2b3d297022a50a89d"
+  },
+  "output_sha256": "806d5b15f8635d543dc5a128cac80d139e4f6269b61adfa70da03b0e7bb96902"
+}

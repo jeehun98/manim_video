@@ -1,0 +1,256 @@
+{
+  "duration_seconds": 116,
+  "frames": 3480,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    6,
+    13,
+    18,
+    24,
+    32,
+    38,
+    45,
+    50,
+    58,
+    61,
+    66,
+    72,
+    78,
+    83,
+    89,
+    97,
+    105,
+    109,
+    116
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -6.796289075000001,
+      "right": 6.796289075000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 2,
+      "left": -6.468164075000002,
+      "right": 6.468164075000002,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 3,
+      "left": -5.758300800000001,
+      "right": 5.758300800000001,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 4,
+      "left": -6.50791015,
+      "right": 6.50791015,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 5,
+      "left": -6.00791015,
+      "right": 6.00791015,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 6,
+      "left": -6.931835924999999,
+      "right": 6.931835924999999,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 7,
+      "left": -6.563574225,
+      "right": 6.563574225,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 8,
+      "left": -6.791113300000001,
+      "right": 6.791113300000001,
+      "bottom": -3.8216797,
+      "top": -3.4783203
+    },
+    {
+      "sentence": 9,
+      "left": -6.95791015,
+      "right": 6.95791015,
+      "bottom": -4.065234375,
+      "top": -3.2347656249999996
+    },
+    {
+      "sentence": 10,
+      "left": -3.2833008,
+      "right": 3.2833008,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 11,
+      "left": -6.748046875,
+      "right": 6.748046875,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 12,
+      "left": -6.8462890750000005,
+      "right": 6.8462890750000005,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 13,
+      "left": -6.089550775000001,
+      "right": 6.089550775000001,
+      "bottom": -4.064550775,
+      "top": -3.235449225
+    },
+    {
+      "sentence": 14,
+      "left": -5.919140625000001,
+      "right": 5.919140625000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 15,
+      "left": -6.532910149999999,
+      "right": 6.532910149999999,
+      "bottom": -4.064550775,
+      "top": -3.235449225
+    },
+    {
+      "sentence": 16,
+      "left": -6.782910149999999,
+      "right": 6.782910149999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 17,
+      "left": -6.733886725000001,
+      "right": 6.733886725000001,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 18,
+      "left": -4.7333008,
+      "right": 4.7333008,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 19,
+      "left": -6.912597650000001,
+      "right": 6.912597650000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    }
+  ],
+  "current_source_cache_matches": 19,
+  "full_decode": "passed by build.py",
+  "mathematics": {
+    "multiples": [
+      null,
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      null
+    ],
+    "order_P": 8,
+    "scalar_mul_matches_repeated_addition_through": 31,
+    "doubling_8P_16P": null,
+    "curve_counts_including_infinity": {
+      "5": 8,
+      "17": 14,
+      "97": 98
+    },
+    "alice_private": 3,
+    "bob_private": 2,
+    "A": [
+      1,
+      4
+    ],
+    "B": [
+      4,
+      1
+    ],
+    "alice_shared": [
+      4,
+      4
+    ],
+    "bob_shared": [
+      4,
+      4
+    ],
+    "complexity_counts": {
+      "16": {
+        "sequential": 15,
+        "doubling": 4
+      },
+      "256": {
+        "sequential": 255,
+        "doubling": 8
+      },
+      "65536": {
+        "sequential": 65535,
+        "doubling": 16
+      }
+    }
+  },
+  "source_sha256": {
+    "brief.md": "6a469f4a51246315c0945386e9680d50623708a41c3873edec25b22b5d23be90",
+    "build.py": "b267e2984b1538bf13818cbf8d3b4fbe86dc0ef83b252b39bbadac81574e6af7",
+    "captions.srt": "7a92c69a2e2ecc7bcb49c05035eaede269b16a4e6ff8afeb8b62fa3d6d42ae34",
+    "math_checks.json": "e1a9e18be0609cd6e4310ed858dfd6ecf606eb81820818c020df48e8203a0860",
+    "math_utils.py": "fbaaf0a6332cfa8af05088c3a1df93f0a8f87b12c7415234661771d228c22453",
+    "narration.md": "88d82911b7b5aea719264d5a1295826b3158c5a281263c29e3383f7616b417d0",
+    "README.md": "1bcf52514ec03e1fbc1df24e5898bf9099a2b2b9b7d1a525171e3dfeba8d3e21",
+    "scene.py": "c760fb3bed58d34d80a15b8f4ce51cedf327b326b396568d4b19e9f563b42d1f",
+    "spec.md": "6a469f4a51246315c0945386e9680d50623708a41c3873edec25b22b5d23be90",
+    "timing.json": "a1986d2da69c9ebc52360fd6aeb3965f422eef8fd350963829597f47e955494a",
+    "tts_script.txt": "52c92905c9a4e5c804aa2fbc6d7836dac5a0e4af215b359bd376dd2b3073458f"
+  },
+  "output_sha256": "4f88fb0b5e7b98bf13782080c6d62ab3c6b2d386b9fe135867b2ecf19ba7d029"
+}

@@ -1,0 +1,84 @@
+{
+  "duration_seconds": 48,
+  "frames": 1440,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    4,
+    8,
+    15,
+    20,
+    29,
+    39,
+    48
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -4.8161133000000005,
+      "right": 4.8161133000000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.293164075,
+      "right": 6.293164075,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 3,
+      "left": -6.3772460749999995,
+      "right": 6.3772460749999995,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 4,
+      "left": -6.162304675000001,
+      "right": 6.162304675000001,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 5,
+      "left": -7.065820325000002,
+      "right": 7.065820325000002,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 6,
+      "left": -6.719921875000001,
+      "right": 6.719921875000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 7,
+      "left": -6.481835924999999,
+      "right": 6.481835924999999,
+      "bottom": -4.065625,
+      "top": -3.234375
+    }
+  ],
+  "full_decode": "passed by build.py",
+  "representative_visual_checks": "shots 01-07; real/finite curve, addition, surfaces, elimination, spectrum and title",
+  "source_sha256": {
+    "brief.md": "c299af0673c9038a6a9a24374368c57a872ebff629bd783c4f14a5a2146ae478",
+    "build.py": "ad7809f98efeae7e258d3260a8d2999bdf0e493479e77e7ca73690a749f6247e",
+    "captions.srt": "41e79e0d5ecec2659915a38b8fe3d3df168672ebc8d330c4339de1ce69e4eace",
+    "narration.md": "9ff3e6e5abfa79dc4b610aeb1679b090a372a3d070195840d89b101edc9ec7e4",
+    "README.md": "6ed8e869585202d952f0f242403500e0e41499f5778dd7ca0f437f8b56141cb2",
+    "scene.py": "f4f42d10461e1a89aff26f84edd32e52c84a6c3ef759d127eecd170798eb9579",
+    "spec.md": "c299af0673c9038a6a9a24374368c57a872ebff629bd783c4f14a5a2146ae478",
+    "timing.json": "003886ca6cc90ae61f8497faca175c1637ee85b6989c8cdeee7ba03e090b2944",
+    "tts_script.txt": "4d14917f061c6bea324c48553b33d64a400b56ea8ffd0e43f3b77e295533720f"
+  },
+  "output_sha256": "64e28f5448ba53aec8865ae93016c548a9c3f5f79dd31979b4d24eb43656b843"
+}

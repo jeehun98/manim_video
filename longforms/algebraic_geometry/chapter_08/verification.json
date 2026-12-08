@@ -1,0 +1,256 @@
+{
+  "duration_seconds": 132,
+  "frames": 3960,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    4,
+    8,
+    12,
+    19,
+    24,
+    29,
+    32,
+    39,
+    45,
+    50,
+    56,
+    60,
+    65,
+    73,
+    79,
+    86,
+    89,
+    97,
+    104,
+    112,
+    118,
+    127,
+    132
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -5.5411133,
+      "right": 5.5411133,
+      "bottom": -3.8210937499999997,
+      "top": -3.47890625
+    },
+    {
+      "sentence": 2,
+      "left": -4.8319336,
+      "right": 4.8319336,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 3,
+      "left": -5.60439455,
+      "right": 5.60439455,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 4,
+      "left": -6.70791015,
+      "right": 6.70791015,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 5,
+      "left": -6.758300800000001,
+      "right": 6.758300800000001,
+      "bottom": -3.8305664249999998,
+      "top": -3.469433575
+    },
+    {
+      "sentence": 6,
+      "left": -7.0569336,
+      "right": 7.0569336,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 7,
+      "left": -4.743164075,
+      "right": 4.743164075,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 8,
+      "left": -6.782910149999999,
+      "right": 6.782910149999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 9,
+      "left": -6.525292974999999,
+      "right": 6.525292974999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 10,
+      "left": -5.8583008,
+      "right": 5.8583008,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 11,
+      "left": -7.2,
+      "right": 7.2,
+      "bottom": -4.06608801114849,
+      "top": -3.23391198885151
+    },
+    {
+      "sentence": 12,
+      "left": -4.7583008,
+      "right": 4.7583008,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 13,
+      "left": -6.3931640750000005,
+      "right": 6.3931640750000005,
+      "bottom": -3.82353515,
+      "top": -3.4764648499999997
+    },
+    {
+      "sentence": 14,
+      "left": -6.70791015,
+      "right": 6.70791015,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 15,
+      "left": -7.030468750000001,
+      "right": 7.030468750000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 16,
+      "left": -6.719238300000001,
+      "right": 6.719238300000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 17,
+      "left": -4.1362304750000005,
+      "right": 4.1362304750000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 18,
+      "left": -6.970214850000001,
+      "right": 6.970214850000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 19,
+      "left": -7.063183575,
+      "right": 7.063183575,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 20,
+      "left": -6.8665039,
+      "right": 6.8665039,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 21,
+      "left": -6.955273424999999,
+      "right": 6.955273424999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 22,
+      "left": -6.987597650000001,
+      "right": 6.987597650000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 23,
+      "left": -6.533300800000001,
+      "right": 6.533300800000001,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    }
+  ],
+  "current_source_cache_matches": 23,
+  "full_decode": "passed by build.py",
+  "mathematics": {
+    "factor_theorem_examples": "passed",
+    "prime_divisibility_examples": "passed",
+    "composite_ideal_6_counterexample": [
+      2,
+      3
+    ],
+    "V6": [
+      2,
+      3
+    ],
+    "V10": [
+      2,
+      5
+    ],
+    "V30": [
+      2,
+      3,
+      5
+    ],
+    "V1": [],
+    "V0_displayed": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "D6_displayed": [
+      0,
+      5,
+      7,
+      11,
+      13
+    ],
+    "closed_intersection_and_union": "passed",
+    "structure_sheaf_basic_open": "O_X(D(6)) = Z[1/6]",
+    "prime_ideal_definition": "proper ideal in commutative unital ring",
+    "R_x_linear_primes": "Only some spectrum points; (0) and (x^2+1) are also prime"
+  },
+  "source_sha256": {
+    "brief.md": "d48a11f8ee22b9f929a477e10fab7f896a2786207509df6fc297ee1fdfe2d542",
+    "build.py": "2b901fa69f0833dab2a9e93614d0f98038bd9695f58197a91538a688f52003a1",
+    "captions.srt": "1e38ea6f7fc76894e18f5b9d83b50190a3ce8e4108154ba48cc33bfe0b215b13",
+    "math_checks.json": "d5a5b6ebbc9bffdeaddbe57c69bf5d1e743cac9f0281e08df3b0a16fa4a03129",
+    "math_utils.py": "4d8e9e1bad43dae2b436cf3b457e52277cd694982884e59335582da5f91fde35",
+    "narration.md": "781703eb4c7b2d05974b626e0c87ea46057fa962aa47419a3e4f668be7242a48",
+    "README.md": "6fa97bf2bf10367b61338e2d14d6425af5a47966896ff89685114777749479cb",
+    "scene.py": "eaf47a2a6621794e1892938bd484ca31c5514eb386fc185f9d34c1130c0c8dfb",
+    "spec.md": "d48a11f8ee22b9f929a477e10fab7f896a2786207509df6fc297ee1fdfe2d542",
+    "timing.json": "667a86169b286115c8d1f2dd64eaff09de124167324651142714d824443368d8",
+    "tts_script.txt": "e0d149eace8404aa164df73d687d5eecd72e519a41ca0edcbb9a6309ff68757d"
+  },
+  "output_sha256": "7f9419c0d48a3d11826e18d7e97910b53da241b92692a250c69466929472189f"
+}

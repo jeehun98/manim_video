@@ -1,0 +1,20 @@
+{
+  "circle_line": {
+    "radius": 2,
+    "f": "x^2+y^2-4",
+    "g": "y-x",
+    "displayed_basis": [
+      "x^2-2",
+      "y-x"
+    ],
+    "ideals_equal": true,
+    "intersections": [
+      "(-sqrt(2),-sqrt(2))",
+      "(sqrt(2),sqrt(2))"
+    ]
+  },
+  "elliptic_addition": "(0,1)+(1,1)=(-1,-1)",
+  "ecdh_identity": "a(bP)=b(aP)=abP",
+  "spectrum": "Spec(Z) contains (0) and (p) for every positive prime p",
+  "arrows": "Research perspectives, not arbitrary bijections or an equivalence between every algebraic and geometric object"
+}

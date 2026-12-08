@@ -1,0 +1,74 @@
+{
+  "multiples": [
+    null,
+    [
+      0,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      0,
+      4
+    ],
+    null
+  ],
+  "order_P": 8,
+  "scalar_mul_matches_repeated_addition_through": 31,
+  "doubling_8P_16P": null,
+  "curve_counts_including_infinity": {
+    "5": 8,
+    "17": 14,
+    "97": 98
+  },
+  "alice_private": 3,
+  "bob_private": 2,
+  "A": [
+    1,
+    4
+  ],
+  "B": [
+    4,
+    1
+  ],
+  "alice_shared": [
+    4,
+    4
+  ],
+  "bob_shared": [
+    4,
+    4
+  ],
+  "complexity_counts": {
+    "16": {
+      "sequential": 15,
+      "doubling": 4
+    },
+    "256": {
+      "sequential": 255,
+      "doubling": 8
+    },
+    "65536": {
+      "sequential": 65535,
+      "doubling": 16
+    }
+  }
+}

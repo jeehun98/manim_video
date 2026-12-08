@@ -2621,3 +2621,5 @@ python scripts/render.py riemann01
 ### born01 — 벡터의 정사영에서 양자 측정 확률까지
 
 167초 · 9:16 · 1080×1920 · 30fps · 무음. 실제 소스와 확정 대본: episodes/born01_projection_probability/. 실행: py -3.12 scripts/render.py born01 (--preview는 전체 저해상도 출력). 대표 씬은 py -3.12 episodes/born01_projection_probability/build.py --preview --scene 04. 최종 출력: exports/born01_short.mp4.
+
+- [무한원점과 무한원선](episodes/projective01_infinity_line/README.md): 확정 30문장·173초·9:16 1080p30·무음·전체 자막. `python scripts/render.py projective01`.

@@ -1,0 +1,158 @@
+{
+  "duration_seconds": 90,
+  "frames": 2700,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    4,
+    9,
+    12,
+    19,
+    25,
+    28,
+    34,
+    40,
+    46,
+    54,
+    60,
+    66,
+    73,
+    78,
+    84,
+    90
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -5.6911133000000005,
+      "right": 5.6911133000000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.1163086,
+      "right": 6.1163086,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 3,
+      "left": -5.087304700000001,
+      "right": 5.087304700000001,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 4,
+      "left": -6.486425775000001,
+      "right": 6.486425775000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 5,
+      "left": -6.95820315,
+      "right": 6.95820315,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 6,
+      "left": -4.0583008000000005,
+      "right": 4.0583008000000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 7,
+      "left": -6.80791015,
+      "right": 6.80791015,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 8,
+      "left": -6.467968750000001,
+      "right": 6.467968750000001,
+      "bottom": -3.8282226749999997,
+      "top": -3.471777325
+    },
+    {
+      "sentence": 9,
+      "left": -6.407910149999999,
+      "right": 6.407910149999999,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 10,
+      "left": -6.660351575000002,
+      "right": 6.660351575000002,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 11,
+      "left": -6.933886725000001,
+      "right": 6.933886725000001,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 12,
+      "left": -6.494238275,
+      "right": 6.494238275,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 13,
+      "left": -7.182812500000001,
+      "right": 7.182812500000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 14,
+      "left": -7.0310547,
+      "right": 7.0310547,
+      "bottom": -3.8305664249999998,
+      "top": -3.469433575
+    },
+    {
+      "sentence": 15,
+      "left": -6.554101549999999,
+      "right": 6.554101549999999,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 16,
+      "left": -6.928906250000001,
+      "right": 6.928906250000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    }
+  ],
+  "full_decode": "passed by build.py",
+  "cached_clip_source_hashes": "all 16 match current sources and concat manifest",
+  "math_checks": "math_checks.json; exhaustive finite field enumeration, inverse table and intersection checks",
+  "source_sha256": {
+    "brief.md": "512d71bcea48166ff7f9818c1b5f9d98ed20a40c9c3292239c4c4af32e5881b3",
+    "build.py": "9629ceb1b2e7d895e4519bf500b92edb6d8bef536cbfcedbf5c917b9224931d0",
+    "captions.srt": "f673957d3faa151391c2816719e205b8d9f6b40579a25fa12cccf426d6440ebb",
+    "math_checks.json": "15d3096f87c5e453167974282f09e0fa5c1e0c3818d345115aafc3dd38b01dca",
+    "narration.md": "d9dd31e9be4f2899904485733285d7a78f8e76d1f717d7e5fc38cb58d880d7fb",
+    "README.md": "37d4b9ba362defb7315d7010414e6fa6a3425390a87cce280bf2bbc0bd56f714",
+    "scene.py": "066049e01bf0fdd0e78a85a9e73f7d8abda859810b743def685dae3d5578ef3f",
+    "spec.md": "512d71bcea48166ff7f9818c1b5f9d98ed20a40c9c3292239c4c4af32e5881b3",
+    "timing.json": "f0abd2c6d59196a5c519faccb55010e416f63ba4619c5a43ba691f653a7b5112",
+    "tts_script.txt": "9c60f8301caa65cd4981accd5d9588a814cbd01213f4cb9bab00d1434848dfee"
+  },
+  "output_sha256": "a9b6b0bfafafb3a1454325af87131bf29b35956aeb176113120d0d8bea56da64"
+}

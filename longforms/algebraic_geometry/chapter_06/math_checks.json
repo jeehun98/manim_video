@@ -1,0 +1,76 @@
+{
+  "real_addition": {
+    "P": [
+      0,
+      1
+    ],
+    "Q": [
+      1,
+      1
+    ],
+    "R": [
+      -1,
+      1
+    ],
+    "sum": [
+      -1,
+      -1
+    ]
+  },
+  "real_doubling_Q": {
+    "slope": 1,
+    "tangent": "y=x",
+    "third_intersection": [
+      -1,
+      -1
+    ],
+    "double": [
+      -1,
+      1
+    ]
+  },
+  "discriminant": -368,
+  "discriminant_mod5": 2,
+  "finite_cyclic_group_points": [
+    null,
+    [
+      0,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "all_64_pairs_match_cyclic_addition_mod8": true,
+  "finite_sum_P_Q": [
+    4,
+    4
+  ],
+  "finite_double_Q": [
+    4,
+    1
+  ],
+  "affine_points": 7,
+  "total_group_points": 8
+}

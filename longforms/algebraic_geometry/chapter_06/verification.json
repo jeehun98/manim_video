@@ -1,0 +1,234 @@
+{
+  "duration_seconds": 98,
+  "frames": 2940,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "sentence_ends": [
+    4,
+    11,
+    18,
+    21,
+    24,
+    31,
+    37,
+    44,
+    51,
+    56,
+    60,
+    69,
+    76,
+    87,
+    94,
+    98
+  ],
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -6.20820315,
+      "right": 6.20820315,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.75546875,
+      "right": 6.75546875,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 3,
+      "left": -6.364648425,
+      "right": 6.364648425,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 4,
+      "left": -4.3931640750000005,
+      "right": 4.3931640750000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 5,
+      "left": -4.0583008000000005,
+      "right": 4.0583008000000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 6,
+      "left": -6.998046875,
+      "right": 6.998046875,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 7,
+      "left": -6.707714825,
+      "right": 6.707714825,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 8,
+      "left": -6.607226575000002,
+      "right": 6.607226575000002,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 9,
+      "left": -6.343261725000001,
+      "right": 6.343261725000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 10,
+      "left": -6.118164075,
+      "right": 6.118164075,
+      "bottom": -3.8216797,
+      "top": -3.4783203
+    },
+    {
+      "sentence": 11,
+      "left": -5.1833008000000005,
+      "right": 5.1833008000000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 12,
+      "left": -6.795996100000001,
+      "right": 6.795996100000001,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 13,
+      "left": -6.407910149999999,
+      "right": 6.407910149999999,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 14,
+      "left": -7.00791015,
+      "right": 7.00791015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 15,
+      "left": -6.964648425,
+      "right": 6.964648425,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 16,
+      "left": -5.1605469,
+      "right": 5.1605469,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    }
+  ],
+  "current_source_cache_matches": 16,
+  "full_decode": "passed by build.py",
+  "mathematics": {
+    "real_addition": {
+      "P": [
+        0,
+        1
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "R": [
+        -1,
+        1
+      ],
+      "sum": [
+        -1,
+        -1
+      ]
+    },
+    "real_doubling_Q": {
+      "slope": 1,
+      "tangent": "y=x",
+      "third_intersection": [
+        -1,
+        -1
+      ],
+      "double": [
+        -1,
+        1
+      ]
+    },
+    "discriminant": -368,
+    "discriminant_mod5": 2,
+    "finite_cyclic_group_points": [
+      null,
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "all_64_pairs_match_cyclic_addition_mod8": true,
+    "finite_sum_P_Q": [
+      4,
+      4
+    ],
+    "finite_double_Q": [
+      4,
+      1
+    ],
+    "affine_points": 7,
+    "total_group_points": 8
+  },
+  "source_sha256": {
+    "brief.md": "8abdbff7afa5e5d6f78bbf29f78d67bcf794c20ef4aa7d4e4b94642865b0d29d",
+    "build.py": "f94d00e73287bc7e2cbc8ff1760f6fa4a32d87aaa040e25308225e20af776c30",
+    "captions.srt": "ed4179cc7d623bfb6ad83211b33ed0b5cf17addcc64115f9ebd98687da0464b6",
+    "math_checks.json": "a3696d66f183e32e11826cc97422002e11336acd58716138b6d3e8048de1b0c0",
+    "math_utils.py": "37c7d0fde72f3b2acac59cd8e6bdc3ed854f7466ebd306460056e528a1364144",
+    "narration.md": "9076fe1337024bd33bb68b18753448f6f0775a04d1dc903e51bf18823a295de1",
+    "README.md": "8a20251b60fa5999dd4a172ff7c730c8e24386e1e2ed398a6bd368ba4a22cc8a",
+    "scene.py": "e7d0e465145c78e7cef7073bd94b4d49dafa61037b0ec30101975f94e2736755",
+    "spec.md": "8abdbff7afa5e5d6f78bbf29f78d67bcf794c20ef4aa7d4e4b94642865b0d29d",
+    "timing.json": "04b5975db0817cebc11d55a754d0b4d8226ff5024fab63c43a5009585be26eb4",
+    "tts_script.txt": "0db43bbac77c4cbf6857a66b0d6f44b3d36af27721cf9e7407500c243b6cd4a8"
+  },
+  "output_sha256": "3ed35e70d0fc9c3b777d8ea7e029abbaf4d1d9e1ffe5e57b260cc3c9dffbe07f"
+}
