@@ -1,0 +1,246 @@
+{
+  "duration": 145,
+  "frames": 4350,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "caption_coverage_seconds": 145,
+  "sentence_count": 25,
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 4,
+      "left": -5.4293945500000005,
+      "right": 5.4293945500000005,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 2,
+      "start": 4,
+      "end": 9,
+      "left": -6.458300800000001,
+      "right": 6.458300800000001,
+      "bottom": -3.8209961000000003,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 3,
+      "start": 9,
+      "end": 16,
+      "left": -6.281054675,
+      "right": 6.281054675,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 4,
+      "start": 16,
+      "end": 25,
+      "left": -6.690234375,
+      "right": 6.690234375,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 5,
+      "start": 25,
+      "end": 28,
+      "left": -4.0543945500000005,
+      "right": 4.0543945500000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 6,
+      "start": 28,
+      "end": 35,
+      "left": -6.716601575000002,
+      "right": 6.716601575000002,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 7,
+      "start": 35,
+      "end": 40,
+      "left": -6.025195325,
+      "right": 6.025195325,
+      "bottom": -3.8209961000000003,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 8,
+      "start": 40,
+      "end": 46,
+      "left": -6.457910150000001,
+      "right": 6.45791015,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 9,
+      "start": 46,
+      "end": 51,
+      "left": -6.0355469,
+      "right": 6.0355469,
+      "bottom": -3.8214843750000003,
+      "top": -3.478515625
+    },
+    {
+      "sentence": 10,
+      "start": 51,
+      "end": 54,
+      "left": -4.2332031500000005,
+      "right": 4.2332031500000005,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 11,
+      "start": 54,
+      "end": 60,
+      "left": -6.824023450000002,
+      "right": 6.824023450000002,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 12,
+      "start": 60,
+      "end": 65,
+      "left": -6.386914075,
+      "right": 6.386914075,
+      "bottom": -3.8209961000000003,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 13,
+      "start": 65,
+      "end": 72,
+      "left": -6.358886725,
+      "right": 6.358886725,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 14,
+      "start": 72,
+      "end": 76,
+      "left": -4.7333008,
+      "right": 4.7333008,
+      "bottom": -3.8201172,
+      "top": -3.4798827999999995
+    },
+    {
+      "sentence": 15,
+      "start": 76,
+      "end": 81,
+      "left": -6.468164075000001,
+      "right": 6.468164075000001,
+      "bottom": -3.823144525,
+      "top": -3.476855475
+    },
+    {
+      "sentence": 16,
+      "start": 81,
+      "end": 90,
+      "left": -6.444824225000001,
+      "right": 6.444824225000001,
+      "bottom": -4.065234375,
+      "top": -3.2347656249999996
+    },
+    {
+      "sentence": 17,
+      "start": 90,
+      "end": 94,
+      "left": -4.960546900000001,
+      "right": 4.960546900000001,
+      "bottom": -3.8224609500000004,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 18,
+      "start": 94,
+      "end": 97,
+      "left": -4.2333008,
+      "right": 4.2333008,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 19,
+      "start": 97,
+      "end": 106,
+      "left": -6.8165039,
+      "right": 6.8165039,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 20,
+      "start": 106,
+      "end": 112,
+      "left": -6.733886725000001,
+      "right": 6.733886725000001,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 21,
+      "start": 112,
+      "end": 120,
+      "left": -6.126171875,
+      "right": 6.126171875,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 22,
+      "start": 120,
+      "end": 125,
+      "left": -5.9583007750000005,
+      "right": 5.9583007750000005,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 23,
+      "start": 125,
+      "end": 130,
+      "left": -6.1105469,
+      "right": 6.1105469,
+      "bottom": -3.8228515750000005,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 24,
+      "start": 130,
+      "end": 138,
+      "left": -6.6039062500000005,
+      "right": 6.6039062500000005,
+      "bottom": -4.065234375,
+      "top": -3.2347656249999996
+    },
+    {
+      "sentence": 25,
+      "start": 138,
+      "end": 145,
+      "left": -6.507910150000001,
+      "right": 6.50791015,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    }
+  ],
+  "sources": {
+    "longforms\\conformal_mapping\\chapter_04\\scene.py": "94356479997c8fd14ff841685f1fb2e25b9ab3660b9b4330d80d9dce6c6635fb",
+    "longforms\\conformal_mapping\\chapter_04\\build.py": "915c901099a7f73e68d302268ddbdead579410f0befe036bc3f68c0efe76d7ea",
+    "longforms\\conformal_mapping\\chapter_04\\timing.json": "79ae09d400546b2646c2901b98a33fd62dea28bb6ba79abeb1b14271d14c6142",
+    "longforms\\conformal_mapping\\chapter_04\\captions.srt": "104fe994776cbf23f4ee632b405d179443fd0951f9af10cc525cd718aae24069",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "longforms\\conformal_mapping\\geometry.py": "1cb010d28c11aef0cc8a0b03c907b2dc28f3bc59191c463732235c485d80a938"
+  },
+  "output_sha256": "72593bedfaa253dc1f600d07ae074d9257b775b7f53aa8fcb00f74e1cfa86fb4"
+}

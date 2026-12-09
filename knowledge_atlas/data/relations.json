@@ -2672,5 +2672,575 @@
     "provenance": "literature_review",
     "questions": [],
     "reviewNote": "2026-12-07: DLMF §1.18(i)–(ii)를 읽고 직교성 외에 정규화와 완비성이 필요함을 검토."
+  },
+  {
+    "id": "algebraic-geometry--related_to--algebraic-set",
+    "source": "algebraic-geometry",
+    "target": "algebraic-set",
+    "type": "related_to",
+    "directed": true,
+    "description": "다항방정식의 해집합을 기하학의 대상으로 연구한다.",
+    "conditions": "고전적 아핀 대수기하 범위.",
+    "evidence": "공통 영점과 이데알의 대응.",
+    "limitations": "대수기하학 전체가 점집합 연구로 환원되지는 않는다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§§2.2, 2.4",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §§2.2, 2.4 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "affine-space--related_to--algebraic-set",
+    "source": "affine-space",
+    "target": "algebraic-set",
+    "type": "related_to",
+    "directed": true,
+    "description": "공통 영점은 아핀 좌표 공간의 부분집합이다.",
+    "conditions": "체 위의 유한 변수 다항식.",
+    "evidence": "V(I)의 정의.",
+    "limitations": "모든 부분집합이 대수적이지는 않다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "polynomial-ring--related_to--ideal",
+    "source": "polynomial-ring",
+    "target": "ideal",
+    "type": "related_to",
+    "directed": true,
+    "description": "다항식 관계들은 다항식환의 이데알로 묶는다.",
+    "conditions": "가환 계수환과 유한 변수.",
+    "evidence": "생성 이데알의 영점은 생성 다항식들의 공통 영점이다.",
+    "limitations": "생성원은 유일하지 않다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ideal--representation--algebraic-set",
+    "source": "ideal",
+    "target": "algebraic-set",
+    "type": "representation",
+    "directed": true,
+    "description": "이데알 I는 공통 영점 V(I)를 정의한다.",
+    "conditions": "복소수체 위의 다항식환.",
+    "evidence": "V(I)는 I의 모든 다항식이 사라지는 점들.",
+    "limitations": "서로 다른 이데알이 같은 점집합을 정의할 수 있다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§§2.2.19–24, 2.4.6",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §§2.2.19–24, 2.4.6 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "algebraic-set--representation--coordinate-ring",
+    "source": "algebraic-set",
+    "target": "coordinate-ring",
+    "type": "representation",
+    "directed": true,
+    "description": "점집합 위의 다항식 함수를 좌표환으로 기록한다.",
+    "conditions": "X의 소멸 이데알 I(X)로 몫을 취한다.",
+    "evidence": "다항식의 차이가 X에서 사라지면 같은 함수를 준다.",
+    "limitations": "임의의 정의 이데알 I로 나눈 환은 비영 멱영원을 남길 수 있다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2.24; §2.4.6–9",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2.24; §2.4.6–9 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ideal--specialization--radical-ideal",
+    "source": "ideal",
+    "target": "radical-ideal",
+    "type": "specialization",
+    "directed": true,
+    "description": "근기 이데알은 이데알의 특별한 종류다.",
+    "conditions": "f의 거듭제곱이 속하면 f도 속한다.",
+    "evidence": "근기의 정의.",
+    "limitations": "일반 이데알은 근기 이데알일 필요가 없다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2.19–21",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2.19–21 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ideal--specialization--maximal-ideal",
+    "source": "ideal",
+    "target": "maximal-ideal",
+    "type": "specialization",
+    "directed": true,
+    "description": "극대이데알은 포함 관계에서 극대인 진이데알이다.",
+    "conditions": "가환 단위원환.",
+    "evidence": "점에서 평가한 사상의 핵이 극대이데알인 예.",
+    "limitations": "극대와 최대 이데알을 혼동하지 않는다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§§2.3.1, 2.4.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §§2.3.1, 2.4.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "hilbert-nullstellensatz--related_to--radical-ideal",
+    "source": "hilbert-nullstellensatz",
+    "target": "radical-ideal",
+    "type": "related_to",
+    "directed": true,
+    "description": "공통 영점에서 사라지는 다항식은 원래 이데알의 근기를 이룬다.",
+    "conditions": "I⊆C[x₁,…,xₙ].",
+    "evidence": "강한 영점정리의 거듭제곱 포함 결론.",
+    "limitations": "실수체에서는 같은 식을 그대로 적용할 수 없다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.4.6–9",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.4.6–9 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "hilbert-nullstellensatz--related_to--maximal-ideal",
+    "source": "hilbert-nullstellensatz",
+    "target": "maximal-ideal",
+    "type": "related_to",
+    "directed": true,
+    "description": "복소수 좌표점은 다항식환의 극대이데알과 일대일 대응한다.",
+    "conditions": "C 위의 유한 변수 다항식환.",
+    "evidence": "평가 사상의 핵 (x₁−a₁,…,xₙ−aₙ).",
+    "limitations": "일반 체의 유리점과 모든 극대이데알이 대응하지는 않는다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.4.1–4",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.4.1–4 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "algebraic-set--specialization--affine-variety",
+    "source": "algebraic-set",
+    "target": "affine-variety",
+    "type": "specialization",
+    "directed": true,
+    "description": "기약인 비공집합에 한정하면 여기서 정의한 아핀 다양체가 된다.",
+    "conditions": "복소수체와 기약성 관례.",
+    "evidence": "소이데알과 기약 영점집합의 대응.",
+    "limitations": "variety의 용어 관례는 문헌마다 다르다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2.23–24",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2.23–24 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "prime-ideal--representation--affine-variety",
+    "source": "prime-ideal",
+    "target": "affine-variety",
+    "type": "representation",
+    "directed": true,
+    "description": "복소수 다항식환의 소이데알 P가 기약 영점집합 V(P)를 결정한다.",
+    "conditions": "P는 진 소이데알, 계수체 C.",
+    "evidence": "소이데알과 기약 아핀 영점집합의 대응.",
+    "limitations": "일반 환의 소이데알을 고전적 좌표점 하나와 동일시하지 않는다.",
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "sourceLocator": "§2.2.23–24; §2.4.9",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §2.2.23–24; §2.4.9 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ring--representation--ring-spectrum",
+    "source": "ring",
+    "target": "ring-spectrum",
+    "type": "representation",
+    "directed": true,
+    "description": "환에서 소이데알들의 위상 공간을 구성한다.",
+    "conditions": "가환 단위원환.",
+    "evidence": "Spec R와 V(I)의 정의.",
+    "limitations": "위상 공간만으로 원래 환 전체를 복원할 수는 없다.",
+    "sourceIds": [
+      "ref-stacks-spectrum"
+    ],
+    "sourceLocator": "Definition 10.17.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 10.17.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "prime-ideal--representation--ring-spectrum",
+    "source": "prime-ideal",
+    "target": "ring-spectrum",
+    "type": "representation",
+    "directed": true,
+    "description": "각 소이데알이 스펙트럼의 점 하나다.",
+    "conditions": "가환 단위원환의 모든 소이데알.",
+    "evidence": "Spec R의 점 정의.",
+    "limitations": "극대이데알뿐 아니라 일반점도 포함한다.",
+    "sourceIds": [
+      "ref-stacks-spectrum"
+    ],
+    "sourceLocator": "Definition 10.17.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 10.17.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ring-spectrum--related_to--zariski-topology",
+    "source": "ring-spectrum",
+    "target": "zariski-topology",
+    "type": "related_to",
+    "directed": true,
+    "description": "V(I)를 닫힌집합으로 두어 스펙트럼의 위상을 정한다.",
+    "conditions": "I는 R의 이데알.",
+    "evidence": "V(I)의 합집합·교집합 성질.",
+    "limitations": "유클리드 거리나 하우스도르프 성질을 전제하지 않는다.",
+    "sourceIds": [
+      "ref-stacks-spectrum"
+    ],
+    "sourceLocator": "Lemma 10.17.2 (9)–(11)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Lemma 10.17.2 (9)–(11) 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "topological-space--specialization--ring-spectrum",
+    "source": "topological-space",
+    "target": "ring-spectrum",
+    "type": "specialization",
+    "directed": true,
+    "description": "자리스키 위상을 가진 Spec R은 위상 공간이다.",
+    "conditions": "가환 단위원환.",
+    "evidence": "V(I)가 닫힌집합 공리를 만족한다.",
+    "limitations": "구조층을 추가하기 전에는 아핀 스킴 전체가 아니다.",
+    "sourceIds": [
+      "ref-stacks-spectrum"
+    ],
+    "sourceLocator": "Definition 10.17.1; Lemma 10.17.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 10.17.1; Lemma 10.17.2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "localization--related_to--structure-sheaf",
+    "source": "localization",
+    "target": "structure-sheaf",
+    "type": "related_to",
+    "directed": true,
+    "description": "기본 열린집합의 함수환을 국소화로 구성한다.",
+    "conditions": "D(f)⊆Spec R.",
+    "evidence": "D(f)의 절단은 R_f이고 점의 줄기는 R_p.",
+    "limitations": "일반 열린집합을 언제나 단일 R_f로 표현할 수는 없다.",
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "sourceLocator": "§26.5, standard opens and structure sheaf",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26.5, standard opens and structure sheaf 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "ring-spectrum--related_to--affine-scheme",
+    "source": "ring-spectrum",
+    "target": "affine-scheme",
+    "type": "related_to",
+    "directed": true,
+    "description": "스펙트럼에 구조층을 함께 부여하면 아핀 스킴을 얻는다.",
+    "conditions": "표준 구조층을 사용한다.",
+    "evidence": "Spec R의 국소환 달린 공간 구성.",
+    "limitations": "임의의 층을 붙인다고 아핀 스킴이 되지는 않는다.",
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "sourceLocator": "Definition 26.5.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 26.5.3 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "structure-sheaf--related_to--affine-scheme",
+    "source": "structure-sheaf",
+    "target": "affine-scheme",
+    "type": "related_to",
+    "directed": true,
+    "description": "구조층은 아핀 스킴의 국소 대수 정보를 담는다.",
+    "conditions": "표준 구조층과 스펙트럼의 조합.",
+    "evidence": "구조층의 줄기는 국소환.",
+    "limitations": "점들의 집합만으로는 충분하지 않다.",
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "sourceLocator": "§26.5; Definition 26.5.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26.5; Definition 26.5.3 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "affine-scheme--generalization--scheme",
+    "source": "affine-scheme",
+    "target": "scheme",
+    "type": "generalization",
+    "directed": true,
+    "description": "아핀 스킴을 열린 영역에서 호환되게 붙이는 관점으로 일반 스킴으로 확장한다.",
+    "conditions": "겹침의 동형과 코사이클 조건.",
+    "evidence": "스킴의 붙이기 보조정리.",
+    "limitations": "일반 스킴이 하나의 환의 스펙트럼일 필요는 없다.",
+    "sourceIds": [
+      "ref-stacks-gluing"
+    ],
+    "sourceLocator": "Lemmas 26.14.1–2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Lemmas 26.14.1–2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "algebraic-geometry--related_to--scheme",
+    "source": "algebraic-geometry",
+    "target": "scheme",
+    "type": "related_to",
+    "directed": true,
+    "description": "스킴은 현대 대수기하의 공간 개념을 제공한다.",
+    "conditions": "국소적으로 아핀 스킴인 국소환 달린 공간.",
+    "evidence": "아핀 구성과 스킴의 붙이기.",
+    "limitations": "고전적 복소수 점집합과 동일한 개념이 아니다.",
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "sourceLocator": "§26.5, Definition 26.5.3",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26.5, Definition 26.5.3 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "projective-geometry--related_to--real-projective-plane",
+    "source": "projective-geometry",
+    "target": "real-projective-plane",
+    "type": "related_to",
+    "directed": true,
+    "description": "실수 사영평면은 사영기하학의 기본 모형이다.",
+    "conditions": "실수체와 2차원 사영 공간.",
+    "evidence": "원점을 지나는 직선들을 점으로 정의한다.",
+    "limitations": "사영기하학은 실수 2차원에만 한정되지 않는다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26a, Definition 26.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26a, Definition 26.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "homogeneous-coordinates--representation--real-projective-plane",
+    "source": "homogeneous-coordinates",
+    "target": "real-projective-plane",
+    "type": "representation",
+    "directed": true,
+    "description": "비영 실수 삼중항을 공통 배수까지 동일시하여 사영점을 표시한다.",
+    "conditions": "배율 λ≠0, (X,Y,Z)≠0.",
+    "evidence": "동차좌표의 정의.",
+    "limitations": "[0:0:0]은 사영점이 아니다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "Definition 26.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 26.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "affine-space--related_to--real-projective-plane",
+    "source": "affine-space",
+    "target": "real-projective-plane",
+    "type": "related_to",
+    "directed": true,
+    "description": "실수 아핀 평면은 Z≠0 좌표 영역으로 들어간다.",
+    "conditions": "k=R, n=2; (x,y)↦[x:y:1].",
+    "evidence": "Z≠0이면 X/Z,Y/Z로 복귀한다.",
+    "limitations": "아핀 영역의 선택은 사영적으로 고유하지 않다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26a after Definition 26.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26a after Definition 26.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "homogeneous-coordinates--representation--point-at-infinity",
+    "source": "homogeneous-coordinates",
+    "target": "point-at-infinity",
+    "type": "representation",
+    "directed": true,
+    "description": "Z=0인 비영 좌표는 선택한 아핀 영역 바깥의 점을 표현한다.",
+    "conditions": "아핀 영역 Z≠0을 선택.",
+    "evidence": "[X:Y:0]의 동차 비율.",
+    "limitations": "무한대라는 실수 값을 좌표에 대입하는 것이 아니다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26a after Definition 26.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26a after Definition 26.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "point-at-infinity--related_to--line-at-infinity",
+    "source": "point-at-infinity",
+    "target": "line-at-infinity",
+    "type": "related_to",
+    "directed": true,
+    "description": "선택한 아핀 평면의 모든 무한원점이 Z=0 직선을 이룬다.",
+    "conditions": "(X,Y)≠(0,0), 공통 비영 배수 동일시.",
+    "evidence": "무한원선의 정의.",
+    "limitations": "유한 기울기 [1:m:0]만으로는 수직 방향 [0:1:0]을 빠뜨린다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "Definition 26.2; §26a line at infinity",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 26.2; §26a line at infinity 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "projective-line--specialization--line-at-infinity",
+    "source": "projective-line",
+    "target": "line-at-infinity",
+    "type": "specialization",
+    "directed": true,
+    "description": "Z=0인 직선은 실수 사영직선의 한 실현이다.",
+    "conditions": "사영평면과 선택한 아핀 좌표 영역.",
+    "evidence": "[X:Y:0]를 [X:Y]와 대응시킨다.",
+    "limitations": "특별한 위치는 좌표 영역 선택에 의존한다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26a, Definition 26.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26a, Definition 26.2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "line-at-infinity--related_to--real-projective-plane",
+    "source": "line-at-infinity",
+    "target": "real-projective-plane",
+    "type": "related_to",
+    "directed": true,
+    "description": "아핀 영역과 그 여집합인 무한원선이 사영평면을 이룬다.",
+    "conditions": "Z≠0 영역과 Z=0 영역의 분할.",
+    "evidence": "동차좌표의 두 경우.",
+    "limitations": "단순한 원판과는 다르며 원판 모형의 경계 대척점을 동일시한다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26a, Definition 26.1 and diagram 26.1",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26a, Definition 26.1 and diagram 26.1 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "projective-line--related_to--point-at-infinity",
+    "source": "projective-line",
+    "target": "point-at-infinity",
+    "type": "related_to",
+    "directed": true,
+    "description": "서로 다른 평행 아핀 직선의 사영적 완성은 같은 무한원점에서 만난다.",
+    "conditions": "같은 방향의 서로 다른 실수 아핀 직선.",
+    "evidence": "사영직선 두 개의 유일한 교점.",
+    "limitations": "임의의 두 직선이 무한원점에서 만나는 것은 아니다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "Fact 26.4 and parallel-line discussion",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Fact 26.4 and parallel-line discussion 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "projective-duality--related_to--projective-line",
+    "source": "projective-duality",
+    "target": "projective-line",
+    "type": "related_to",
+    "directed": true,
+    "description": "점과 직선을 바꾸는 쌍대성은 입사 관계의 역할도 뒤바꾼다.",
+    "conditions": "좌표와 표준 비퇴화 쌍선형 형식을 선택.",
+    "evidence": "[a:b:c]와 aX+bY+cZ=0의 대응.",
+    "limitations": "내재적으로는 원래 공간과 쌍대 공간 사이의 대응이다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "§26b Duality",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: §26b Duality 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "algebraic-geometry--related_to--projective-geometry",
+    "source": "algebraic-geometry",
+    "target": "projective-geometry",
+    "type": "related_to",
+    "directed": true,
+    "description": "동차 다항식과 사영 공간을 통해 대수적 곡선을 연구한다.",
+    "conditions": "여기서는 사영 공간의 일차방정식에 한정한 연결을 검토.",
+    "evidence": "사영직선은 동차 일차방정식의 해집합이다.",
+    "limitations": "모든 차수의 교점 정리나 베주 정리까지 검증한 관계는 아니다.",
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "sourceLocator": "Definition 26.2",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "questions": [],
+    "reviewNote": "2026-12-08: Definition 26.2 원문을 읽고 이 관계의 조건과 한계를 검토."
   }
 ]

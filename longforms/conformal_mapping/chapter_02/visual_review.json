@@ -1,0 +1,31 @@
+{
+  "reviewed": true,
+  "representative_scenes": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "checks": [
+    "caption legibility and bounds",
+    "separate input and quotient planes",
+    "Cauchy-Riemann sign convention",
+    "actual and linear local circle comparison",
+    "zero-derivative exception",
+    "symmetric-region overlap",
+    "excluded cut and inverse branch",
+    "first and last transition states"
+  ],
+  "contact_sheets": [
+    "media/conformal_mapping_chapter02/final/contact_a.jpg",
+    "media/conformal_mapping_chapter02/final/contact_b.jpg",
+    "media/conformal_mapping_chapter02/final/final_check.jpg"
+  ]
+}

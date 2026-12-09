@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "reviewed_scenes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "images": [
+    "media/conformal_mapping_chapter06/final/review/start.png",
+    "media/conformal_mapping_chapter06/final/review/middle.png",
+    "media/conformal_mapping_chapter06/final/review/ending.png",
+    "media/conformal_mapping_chapter06/final/review/corrected.png"
+  ],
+  "checks": [
+    "caption separation and bounds",
+    "fixed temperatures during deformation",
+    "orthogonal flow and normal flux diagram",
+    "nonpreserved flux magnitude",
+    "58.65 degree inverse example",
+    "corrected scene 03 and 09 spacing"
+  ],
+  "source_sha256": "d6a3c32bd08ab923a5f26d1931339339afbd77ec18af8c3b3b2bcae366ad769b"
+}

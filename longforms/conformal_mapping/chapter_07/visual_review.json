@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "reviewed_scenes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "images": [
+    "media/conformal_mapping_chapter07/final/review/start.png",
+    "media/conformal_mapping_chapter07/final/review/middle.png",
+    "media/conformal_mapping_chapter07/final/review/ending.png"
+  ],
+  "checks": [
+    "long three-line captions remain in frame",
+    "exact conformal grids and angle markers",
+    "contraction remains inside domain",
+    "annulus loop remains around hole",
+    "condition and calculation distinction",
+    "forward arrow label sin z and inverse label arcsin w",
+    "final heat map and caption separation"
+  ],
+  "source_sha256": "116e560e3c1e0cb48511cf8402f1bbf31f5c5dc9cf125f2e1038fe30eac3c1f1"
+}

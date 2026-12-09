@@ -1,0 +1,208 @@
+{
+  "duration": 128,
+  "frames": 3840,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "caption_coverage_seconds": 128,
+  "sentence_count": 20,
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 8,
+      "left": -5.58291015,
+      "right": 5.58291015,
+      "bottom": -4.072851575,
+      "top": -3.2271484249999998
+    },
+    {
+      "sentence": 2,
+      "start": 8,
+      "end": 14,
+      "left": -6.358886725000001,
+      "right": 6.358886725000001,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 3,
+      "start": 14,
+      "end": 22,
+      "left": -6.3128906250000005,
+      "right": 6.3128906250000005,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 4,
+      "start": 22,
+      "end": 26,
+      "left": -5.4355469,
+      "right": 5.4355469,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 5,
+      "start": 26,
+      "end": 31,
+      "left": -6.708300800000001,
+      "right": 6.708300800000001,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 6,
+      "start": 31,
+      "end": 34,
+      "left": -2.8583008000000003,
+      "right": 2.8583008000000003,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 7,
+      "start": 34,
+      "end": 40,
+      "left": -6.7329101499999995,
+      "right": 6.7329101499999995,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 8,
+      "start": 40,
+      "end": 46,
+      "left": -6.675292975,
+      "right": 6.675292975,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    },
+    {
+      "sentence": 9,
+      "start": 46,
+      "end": 55,
+      "left": -6.289843749999999,
+      "right": 6.289843749999999,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 10,
+      "start": 55,
+      "end": 60,
+      "left": -6.059863275,
+      "right": 6.059863275,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 11,
+      "start": 60,
+      "end": 67,
+      "left": -6.854101549999999,
+      "right": 6.854101549999999,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 12,
+      "start": 67,
+      "end": 74,
+      "left": -6.589746100000001,
+      "right": 6.589746100000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 13,
+      "start": 74,
+      "end": 83,
+      "left": -6.731347650000001,
+      "right": 6.731347650000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 14,
+      "start": 83,
+      "end": 88,
+      "left": -6.145605475,
+      "right": 6.145605475,
+      "bottom": -4.065234375,
+      "top": -3.2347656249999996
+    },
+    {
+      "sentence": 15,
+      "start": 88,
+      "end": 95,
+      "left": -6.33291015,
+      "right": 6.33291015,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    },
+    {
+      "sentence": 16,
+      "start": 95,
+      "end": 103,
+      "left": -5.919921875,
+      "right": 5.919921875,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    },
+    {
+      "sentence": 17,
+      "start": 103,
+      "end": 107,
+      "left": -5.9852539,
+      "right": 5.9852539,
+      "bottom": -3.822851575,
+      "top": -3.4771484249999998
+    },
+    {
+      "sentence": 18,
+      "start": 107,
+      "end": 114,
+      "left": -6.6410156250000005,
+      "right": 6.6410156250000005,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 19,
+      "start": 114,
+      "end": 119,
+      "left": -6.10791015,
+      "right": 6.1079101499999995,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    },
+    {
+      "sentence": 20,
+      "start": 119,
+      "end": 128,
+      "left": -6.6546875000000005,
+      "right": 6.6546875000000005,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    }
+  ],
+  "sources": {
+    "longforms\\conformal_mapping\\chapter_06\\scene.py": "d6a3c32bd08ab923a5f26d1931339339afbd77ec18af8c3b3b2bcae366ad769b",
+    "longforms\\conformal_mapping\\chapter_06\\build.py": "dd28b0abe6951fda338cda6bafb6a604db432ecf449336f1761666716c03c54b",
+    "longforms\\conformal_mapping\\chapter_06\\timing.json": "2d9cc35b8c4c42c1904c885a654b114c6bfe9d6deb38aea418b1fee1a4d5149c",
+    "longforms\\conformal_mapping\\chapter_06\\captions.srt": "9eaca2f857c34ce57fbc09ecdeecd64c3ebf0755ff16fd0bdcdbce4eff4468c2",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "longforms\\conformal_mapping\\geometry.py": "1cb010d28c11aef0cc8a0b03c907b2dc28f3bc59191c463732235c485d80a938"
+  },
+  "output_sha256": "d9b50c509c76f02a873e89bc0682bc36e2b8553e8808b497a73d776ccf043d5e",
+  "math_checks": [
+    "transported temperature",
+    "finite difference PDE and gradient",
+    "insulating normal flux",
+    "inverse temperature example",
+    "variable flux magnitude"
+  ]
+}

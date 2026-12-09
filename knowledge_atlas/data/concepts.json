@@ -2483,8 +2483,13 @@
     "type": "Concept",
     "domain": "추상대수와 정수론",
     "description": "덧셈에서 아벨군을 이루고 곱셈이 결합법칙과 분배법칙을 만족하는 대수 구조",
-    "tags": [],
-    "sourceIds": [],
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-spectrum",
+      "ref-stacks-affine-schemes"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -2579,8 +2584,12 @@
     "type": "Concept",
     "domain": "기하와 위상",
     "description": "열린집합들의 모임을 정해 연속성을 다룰 수 있게 한 공간",
-    "tags": [],
-    "sourceIds": [],
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-spectrum"
+    ],
     "learningStatus": "unassessed",
     "questions": []
   },
@@ -4682,9 +4691,12 @@
     "type": "Structure",
     "domain": "추상대수와 정수론",
     "description": "정해진 계수환 위의 다항식들을 덧셈과 곱셈으로 다루는 환. 대본에서는 유리수 계수 다항식을 사용한다.",
-    "tags": [],
+    "tags": [
+      "대수기하학"
+    ],
     "sourceIds": [
-      "src-transcendental-05"
+      "src-transcendental-05",
+      "ref-mit-algebraic-geometry"
     ],
     "learningStatus": "unassessed",
     "questions": []
@@ -5174,10 +5186,12 @@
     "domain": "추상대수와 정수론",
     "description": "가환환 R의 덧셈 부분군 I 중 임의의 r∈R와 x∈I에 대해 rx∈I를 만족하는 것. 정수환의 곱셈적 산술을 원소보다 큰 대상으로 확장한다.",
     "tags": [
-      "대수적 정수론"
+      "대수적 정수론",
+      "대수기하학"
     ],
     "sourceIds": [
-      "ref-ant-conrad"
+      "ref-ant-conrad",
+      "ref-mit-algebraic-geometry"
     ],
     "learningStatus": "unassessed",
     "questions": [],
@@ -5246,16 +5260,19 @@
     "id": "prime-ideal",
     "name": "소이데알",
     "aliases": [
-      "Prime Ideal"
+      "Prime Ideal",
+      "소 이데알"
     ],
     "type": "Structure",
     "domain": "추상대수와 정수론",
     "description": "가환환의 진이데알 P 중 ab∈P이면 a∈P 또는 b∈P인 것. 이차체 정수환의 비영 소이데알은 극대이데알이다.",
     "tags": [
-      "대수적 정수론"
+      "대수적 정수론",
+      "대수기하학"
     ],
     "sourceIds": [
-      "ref-ant-conrad"
+      "ref-ant-conrad",
+      "ref-stacks-spectrum"
     ],
     "learningStatus": "unassessed",
     "questions": [],
@@ -6629,5 +6646,428 @@
     "questions": [
       "확률 정규화와 물리적 확률 해석은 어떤 점에서 다른가?"
     ]
+  },
+  {
+    "id": "algebraic-geometry",
+    "name": "대수기하학",
+    "aliases": [
+      "Algebraic geometry",
+      "대수기하"
+    ],
+    "type": "Concept",
+    "domain": "대수기하학",
+    "description": "다항방정식으로 정의한 공간과 그 위의 함수·대수 구조를 함께 연구하며, 스킴을 통해 공간의 범위를 확장하는 분야.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry",
+      "ref-stacks-affine-schemes",
+      "src-ag-coordinate-ring",
+      "src-ag-spectrum"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "affine-space",
+    "name": "아핀 공간",
+    "aliases": [
+      "Affine space"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "체 k 위의 좌표 공간 kⁿ. 여기서는 좌표를 고른 아핀 공간을 다룬다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathbb A^n(k)=k^n"
+  },
+  {
+    "id": "algebraic-set",
+    "name": "아핀 대수적 집합",
+    "aliases": [
+      "Affine algebraic set",
+      "대수적 집합"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "다항식들의 공통 영점 집합. 이 항목은 기약성을 요구하지 않는다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry",
+      "src-ag-coordinate-ring"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "V(I)=\\{p\\in k^n:f(p)=0\\ (f\\in I)\\}"
+  },
+  {
+    "id": "affine-variety",
+    "name": "아핀 대수다양체",
+    "aliases": [
+      "Affine variety",
+      "아핀 다양체"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "여기서는 복소수체 위의 비어 있지 않은 기약 아핀 대수적 집합을 뜻한다. 문헌에 따라 다양체가 가약 집합도 포함하므로 정의를 구분한다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "coordinate-ring",
+    "name": "좌표환",
+    "aliases": [
+      "Coordinate ring",
+      "좌표 대수"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "대수적 집합 X 위에서 같은 값을 갖는 다항식을 동일시한 환. 점집합의 좌표환은 소멸 이데알 I(X)로 나눈다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry",
+      "src-ag-coordinate-ring"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "k[X]=k[x_1,\\ldots,x_n]/I(X)"
+  },
+  {
+    "id": "radical-ideal",
+    "name": "근기 이데알",
+    "aliases": [
+      "Radical ideal",
+      "근기"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "어떤 원소의 양의 정수 거듭제곱이 속하면 그 원소 자체도 속하는 이데알.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\sqrt I=\\{f:f^m\\in I\\text{ for some }m\\ge1\\}"
+  },
+  {
+    "id": "maximal-ideal",
+    "name": "극대이데알",
+    "aliases": [
+      "Maximal ideal",
+      "극대 이데알"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "자신과 전체 환 사이에 다른 이데알이 없는 진이데알.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "hilbert-nullstellensatz",
+    "name": "힐베르트 영점정리",
+    "aliases": [
+      "Hilbert Nullstellensatz",
+      "힐베르트의 영점정리",
+      "영점정리"
+    ],
+    "type": "Theorem",
+    "domain": "대수기하학",
+    "description": "대수적으로 닫힌 체에서 다항식 영점과 이데알을 연결한다. 여기서 검토한 문헌과 관계는 복소수체 위로 범위를 한정한다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-algebraic-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "I(V(I))=\\sqrt I\\quad(I\\subseteq\\mathbb C[x_1,\\ldots,x_n])"
+  },
+  {
+    "id": "ring-spectrum",
+    "name": "환의 스펙트럼",
+    "aliases": [
+      "Spectrum of a ring",
+      "Spec",
+      "소 스펙트럼"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "가환 단위원환의 모든 소이데알을 점으로 삼고 자리스키 위상을 부여한 공간. 극대이데알만의 집합과 구분한다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-spectrum",
+      "src-ag-spectrum"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\operatorname{Spec}R=\\{\\mathfrak p\\subset R:\\mathfrak p\\text{ prime}\\}"
+  },
+  {
+    "id": "zariski-topology",
+    "name": "자리스키 위상",
+    "aliases": [
+      "Zariski topology"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "스펙트럼에서 이데알을 포함하는 소이데알들의 집합 V(I)를 닫힌집합으로 정한 위상. 고전적 아핀 공간에서는 다항식의 공통 영점들이 닫힌집합이다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-spectrum",
+      "ref-mit-algebraic-geometry",
+      "src-ag-spectrum"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "localization",
+    "name": "환의 국소화",
+    "aliases": [
+      "Localization",
+      "국소화"
+    ],
+    "type": "Method",
+    "domain": "대수기하학",
+    "description": "곱셈적으로 닫힌 집합의 원소들을 가역으로 만드는 환 구성. 특히 R_f는 f의 거듭제곱들을 가역으로 만든다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "R_f=R[1/f]"
+  },
+  {
+    "id": "structure-sheaf",
+    "name": "구조층",
+    "aliases": [
+      "Structure sheaf"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "열린 영역별 함수환과 제한 사상을 담는 층. Spec R에서는 기본 열린집합 D(f)에 R_f를 대응시킨다.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathcal O_{\\operatorname{Spec}R}(D(f))\\cong R_f"
+  },
+  {
+    "id": "affine-scheme",
+    "name": "아핀 스킴",
+    "aliases": [
+      "Affine scheme"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "가환 단위원환 R의 스펙트럼에 구조층을 함께 부여한 국소환 달린 공간과 동형인 대상.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-affine-schemes"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "(\\operatorname{Spec}R,\\mathcal O_{\\operatorname{Spec}R})"
+  },
+  {
+    "id": "scheme",
+    "name": "스킴",
+    "aliases": [
+      "Scheme"
+    ],
+    "type": "Structure",
+    "domain": "대수기하학",
+    "description": "각 점이 아핀 스킴과 동형인 열린 근방을 갖는 국소환 달린 공간.",
+    "tags": [
+      "대수기하학"
+    ],
+    "sourceIds": [
+      "ref-stacks-affine-schemes",
+      "ref-stacks-gluing"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "projective-geometry",
+    "name": "사영기하학",
+    "aliases": [
+      "Projective geometry",
+      "사영기하"
+    ],
+    "type": "Concept",
+    "domain": "사영기하학",
+    "description": "사영 공간의 점·직선과 입사 관계를 연구하는 기하학. 아핀 좌표계를 고르면 무한원점으로 평행선의 방향을 표현할 수 있다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry",
+      "src-projective-infinity"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "homogeneous-coordinates",
+    "name": "동차좌표",
+    "aliases": [
+      "Homogeneous coordinates"
+    ],
+    "type": "Method",
+    "domain": "사영기하학",
+    "description": "영벡터가 아닌 좌표 튜플을 0 아닌 공통 배수까지 동일시하여 사영점을 표현한다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry",
+      "src-projective-infinity"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "[X:Y:Z]=[\\lambda X:\\lambda Y:\\lambda Z],\\quad\\lambda\\ne0"
+  },
+  {
+    "id": "real-projective-plane",
+    "name": "실수 사영평면",
+    "aliases": [
+      "Real projective plane",
+      "사영평면",
+      "RP2"
+    ],
+    "type": "Structure",
+    "domain": "사영기하학",
+    "description": "실수 3차원 공간의 원점을 지나는 직선들을 점으로 삼은 공간. 원판 모형에서는 경계의 대척점을 동일시해야 한다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry",
+      "src-projective-infinity"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathbb {RP}^2=(\\mathbb R^3\\setminus\\{0\\})/\\mathbb R^\\times"
+  },
+  {
+    "id": "projective-line",
+    "name": "실수 사영직선",
+    "aliases": [
+      "Real projective line",
+      "사영직선",
+      "RP1"
+    ],
+    "type": "Structure",
+    "domain": "사영기하학",
+    "description": "실수 2차원 공간의 원점을 지나는 직선들의 집합. 사영평면 안에서는 비영 동차 일차방정식 하나의 해집합으로 실현된다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\mathbb {RP}^1=(\\mathbb R^2\\setminus\\{0\\})/\\mathbb R^\\times"
+  },
+  {
+    "id": "point-at-infinity",
+    "name": "무한원점",
+    "aliases": [
+      "Point at infinity",
+      "무한원 점"
+    ],
+    "type": "Concept",
+    "domain": "사영기하학",
+    "description": "선택한 아핀 좌표 영역의 바깥에 있는 사영점. Z≠0 영역을 고르면 [X:Y:0]이며, 반대 방향을 동일시한 직선의 방향에 대응한다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry",
+      "src-projective-infinity"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
+  },
+  {
+    "id": "line-at-infinity",
+    "name": "무한원선",
+    "aliases": [
+      "Line at infinity"
+    ],
+    "type": "Structure",
+    "domain": "사영기하학",
+    "description": "실수 사영평면에서 선택한 아핀 평면의 여집합인 사영직선 Z=0. 기울기가 없는 수직 방향도 포함한다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry",
+      "src-projective-infinity"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [],
+    "formula": "\\ell_\\infty=\\{[X:Y:0]:(X,Y)\\ne(0,0)\\}\\cong\\mathbb {RP}^1"
+  },
+  {
+    "id": "projective-duality",
+    "name": "사영 쌍대성",
+    "aliases": [
+      "Projective duality",
+      "점과 직선의 쌍대성"
+    ],
+    "type": "Idea",
+    "domain": "사영기하학",
+    "description": "점과 직선의 역할을 뒤바꾸며 입사 관계를 보존하는 쌍대 구조. 좌표와 표준 쌍선형 형식을 선택하면 [a:b:c]와 aX+bY+cZ=0을 대응시킨다.",
+    "tags": [
+      "사영기하학"
+    ],
+    "sourceIds": [
+      "ref-mit-projective-geometry"
+    ],
+    "learningStatus": "unassessed",
+    "questions": []
   }
 ]
