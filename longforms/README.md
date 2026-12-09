@@ -1,3 +1,7 @@
+## 등각사상 0–7장 음성 통합 롱폼
+
+[제작 자료](conformal_mapping/full_00_07/README.md): 15분 45.2초, 1080p30, 번호별 MP3 결합, MP4 챕터·통합 SRT·유튜브 설명문. `python longforms/conformal_mapping/full_00_07/build.py`
+
 ## 등각사상 7장
 
 `conformal_mapping/chapter_07/`: 리만 사상 정리와 공간을 바꾸어 문제를 푸는 수학, 105초. `python longforms/conformal_mapping/chapter_07/build.py`

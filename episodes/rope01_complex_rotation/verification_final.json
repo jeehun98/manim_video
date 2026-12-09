@@ -1,0 +1,186 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\rope01_short.mp4",
+  "duration": 107,
+  "frames": 3210,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\rope01\\final\\c30e07c1bde81235d81dd93a41a68fb672aed5ae75736724af1ccb3211540a4a\\RopeFilm\\RopeFilm.mp4"
+  ],
+  "caption_policy": "Two balanced text cards, each shown for half the sentence interval",
+  "caption_transitions": [
+    {
+      "sentence": 1,
+      "card": 0,
+      "expected": 0.0,
+      "actual": 0.0
+    },
+    {
+      "sentence": 1,
+      "card": 1,
+      "expected": 3.5,
+      "actual": 3.5
+    },
+    {
+      "sentence": 2,
+      "card": 0,
+      "expected": 7.0,
+      "actual": 7.0
+    },
+    {
+      "sentence": 3,
+      "card": 0,
+      "expected": 11.0,
+      "actual": 11.0
+    },
+    {
+      "sentence": 4,
+      "card": 0,
+      "expected": 16.0,
+      "actual": 16.0
+    },
+    {
+      "sentence": 4,
+      "card": 1,
+      "expected": 20.0,
+      "actual": 20.0
+    },
+    {
+      "sentence": 5,
+      "card": 0,
+      "expected": 24.0,
+      "actual": 24.0
+    },
+    {
+      "sentence": 5,
+      "card": 1,
+      "expected": 27.5,
+      "actual": 27.5
+    },
+    {
+      "sentence": 6,
+      "card": 0,
+      "expected": 31.0,
+      "actual": 31.0
+    },
+    {
+      "sentence": 7,
+      "card": 0,
+      "expected": 36.0,
+      "actual": 36.0
+    },
+    {
+      "sentence": 7,
+      "card": 1,
+      "expected": 39.0,
+      "actual": 39.0
+    },
+    {
+      "sentence": 8,
+      "card": 0,
+      "expected": 42.0,
+      "actual": 42.0
+    },
+    {
+      "sentence": 8,
+      "card": 1,
+      "expected": 45.5,
+      "actual": 45.5
+    },
+    {
+      "sentence": 9,
+      "card": 0,
+      "expected": 49.0,
+      "actual": 49.0
+    },
+    {
+      "sentence": 10,
+      "card": 0,
+      "expected": 52.0,
+      "actual": 52.0
+    },
+    {
+      "sentence": 11,
+      "card": 0,
+      "expected": 57.0,
+      "actual": 57.0
+    },
+    {
+      "sentence": 11,
+      "card": 1,
+      "expected": 60.0,
+      "actual": 60.0
+    },
+    {
+      "sentence": 12,
+      "card": 0,
+      "expected": 63.0,
+      "actual": 63.0
+    },
+    {
+      "sentence": 12,
+      "card": 1,
+      "expected": 66.5,
+      "actual": 66.5
+    },
+    {
+      "sentence": 13,
+      "card": 0,
+      "expected": 70.0,
+      "actual": 70.0
+    },
+    {
+      "sentence": 14,
+      "card": 0,
+      "expected": 75.0,
+      "actual": 75.0
+    },
+    {
+      "sentence": 14,
+      "card": 1,
+      "expected": 79.5,
+      "actual": 79.5
+    },
+    {
+      "sentence": 15,
+      "card": 0,
+      "expected": 84.0,
+      "actual": 84.0
+    },
+    {
+      "sentence": 15,
+      "card": 1,
+      "expected": 87.5,
+      "actual": 87.5
+    },
+    {
+      "sentence": 16,
+      "card": 0,
+      "expected": 91.0,
+      "actual": 91.0
+    },
+    {
+      "sentence": 17,
+      "card": 0,
+      "expected": 96.0,
+      "actual": 96.0
+    },
+    {
+      "sentence": 18,
+      "card": 0,
+      "expected": 100.0,
+      "actual": 100.0
+    },
+    {
+      "sentence": 18,
+      "card": 1,
+      "expected": 103.5,
+      "actual": 103.5
+    }
+  ],
+  "full_decode_passed": true,
+  "sha256": "8a3d2c3efa137d680077c442772a3c25abaf6b0ea650105958a6eac07be29d80"
+}
