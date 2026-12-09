@@ -2623,3 +2623,10 @@ python scripts/render.py riemann01
 167초 · 9:16 · 1080×1920 · 30fps · 무음. 실제 소스와 확정 대본: episodes/born01_projection_probability/. 실행: py -3.12 scripts/render.py born01 (--preview는 전체 저해상도 출력). 대표 씬은 py -3.12 episodes/born01_projection_probability/build.py --preview --scene 04. 최종 출력: exports/born01_short.mp4.
 
 - [무한원점과 무한원선](episodes/projective01_infinity_line/README.md): 확정 30문장·173초·9:16 1080p30·무음·전체 자막. `python scripts/render.py projective01`.
+
+### 복소함수로 구현하는 유체 시뮬레이션
+
+- 소스와 대본: [episodes/complex_flow01](episodes/complex_flow01)
+- 미리보기: `python scripts/render.py complexflow01 --preview`
+- 최종 렌더: `python scripts/render.py complexflow01` → `exports/complexflow01.mp4`
+- 9:16, 2분 53초, 한국어 자막 내장, 무음.

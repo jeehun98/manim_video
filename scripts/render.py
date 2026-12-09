@@ -267,6 +267,7 @@ EPISODES["science12"] = ("episodes/science12_neutrino_telescope/scene.py", "Neut
 EPISODES["science13"] = ("episodes/science13_ligo_interferometer/scene.py", "LIGOInterferometerDiscovery")
 EPISODES["science14"] = ("episodes/science14_attosecond_pulses/scene.py", "AttosecondPulseDiscovery")
 EPISODES["science15"] = ("episodes/science15_hopfield_memory/scene.py", "HopfieldMemoryDiscovery")
+EPISODES["complexflow01"] = ("episodes/complex_flow01/scene.py", "ComplexFlowShort")
 EPISODES["science16"] = ("episodes/science16_chiral_amplification/scene.py", "ChiralAmplificationDiscovery")
 EPISODES["science17"] = ("episodes/science17_why_chiral_nobel/scene.py", "WhyChiralNobel")
 EPISODES["science18"] = ("episodes/science18_optogenetics/scene.py", "OptogeneticsDiscovery")
@@ -952,7 +953,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     env = os.environ.copy()
-    if a.episode in ("solitary01", "golden01"):
+    if a.episode in ("solitary01", "golden01", "complexflow01"):
         tex_bin = ROOT / ".tools/TinyTeX/TinyTeX/bin/windows"
         if tex_bin.is_dir():
             env["PATH"] = str(tex_bin) + os.pathsep + env.get("PATH", "")
