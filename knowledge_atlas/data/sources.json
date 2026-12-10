@@ -717,5 +717,37 @@
     "path": "episodes/projective01_infinity_line/narration.md",
     "locator": "0–173초",
     "notes": "대본 존재를 확인한 제작 맥락 자료. 관계의 수학적 검증은 별도 외부 문헌에 근거한다."
+  },
+  {
+    "id": "ref-song-score-sde",
+    "title": "Song et al. — Score-Based Generative Modeling through Stochastic Differential Equations",
+    "kind": "external",
+    "url": "https://arxiv.org/abs/2011.13456",
+    "locator": "§3.1–3.3, 식 (5)–(7); §4.3, 식 (13)",
+    "accessedAt": "2026-12-10"
+  },
+  {
+    "id": "ref-ho-ddpm",
+    "title": "Ho et al. — Denoising Diffusion Probabilistic Models",
+    "kind": "external",
+    "url": "https://arxiv.org/pdf/2006.11239",
+    "locator": "§2–3, 식 (4), (12), (14), 알고리즘 1–2",
+    "accessedAt": "2026-12-10"
+  },
+  {
+    "id": "ref-vincent-dsm",
+    "title": "Vincent — A Connection Between Score Matching and Denoising Autoencoders",
+    "kind": "external",
+    "url": "https://www.iro.umontreal.ca/~vincentp/Publications/DenoisingScoreMatching_NeuralComp2011.pdf",
+    "locator": "§4, 잡음 제거 스코어 매칭의 유도",
+    "accessedAt": "2026-12-10"
+  },
+  {
+    "id": "ref-efron-tweedie",
+    "title": "Efron — Tweedie’s Formula and Selection Bias",
+    "kind": "external",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325056/",
+    "locator": "§1 식 (1.4), §2 식 (2.8)",
+    "accessedAt": "2026-12-10"
   }
 ]

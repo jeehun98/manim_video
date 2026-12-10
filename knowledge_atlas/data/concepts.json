@@ -7069,5 +7069,232 @@
     ],
     "learningStatus": "unassessed",
     "questions": []
+  },
+  {
+    "id": "probability-density",
+    "name": "확률밀도함수",
+    "aliases": [
+      "Probability density function"
+    ],
+    "type": "Concept",
+    "domain": "확률론",
+    "description": "영역의 확률을 적분으로 구하는 함수. 연속 확률분포의 공간적 구조를 나타낸다.",
+    "formula": "\\Pr(X\\in A)=\\int_A p(x)\\,dx",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "한 점의 밀도와 영역의 확률은 어떻게 다른가?"
+    ]
+  },
+  {
+    "id": "density-score",
+    "name": "로그밀도 스코어",
+    "aliases": [
+      "Score function",
+      "Log-density gradient",
+      "로그 기울기"
+    ],
+    "type": "Concept",
+    "domain": "확률론",
+    "description": "관측 변수에 대한 로그 확률밀도의 기울기. 노이즈가 있는 데이터에서는 노이즈 수준마다 장이 달라진다.",
+    "formula": "s_t(x)=\\nabla_x\\log p_t(x)",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde",
+      "ref-vincent-dsm"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "밀도의 기울기와 로그밀도의 기울기는 크기에서 어떻게 다른가?"
+    ]
+  },
+  {
+    "id": "conditional-expectation",
+    "name": "조건부 기댓값",
+    "aliases": [
+      "Conditional expectation",
+      "조건부 평균"
+    ],
+    "type": "Concept",
+    "domain": "확률론",
+    "description": "관측값이 주어졌을 때 남아 있는 불확실성을 평균한 값. 제곱오차에서 최적 예측값을 준다.",
+    "formula": "m(y)=\\mathbb E[Z\\mid Y=y]",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-efron-tweedie"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "같은 관측값에 여러 원본이 대응하면 제곱오차 최적 예측은 어떻게 정해지는가?"
+    ]
+  },
+  {
+    "id": "forward-diffusion",
+    "name": "순방향 확산",
+    "aliases": [
+      "Forward diffusion",
+      "Gaussian corruption"
+    ],
+    "type": "Method",
+    "domain": "생성 모델",
+    "description": "데이터를 점차 교란하여 시점별 분포를 만든다. DDPM 계열의 가우시안 전이에서는 원본 성분을 감쇠하고 노이즈를 증가시킨다.",
+    "formula": "X_t=\\alpha_t X_0+\\sigma_t\\varepsilon,\\quad \\varepsilon\\sim\\mathcal N(0,I)",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-ho-ddpm",
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "원본 감쇠가 있는 경우 마지막 분포는 언제 표준정규에 가까워지는가?"
+    ]
+  },
+  {
+    "id": "denoising-score-matching",
+    "name": "잡음 제거 스코어 매칭",
+    "aliases": [
+      "Denoising score matching",
+      "DSM",
+      "디노이징 스코어 매칭"
+    ],
+    "type": "Method",
+    "domain": "생성 모델",
+    "description": "알려진 교란 커널의 조건부 스코어를 회귀하여 노이즈가 섞인 주변분포의 스코어를 추정하는 방법.",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-vincent-dsm",
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "조건부 스코어를 정답으로 써도 주변분포의 스코어가 얻어지는 이유는 무엇인가?"
+    ]
+  },
+  {
+    "id": "gaussian-noise-prediction",
+    "name": "가우시안 노이즈 예측",
+    "aliases": [
+      "Gaussian noise prediction",
+      "Epsilon prediction",
+      "노이즈 예측"
+    ],
+    "type": "Method",
+    "domain": "생성 모델",
+    "description": "가우시안으로 교란한 관측과 시간에서 표준화 노이즈를 예측한다. 모집단 제곱오차 최적해는 조건부 평균이다.",
+    "formula": "\\varepsilon^*(x,t)=\\mathbb E[\\varepsilon\\mid X_t=x]",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-ho-ddpm",
+      "ref-vincent-dsm"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "두 원본이 같은 관측값을 설명할 수 있을 때 예측값은 어떻게 달라지는가?"
+    ]
+  },
+  {
+    "id": "tweedie-formula",
+    "name": "트위디 공식",
+    "aliases": [
+      "Tweedie’s formula",
+      "Tweedie formula"
+    ],
+    "type": "Theorem",
+    "domain": "통계학",
+    "description": "독립 가우시안 관측 오차에서 관측값과 주변 로그밀도 기울기를 이용해 잠재 신호의 사후평균을 표현한다.",
+    "formula": "\\mathbb E[U\\mid Y=y]=y+\\sigma^2\\nabla_y\\log p_Y(y)",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-efron-tweedie"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "두 봉우리의 혼합분포에서 사후평균은 밀도가 낮은 위치에 놓일 수 있는가?"
+    ]
+  },
+  {
+    "id": "reverse-diffusion",
+    "name": "역방향 확산",
+    "aliases": [
+      "Reverse diffusion",
+      "Reverse-time SDE",
+      "역방향 SDE"
+    ],
+    "type": "Method",
+    "domain": "생성 모델",
+    "description": "순방향 과정의 종단 분포에서 출발해 시간별 스코어를 사용하여 분포를 역순으로 변화시킨다.",
+    "formula": "dX_t=[f(X_t,t)-g(t)^2\\nabla\\log p_t(X_t)]dt+g(t)d\\bar W_t",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde",
+      "ref-ho-ddpm"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "시간을 감소시키는 표기에서 스코어 항은 실제 한 스텝에 어떤 방향으로 기여하는가?"
+    ]
+  },
+  {
+    "id": "score-based-diffusion-model",
+    "name": "스코어 기반 확산 모델",
+    "aliases": [
+      "Score-based diffusion model",
+      "Score-based generative model",
+      "확산 모델"
+    ],
+    "type": "Method",
+    "domain": "생성 모델",
+    "description": "교란 수준별 스코어를 추정하고 역방향 동역학 또는 확률 흐름을 계산하여 데이터 분포의 새 표본을 생성한다.",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde",
+      "ref-ho-ddpm"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "이미지 또는 잠재 벡터의 스코어 추정 오차는 생성된 분포에 어떻게 전파되는가?"
+    ]
+  },
+  {
+    "id": "probability-flow-ode",
+    "name": "확률 흐름 ODE",
+    "aliases": [
+      "Probability flow ODE"
+    ],
+    "type": "Method",
+    "domain": "확률론",
+    "description": "대응하는 SDE와 시점별 주변분포를 공유하도록 구성된 결정론적 흐름.",
+    "formula": "dX_t=[f(X_t,t)-\\tfrac12g(t)^2\\nabla\\log p_t(X_t)]dt",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "시점별 주변분포가 같을 때 개별 경로와 결합분포는 어떻게 달라질 수 있는가?"
+    ]
   }
 ]

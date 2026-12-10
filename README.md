@@ -2645,3 +2645,10 @@ python scripts/render.py riemann01
 
 ### State space memory (ssm01)
 `episodes/ssm01_matrix_memory/`:175초,1080×1920,30fps,무음. `py -3.12 scripts/render.py ssm01` (`--preview` 저해상도).
+
+### 무작위 노이즈에서 이미지가 만들어지는 원리
+
+- 소스와 대본: [episodes/diffusion01_noise](episodes/diffusion01_noise)
+- 미리보기: `python scripts/render.py diffusion01 --preview`
+- 최종 렌더: `python scripts/render.py diffusion01` → `exports/diffusion01.mp4`
+- 9:16, 2분 2초, 한국어 자막 내장, 무음.

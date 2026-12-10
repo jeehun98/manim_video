@@ -3242,5 +3242,257 @@
     "provenance": "literature_review",
     "questions": [],
     "reviewNote": "2026-12-08: Definition 26.2 원문을 읽고 이 관계의 조건과 한계를 검토."
+  },
+  {
+    "id": "probability-density--derivation--density-score",
+    "source": "probability-density",
+    "target": "density-score",
+    "type": "derivation",
+    "directed": true,
+    "description": "양의 밀도를 로그미분하여 스코어를 얻는다.",
+    "conditions": "p가 양수이고 미분 가능한 위치.",
+    "evidence": "연쇄법칙으로 ∇log p=∇p/p를 얻는다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "밀도가 0인 위치에서는 이 식으로 스코어를 정의할 수 없다.",
+    "sourceLocator": "§3.2"
+  },
+  {
+    "id": "gradient--application--density-score",
+    "source": "gradient",
+    "target": "density-score",
+    "type": "application",
+    "directed": true,
+    "description": "그래디언트를 로그밀도에 적용한다.",
+    "conditions": "좌표 변수 x에 관한 미분.",
+    "evidence": "스코어는 관측 변수에 대한 로그밀도의 그래디언트로 정의된다.",
+    "sourceIds": [
+      "ref-vincent-dsm"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "통계 모수에 대한 로그우도 스코어와 미분 변수가 다르다.",
+    "sourceLocator": "§2"
+  },
+  {
+    "id": "expectation--generalization--conditional-expectation",
+    "source": "expectation",
+    "target": "conditional-expectation",
+    "type": "generalization",
+    "directed": true,
+    "description": "기댓값을 주어진 관측 정보에 따라 평균하는 연산으로 확장한다.",
+    "conditions": "기댓값의 존재에 필요한 적분 가능성.",
+    "evidence": "사후분포에 대한 평균은 관측값에 따라 달라진다.",
+    "sourceIds": [
+      "ref-efron-tweedie"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "제곱오차 최적화에는 유한한 이차 모멘트가 필요하다.",
+    "sourceLocator": "§1 식 (1.4)"
+  },
+  {
+    "id": "normal-distribution--application--forward-diffusion",
+    "source": "normal-distribution",
+    "target": "forward-diffusion",
+    "type": "application",
+    "directed": true,
+    "description": "정규분포가 DDPM 순방향 전이의 교란 커널을 정한다.",
+    "conditions": "DDPM의 독립 가우시안 교란 및 지정된 분산 스케줄.",
+    "evidence": "닫힌 형태의 조건부 전이는 원본 신호와 표준 가우시안 항의 합이다.",
+    "sourceIds": [
+      "ref-ho-ddpm"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "유한한 마지막 단계에서 원본 성분은 일반적으로 남아 있다.",
+    "sourceLocator": "§2 식 (4)"
+  },
+  {
+    "id": "forward-diffusion--derivation--density-score",
+    "source": "forward-diffusion",
+    "target": "density-score",
+    "type": "derivation",
+    "directed": true,
+    "description": "순방향 확산이 시점별 주변밀도와 그 스코어를 정의한다.",
+    "conditions": "관련 시점에서 양의 미분 가능한 주변밀도가 존재한다.",
+    "evidence": "스코어는 순방향 시점별 주변밀도의 로그를 미분한 값이다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "개별 원본을 조건으로 한 교란 커널의 스코어와 값이 다를 수 있다.",
+    "sourceLocator": "§3.1–3.3"
+  },
+  {
+    "id": "conditional-expectation--application--gaussian-noise-prediction",
+    "source": "conditional-expectation",
+    "target": "gaussian-noise-prediction",
+    "type": "application",
+    "directed": true,
+    "description": "제곱오차 최적 노이즈 예측은 관측값과 시점으로 조건화한 평균 노이즈다.",
+    "conditions": "모집단 평균제곱오차와 유한 이차 모멘트.",
+    "evidence": "DDPM 목적식의 제곱오차를 입력별로 조건화하면 조건부 평균이 최소화한다.",
+    "sourceIds": [
+      "ref-ho-ddpm"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "유한 데이터나 제한된 신경망에서는 이론적 최적해와 오차가 생긴다.",
+    "sourceLocator": "§3.4 식 (14)"
+  },
+  {
+    "id": "gaussian-noise-prediction--representation--density-score",
+    "source": "gaussian-noise-prediction",
+    "target": "density-score",
+    "type": "representation",
+    "directed": true,
+    "description": "독립 등방 가우시안 교란에서는 주변 스코어가 최적 노이즈 예측에 -1/σ_t를 곱한 값이다.",
+    "conditions": "X_t=α_t X_0+σ_t ε, ε~N(0,I) 독립, σ_t>0.",
+    "evidence": "조건부 가우시안 로그미분은 -ε/σ_t이며 관측값을 조건으로 평균하면 주변밀도의 로그미분을 얻는다.",
+    "sourceIds": [
+      "ref-vincent-dsm"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "일반적인 교란 커널에서는 같은 스칼라 환산을 쓸 수 없다.",
+    "sourceLocator": "§4, 조건부와 주변 스코어 목적의 연결"
+  },
+  {
+    "id": "denoising-score-matching--application--density-score",
+    "source": "denoising-score-matching",
+    "target": "density-score",
+    "type": "application",
+    "directed": true,
+    "description": "알려진 교란 커널의 조건부 스코어를 회귀하여 주변 스코어를 학습한다.",
+    "conditions": "교란 커널의 미분과 적분 교환이 가능하고 손실이 유한하다.",
+    "evidence": "두 스코어 매칭 목적의 차이는 모델 매개변수에 독립인 항이다.",
+    "sourceIds": [
+      "ref-vincent-dsm"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "모집단 목적의 관계이며 학습 결과의 정확도를 자동으로 보장하지 않는다.",
+    "sourceLocator": "§4"
+  },
+  {
+    "id": "density-score--application--tweedie-formula",
+    "source": "density-score",
+    "target": "tweedie-formula",
+    "type": "application",
+    "directed": true,
+    "description": "가우시안 관측에서 스코어로 사후평균 보정량을 구한다.",
+    "conditions": "Y=U+σε, ε는 독립 표준 가우시안이고 σ>0이며 사후평균이 존재한다.",
+    "evidence": "사후평균은 y에 σ²∇log p_Y(y)를 더한 값이다.",
+    "sourceIds": [
+      "ref-efron-tweedie"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "사후평균은 사후분포의 표본과 구별된다.",
+    "sourceLocator": "§1 식 (1.4), §2 식 (2.8); 등방 다변량 식은 동일한 좌표별 미분으로 확장"
+  },
+  {
+    "id": "forward-diffusion--transformation--reverse-diffusion",
+    "source": "forward-diffusion",
+    "target": "reverse-diffusion",
+    "type": "transformation",
+    "directed": true,
+    "description": "순방향 과정의 시점별 분포를 역순으로 갖는 동역학을 구성한다.",
+    "conditions": "역시간 SDE의 정칙성, 정확한 스코어, 정확한 종단 주변분포에서 시작.",
+    "evidence": "공간에 무관한 확산 계수 g(t)에서 역방향 드리프트에 -g(t)²∇log p_t가 들어간다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "근사 가우시안 초기화와 수치 적분은 오차를 도입한다.",
+    "sourceLocator": "§3.2 식 (6)"
+  },
+  {
+    "id": "density-score--application--reverse-diffusion",
+    "source": "density-score",
+    "target": "reverse-diffusion",
+    "type": "application",
+    "directed": true,
+    "description": "시점별 로그밀도 스코어가 역방향 SDE의 드리프트를 보정한다.",
+    "conditions": "공간에 무관한 확산 계수 g(t), 시간이 T에서 0으로 감소하는 표기.",
+    "evidence": "추가 드리프트는 -g(t)²∇log p_t이며 dt는 음수다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "스코어만 따라가는 기울기 상승과 역방향 확산의 표본 분포는 일반적으로 다르다.",
+    "sourceLocator": "§3.2 식 (6)"
+  },
+  {
+    "id": "reverse-diffusion--application--score-based-diffusion-model",
+    "source": "reverse-diffusion",
+    "target": "score-based-diffusion-model",
+    "type": "application",
+    "directed": true,
+    "description": "학습된 스코어를 역방향 표본 생성에 사용한다.",
+    "conditions": "교란 시간에 맞는 스코어 추정과 역방향 샘플러가 필요하다.",
+    "evidence": "종단 분포에서 표본을 뽑고 추정 스코어로 역시간 동역학을 적분한다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "생성 표본의 품질은 스코어 추정과 수치 적분에 의존한다.",
+    "sourceLocator": "§3.2–3.3, §4"
+  },
+  {
+    "id": "density-score--application--probability-flow-ode",
+    "source": "density-score",
+    "target": "probability-flow-ode",
+    "type": "application",
+    "directed": true,
+    "description": "스코어를 사용해 SDE와 시점별 주변분포를 공유하는 ODE를 구성한다.",
+    "conditions": "공간에 무관한 g(t)와 정칙성, 같은 시작 분포 및 정확한 스코어.",
+    "evidence": "확률 흐름 ODE의 속도는 f-(g²/2)∇log p_t다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "주변분포의 일치는 경로 분포의 일치를 의미하지 않는다.",
+    "sourceLocator": "§4.3 식 (13), 부록 D.1"
+  },
+  {
+    "id": "heat-equation--related_to--forward-diffusion",
+    "source": "heat-equation",
+    "target": "forward-diffusion",
+    "type": "related_to",
+    "directed": false,
+    "description": "순수 브라운 운동을 순방향 과정으로 쓰면 그 밀도 변화가 열방정식을 만족한다.",
+    "conditions": "드리프트가 0이고 확산계수 g가 시간과 공간에 대해 일정한 특수 경우.",
+    "evidence": "포커–플랑크 방정식에서 드리프트를 제거하면 ∂_t p=(g²/2)Δp가 된다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "verificationStatus": "proposed",
+    "provenance": "ai_suggestion",
+    "questions": [],
+    "limitations": "원본을 감쇠하는 DDPM의 연속시간 VP SDE에는 드리프트 항도 있다.",
+    "sourceLocator": "§3.1, 부록 B 및 D.1"
   }
 ]
