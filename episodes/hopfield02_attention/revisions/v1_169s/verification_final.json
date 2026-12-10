@@ -1,0 +1,270 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\hopfield02_short.mp4",
+  "duration": 169,
+  "frames": 5070,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\hopfield02\\final\\081117d1831e2b717d6b735dfe5b31a43ab4fc2f79d1f89892ccf86f76ecb407\\HopfieldFilm\\HopfieldFilm.mp4"
+  ],
+  "caption_sentences_verified": 27,
+  "caption_transitions": [
+    {
+      "sentence": 1,
+      "card": 0,
+      "expected": 0.0,
+      "actual": 0.0
+    },
+    {
+      "sentence": 2,
+      "card": 0,
+      "expected": 3.0,
+      "actual": 3.0
+    },
+    {
+      "sentence": 2,
+      "card": 1,
+      "expected": 6.5,
+      "actual": 6.5
+    },
+    {
+      "sentence": 3,
+      "card": 0,
+      "expected": 10.0,
+      "actual": 10.0
+    },
+    {
+      "sentence": 3,
+      "card": 1,
+      "expected": 14.5,
+      "actual": 14.5
+    },
+    {
+      "sentence": 4,
+      "card": 0,
+      "expected": 19.0,
+      "actual": 19.0
+    },
+    {
+      "sentence": 4,
+      "card": 1,
+      "expected": 22.5,
+      "actual": 22.5
+    },
+    {
+      "sentence": 5,
+      "card": 0,
+      "expected": 26.0,
+      "actual": 26.0
+    },
+    {
+      "sentence": 5,
+      "card": 1,
+      "expected": 29.0,
+      "actual": 29.0
+    },
+    {
+      "sentence": 6,
+      "card": 0,
+      "expected": 32.0,
+      "actual": 32.0
+    },
+    {
+      "sentence": 6,
+      "card": 1,
+      "expected": 35.0,
+      "actual": 35.0
+    },
+    {
+      "sentence": 7,
+      "card": 0,
+      "expected": 38.0,
+      "actual": 38.0
+    },
+    {
+      "sentence": 8,
+      "card": 0,
+      "expected": 43.0,
+      "actual": 43.0
+    },
+    {
+      "sentence": 9,
+      "card": 0,
+      "expected": 49.0,
+      "actual": 49.0
+    },
+    {
+      "sentence": 9,
+      "card": 1,
+      "expected": 52.5,
+      "actual": 52.5
+    },
+    {
+      "sentence": 10,
+      "card": 0,
+      "expected": 56.0,
+      "actual": 56.0
+    },
+    {
+      "sentence": 11,
+      "card": 0,
+      "expected": 62.0,
+      "actual": 62.0
+    },
+    {
+      "sentence": 11,
+      "card": 1,
+      "expected": 65.0,
+      "actual": 65.0
+    },
+    {
+      "sentence": 12,
+      "card": 0,
+      "expected": 68.0,
+      "actual": 68.0
+    },
+    {
+      "sentence": 12,
+      "card": 1,
+      "expected": 71.0,
+      "actual": 71.0
+    },
+    {
+      "sentence": 13,
+      "card": 0,
+      "expected": 74.0,
+      "actual": 74.0
+    },
+    {
+      "sentence": 14,
+      "card": 0,
+      "expected": 78.0,
+      "actual": 78.0
+    },
+    {
+      "sentence": 15,
+      "card": 0,
+      "expected": 82.0,
+      "actual": 82.0
+    },
+    {
+      "sentence": 15,
+      "card": 1,
+      "expected": 87.0,
+      "actual": 87.0
+    },
+    {
+      "sentence": 16,
+      "card": 0,
+      "expected": 92.0,
+      "actual": 92.0
+    },
+    {
+      "sentence": 17,
+      "card": 0,
+      "expected": 97.0,
+      "actual": 97.0
+    },
+    {
+      "sentence": 18,
+      "card": 0,
+      "expected": 101.0,
+      "actual": 101.0
+    },
+    {
+      "sentence": 19,
+      "card": 0,
+      "expected": 107.0,
+      "actual": 107.0
+    },
+    {
+      "sentence": 19,
+      "card": 1,
+      "expected": 110.0,
+      "actual": 110.0
+    },
+    {
+      "sentence": 20,
+      "card": 0,
+      "expected": 113.0,
+      "actual": 113.0
+    },
+    {
+      "sentence": 20,
+      "card": 1,
+      "expected": 117.0,
+      "actual": 117.0
+    },
+    {
+      "sentence": 21,
+      "card": 0,
+      "expected": 121.0,
+      "actual": 121.0
+    },
+    {
+      "sentence": 22,
+      "card": 0,
+      "expected": 126.0,
+      "actual": 126.0
+    },
+    {
+      "sentence": 23,
+      "card": 0,
+      "expected": 129.0,
+      "actual": 129.0
+    },
+    {
+      "sentence": 23,
+      "card": 1,
+      "expected": 132.5,
+      "actual": 132.5
+    },
+    {
+      "sentence": 24,
+      "card": 0,
+      "expected": 136.0,
+      "actual": 136.0
+    },
+    {
+      "sentence": 25,
+      "card": 0,
+      "expected": 142.0,
+      "actual": 142.0
+    },
+    {
+      "sentence": 25,
+      "card": 1,
+      "expected": 145.5,
+      "actual": 145.5
+    },
+    {
+      "sentence": 26,
+      "card": 0,
+      "expected": 149.0,
+      "actual": 149.0
+    },
+    {
+      "sentence": 26,
+      "card": 1,
+      "expected": 154.0,
+      "actual": 154.0
+    },
+    {
+      "sentence": 27,
+      "card": 0,
+      "expected": 159.0,
+      "actual": 159.0
+    },
+    {
+      "sentence": 27,
+      "card": 1,
+      "expected": 164.0,
+      "actual": 164.0
+    }
+  ],
+  "full_decode_passed": true,
+  "sha256": "ae0804ba6ab43eaf154ae6d9e2f39d9d6b8336ca8de631a8c6ce7095bcab48aa"
+}

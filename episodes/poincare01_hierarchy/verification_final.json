@@ -1,0 +1,17 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\poincare01_short.mp4",
+  "duration": 174,
+  "frames": 5220,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\poincare01\\final\\ab20a3c09dc04c88402eb57a1b29a902fb9476fc070070a936b8f3bb26aab332\\PoincareFilm\\PoincareFilm.mp4"
+  ],
+  "caption_sentences_verified": 29,
+  "caption_cards_verified": 42,
+  "full_decode_passed": true,
+  "sha256": "87d9007be942120fc536058b3f5da407e1d59d7277920ff7df67f75b7a47dbc5"
+}
