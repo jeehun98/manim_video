@@ -2630,3 +2630,18 @@ python scripts/render.py riemann01
 - 미리보기: `python scripts/render.py complexflow01 --preview`
 - 최종 렌더: `python scripts/render.py complexflow01` → `exports/complexflow01.mp4`
 - 9:16, 2분 53초, 한국어 자막 내장, 무음.
+
+### Euler power balance (euler02)
+`episodes/euler02_power_balance/`: 170초 확정 대본·타이밍·Manim 소스. `py -3.12 scripts/render.py euler02` (1080×1920, 30fps, 무음). 대표 씬: `py -3.12 episodes/euler02_power_balance/build.py --preview --scene 10`.
+
+### RoPE (rope01)
+`episodes/rope01_complex_rotation/`: 107초 확정 대본·타이밍·연속 Manim 영상. `py -3.12 scripts/render.py rope01` (1080×1920, 30fps, 무음). `--preview`로 저해상도 검수.
+
+### Poincaré Embedding (poincare01)
+`episodes/poincare01_hierarchy/`: 174초 확정 대본과 연속 Manim 소스. `py -3.12 scripts/render.py poincare01` (1080×1920,30fps,무음). `--preview` 저해상도 검수.
+
+### Modern Hopfield attention (hopfield02)
+`episodes/hopfield02_attention/`:174초 수정본(거리→이동→어텐션),1080×1920,30fps,무음. 이전 169초 자료는 `revisions/v1_169s/`에 보관. `py -3.12 scripts/render.py hopfield02` (`--preview` 저해상도).
+
+### State space memory (ssm01)
+`episodes/ssm01_matrix_memory/`:175초,1080×1920,30fps,무음. `py -3.12 scripts/render.py ssm01` (`--preview` 저해상도).

@@ -1,0 +1,13 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\ssm01_short_preview.mp4",
+  "duration": 175,
+  "frames": 5250,
+  "resolution": [
+    360,
+    640
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\ssm01\\preview\\11e89c2363f0d2dd837d346e9366656604f138a8818576f3e87f3e6ba96671e9\\StateSpaceFilm\\StateSpaceFilm.mp4"
+  ]
+}

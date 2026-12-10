@@ -1,0 +1,29 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\euler02_short.mp4",
+  "duration": 170,
+  "frames": 5100,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "silent": true,
+  "clips": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\9c297a518b02dfc0a23687ec12a8c84f751125f59e7e13f3b83b05e56ba5414c\\Shot01\\Shot01.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\540bdfc4a002c29138e413c6c9aaffe6c01cddc5462e4de413af95eb317e5ceb\\Shot02\\Shot02.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\74cf55d09c75826e7a9409e921e4a78898719eb4df3157ec9e2198b8936fd52d\\Shot03\\Shot03.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\48fb44ccee1205c8a1efcc0287cd3a2879258347a28def9a5dae2e231000749f\\Shot04\\Shot04.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\2496d9ba40d4da48f6bc26d18cddbec2519f38bdecba2c7b00cc918ef183abbc\\Shot05\\Shot05.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\59ba82c42862a7f7991ec5dd489ed70f183d09d36598d4e055ed658f78df056b\\Shot06\\Shot06.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\75efc82e43c5b0b420b29945f27f23546c894712cb87409713b99269ace1b8e4\\Shot07\\Shot07.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\d454f718b49564333b12830780b34de204be521edc514207c7cd68087e51346d\\Shot08\\Shot08.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\31ddc7743ace2e7f31854e7b8a71a9c5f7cb80818a9980ab639b9d8884ba5fa6\\Shot09\\Shot09.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\4f6cd57c7b46e88f09834c4c71a79d17858d8638dd4b0b1766c372c7cb99e63e\\Shot10\\Shot10.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\0eac26270d6827966498fd6d6c846aad60104454c286158f19453982cefaa12e\\Shot11\\Shot11.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\b38b4cf12a86c62d8dca3a3c755d47eba8224697aa97872f0225782852262ead\\Shot12\\Shot12.mp4",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\euler02\\final\\d2d46cf1c286d259bef6ada86aae89f64d11022f05d6d526e5d5f93ae95c88a2\\Shot13\\Shot13.mp4"
+  ],
+  "caption_sentences_verified": 28,
+  "caption_center_y": -6,
+  "sha256": "7ea3bbfad126183c103a4a59d4208342a3a8dbd1e10de4a29a7b6a6757f9b16b",
+  "full_decode_passed": true
+}

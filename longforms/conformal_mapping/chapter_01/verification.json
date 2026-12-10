@@ -1,0 +1,76 @@
+{
+  "duration": 60,
+  "frames": 1800,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "caption_coverage_seconds": 60,
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "left": -4.9161133,
+      "right": 4.9161133,
+      "bottom": -3.8201172,
+      "top": -3.4798828
+    },
+    {
+      "sentence": 2,
+      "left": -6.480664049999999,
+      "right": 6.480664049999999,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 3,
+      "left": -5.562304675,
+      "right": 5.562304675,
+      "bottom": -3.821484375,
+      "top": -3.478515625
+    },
+    {
+      "sentence": 4,
+      "left": -6.662890625,
+      "right": 6.662890625,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 5,
+      "left": -7.314746100000001,
+      "right": 7.314746100000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 6,
+      "left": -7.43291015,
+      "right": 7.43291015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 7,
+      "left": -7.221875000000001,
+      "right": 7.221875000000001,
+      "bottom": -4.065625,
+      "top": -3.234375
+    },
+    {
+      "sentence": 8,
+      "left": -7.04375,
+      "right": 7.04375,
+      "bottom": -4.30996095,
+      "top": -2.99003905
+    }
+  ],
+  "sources": {
+    "longforms\\conformal_mapping\\chapter_01\\scene.py": "a9d0d568cb16217faae16944287fdd5d97e8fbc650f8896d64c1d91d05a44baa",
+    "longforms\\conformal_mapping\\chapter_01\\build.py": "e5650d6725351f3ec8e5968d47353d50cd90c1f14fbdb59babd05803509f94ea",
+    "longforms\\conformal_mapping\\chapter_01\\timing.json": "868177f8c4b105c9357cb22879242ce85caa4b963d9824dd69cd402415266cae",
+    "longforms\\conformal_mapping\\chapter_01\\captions.srt": "57deafa75fe73fc0d6f1afef4edd7d649b6c7701ef98a59c3d41ebb2929bbf1c",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b"
+  },
+  "output_sha256": "6a8b148348be94ff25f2a499d91477c19f994429a53d7fbe4376b31dcdef9c51",
+  "harmonic_residual_max": 0.00011439738045737613
+}

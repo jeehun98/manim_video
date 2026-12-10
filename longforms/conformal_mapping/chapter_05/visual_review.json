@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "reviewed_scenes": [
+    "01 steady state",
+    "02 heat balance and Laplace",
+    "03 anisotropic scaling",
+    "04 full chain expansion",
+    "05 CR coefficients",
+    "06 harmonic coordinates",
+    "07 final formula",
+    "08 common factor",
+    "09 transported solution"
+  ],
+  "images": [
+    "media/conformal_mapping_chapter05/final/review/01.png",
+    "media/conformal_mapping_chapter05/final/review/middle.png",
+    "media/conformal_mapping_chapter05/final/review/coefficients.png",
+    "media/conformal_mapping_chapter05/final/review/ending.png",
+    "media/conformal_mapping_chapter05/final/review/08.png"
+  ],
+  "checks": [
+    "captions separated from content",
+    "no clipping in reviewed frames",
+    "formula direction S=U composed with f",
+    "final invertibility qualification visible"
+  ],
+  "source_sha256": "ab30aa47facacc8474abf0fee07bc9c6701a4567c2b9b45955d58ae0947b0d8f"
+}

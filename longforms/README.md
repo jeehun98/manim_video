@@ -1,3 +1,29 @@
+## 등각사상 0–7장 음성 통합 롱폼
+
+[제작 자료](conformal_mapping/full_00_07/README.md): 15분 45.2초, 1080p30, 번호별 MP3 결합, MP4 챕터·통합 SRT·유튜브 설명문. `python longforms/conformal_mapping/full_00_07/build.py`
+
+## 등각사상 7장
+
+`conformal_mapping/chapter_07/`: 리만 사상 정리와 공간을 바꾸어 문제를 푸는 수학, 105초. `python longforms/conformal_mapping/chapter_07/build.py`
+
+## 등각사상 6장
+
+`conformal_mapping/chapter_06/`: 복잡한 영역의 온도 분포 구하기, 128초. `python longforms/conformal_mapping/chapter_06/build.py`
+
+## 등각사상 5장
+
+`conformal_mapping/chapter_05/`: 공간이 변해도 보존되는 방정식, 134초. `python longforms/conformal_mapping/chapter_05/build.py`
+
+- [복소 삼각함수와 새로운 좌표계 · 4장](conformal_mapping/chapter_04/README.md): 사용자 확정 25문장·145초, 9개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/conformal_mapping/chapter_04/build.py`.
+
+- [일차분수변환과 영역의 변환 · 3장](conformal_mapping/chapter_03/README.md): 사용자 확정 24문장·142초, 11개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/conformal_mapping/chapter_03/build.py`.
+
+- [복소미분과 등각사상 · 2장](conformal_mapping/chapter_02/README.md): 사용자 확정 20문장·128초, 11개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/conformal_mapping/chapter_02/build.py`.
+
+- [공간의 변환과 기하학적 왜곡 · 등각사상 본편 1장](conformal_mapping/chapter_01_geometry/README.md): 사용자 확정 20문장·98초, 10개 독립 씬, 16:9 1080p30, 무음·숫자와 기호 자막. `python longforms/conformal_mapping/chapter_01_geometry/build.py`.
+
+- [공간을 바꾸어 문제를 푸는 수학｜등각사상 · 1장 인트로](conformal_mapping/chapter_01/README.md): 사용자 확정 8문장·60초, 8개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/conformal_mapping/chapter_01/build.py`.
+
 - [알고리즘과 계산 복잡도 · Chapter 4 — 계산 구조의 분해](computation_structure/chapter_04/README.md): 사용자 확정 22문장·145초, 20개 독립 씬, 16:9 1080p30, 무음·전체 자막. 단위근 대칭성·짝수/홀수 분해·버터플라이 FFT. `python longforms/computation_structure/chapter_04/build.py`.
 
 - [알고리즘과 계산 복잡도 · Chapter 3 — 계산의 재사용](computation_structure/chapter_03/README.md): 사용자 확정 18문장·112초, 16개 독립 씬, 16:9 1080p30, 무음·전체 자막. 반복 제곱법과 피보나치 트리→DAG. `python longforms/computation_structure/chapter_03/build.py`.

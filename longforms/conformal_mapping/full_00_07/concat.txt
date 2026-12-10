@@ -1,0 +1,16 @@
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_00.mp4'
+duration 60.666666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_01.mp4'
+duration 99.033333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_02.mp4'
+duration 128.466666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_03.mp4'
+duration 142.466666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_04.mp4'
+duration 145.133333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_05.mp4'
+duration 134.866666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_06.mp4'
+duration 128.633333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/conformal_mapping_full_00_07/picture_07.mp4'
+duration 105.933333333333

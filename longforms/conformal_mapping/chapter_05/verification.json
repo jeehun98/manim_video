@@ -1,0 +1,198 @@
+{
+  "duration": 134,
+  "frames": 4020,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "caption_coverage_seconds": 134,
+  "sentence_count": 19,
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 5,
+      "left": -6.315820325000001,
+      "right": 6.315820325000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 2,
+      "start": 5,
+      "end": 13,
+      "left": -6.468261725000001,
+      "right": 6.468261725000001,
+      "bottom": -4.065234375,
+      "top": -3.2347656249999996
+    },
+    {
+      "sentence": 3,
+      "start": 13,
+      "end": 21,
+      "left": -6.3828125,
+      "right": 6.3828125,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 4,
+      "start": 21,
+      "end": 29,
+      "left": -6.462890625,
+      "right": 6.462890625,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 5,
+      "start": 29,
+      "end": 33,
+      "left": -4.668164075,
+      "right": 4.668164075,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 6,
+      "start": 33,
+      "end": 38,
+      "left": -5.5181640750000005,
+      "right": 5.5181640750000005,
+      "bottom": -3.8209961,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 7,
+      "start": 38,
+      "end": 48,
+      "left": -6.43291015,
+      "right": 6.43291015,
+      "bottom": -4.3089843750000005,
+      "top": -2.9910156249999997
+    },
+    {
+      "sentence": 8,
+      "start": 48,
+      "end": 56,
+      "left": -6.470117175,
+      "right": 6.470117175,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 9,
+      "start": 56,
+      "end": 63,
+      "left": -6.523046875,
+      "right": 6.523046875,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 10,
+      "start": 63,
+      "end": 72,
+      "left": -6.439746100000001,
+      "right": 6.439746100000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 11,
+      "start": 72,
+      "end": 79,
+      "left": -6.258886725000001,
+      "right": 6.258886725000001,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 12,
+      "start": 79,
+      "end": 87,
+      "left": -6.655078125,
+      "right": 6.655078125,
+      "bottom": -4.065332025,
+      "top": -3.234667975
+    },
+    {
+      "sentence": 13,
+      "start": 87,
+      "end": 94,
+      "left": -6.508398450000001,
+      "right": 6.508398450000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 14,
+      "start": 94,
+      "end": 102,
+      "left": -6.6665038999999995,
+      "right": 6.6665038999999995,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 15,
+      "start": 102,
+      "end": 111,
+      "left": -6.940527350000001,
+      "right": 6.940527350000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 16,
+      "start": 111,
+      "end": 117,
+      "left": -6.0054687499999995,
+      "right": 6.0054687499999995,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 17,
+      "start": 117,
+      "end": 122,
+      "left": -5.70791015,
+      "right": 5.70791015,
+      "bottom": -4.06621095,
+      "top": -3.23378905
+    },
+    {
+      "sentence": 18,
+      "start": 122,
+      "end": 127,
+      "left": -6.7355469,
+      "right": 6.7355469,
+      "bottom": -3.8214843750000003,
+      "top": -3.478515625
+    },
+    {
+      "sentence": 19,
+      "start": 127,
+      "end": 134,
+      "left": -6.567871100000001,
+      "right": 6.567871100000001,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    }
+  ],
+  "sources": {
+    "longforms\\conformal_mapping\\chapter_05\\scene.py": "ab30aa47facacc8474abf0fee07bc9c6701a4567c2b9b45955d58ae0947b0d8f",
+    "longforms\\conformal_mapping\\chapter_05\\build.py": "19faa5a2db3eb230bc14fd645642777694731cb51736f5dc7585eb0f0fac3647",
+    "longforms\\conformal_mapping\\chapter_05\\timing.json": "3210c94be0191dad9c1a6fe6136471d5c09cbffe6afa855f0893ac701cef5a3c",
+    "longforms\\conformal_mapping\\chapter_05\\captions.srt": "8fbf85f3d88ad3892f4e0e97e9dd44fc12490cb61cad5cc2b96cc03be949b3ce",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "longforms\\conformal_mapping\\geometry.py": "1cb010d28c11aef0cc8a0b03c907b2dc28f3bc59191c463732235c485d80a938"
+  },
+  "output_sha256": "2f2117bc66e3e370b8bd91ec70c31e6112fd6a7024f35a294711ecac8ece60ce",
+  "math_checks": [
+    "anisotropic counterexample",
+    "CR coefficient identities",
+    "independent finite difference pullbacks",
+    "invertible sine rectangle"
+  ]
+}

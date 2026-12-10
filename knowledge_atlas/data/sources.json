@@ -653,5 +653,69 @@
     "locator": "확정 대본, 0–75초 검토",
     "kind": "repository",
     "notes": "대본 존재를 확인한 보조 자료. 렌더 완료나 역사적 주장 검증을 의미하지 않는다."
+  },
+  {
+    "id": "ref-mit-algebraic-geometry",
+    "title": "MIT 18.721 Algebraic Geometry notes",
+    "kind": "external",
+    "url": "https://math.mit.edu/classes/18.721/notes/ag-dec1-2021.pdf",
+    "locator": "§§2.2.19–24, 2.3.1, 2.4.1–9",
+    "notes": "복소수체 위의 고전적 대수기하 근거. 이 문헌의 극대이데알 중심 Spec 표기는 현대의 전체 소이데알 스펙트럼과 구분한다."
+  },
+  {
+    "id": "ref-mit-projective-geometry",
+    "title": "MIT 18.900 Lecture 26: Projective Geometry",
+    "kind": "external",
+    "url": "https://live.ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/mit18_900s23_lec26.pdf",
+    "locator": "§26a–b, Definitions 26.1–2, Facts 26.3–4",
+    "notes": "실수 사영평면과 동차좌표·무한원선의 근거."
+  },
+  {
+    "id": "ref-stacks-spectrum",
+    "title": "Stacks Project: The spectrum of a ring",
+    "kind": "external",
+    "url": "https://stacks.math.columbia.edu/tag/00DY",
+    "locator": "§10.17, Definition 10.17.1, Lemma 10.17.2",
+    "notes": "Spec은 모든 소이데알을 점으로 삼는다."
+  },
+  {
+    "id": "ref-stacks-affine-schemes",
+    "title": "Stacks Project: Affine schemes",
+    "kind": "external",
+    "url": "https://stacks.math.columbia.edu/tag/01HR",
+    "locator": "§26.5, standard opens, Definition 26.5.3",
+    "notes": "구조층과 국소화, 아핀 스킴의 근거."
+  },
+  {
+    "id": "ref-stacks-gluing",
+    "title": "Stacks Project: Glueing schemes",
+    "kind": "external",
+    "url": "https://stacks.math.columbia.edu/tag/01JA",
+    "locator": "§26.14, Lemmas 26.14.1–2",
+    "notes": "열린 부분의 동형과 코사이클 조건을 갖춘 붙이기."
+  },
+  {
+    "id": "src-ag-coordinate-ring",
+    "title": "대수기하 롱폼 3장 확정 대본",
+    "kind": "repository",
+    "path": "longforms/algebraic_geometry/chapter_03/narration.md",
+    "locator": "0–144초",
+    "notes": "대본 존재를 확인한 제작 맥락 자료. 관계의 수학적 검증은 별도 외부 문헌에 근거한다."
+  },
+  {
+    "id": "src-ag-spectrum",
+    "title": "대수기하 롱폼 8장 확정 대본",
+    "kind": "repository",
+    "path": "longforms/algebraic_geometry/chapter_08/narration.md",
+    "locator": "0–132초",
+    "notes": "대본 존재를 확인한 제작 맥락 자료. 관계의 수학적 검증은 별도 외부 문헌에 근거한다."
+  },
+  {
+    "id": "src-projective-infinity",
+    "title": "무한원점과 무한원선 쇼츠 확정 대본",
+    "kind": "repository",
+    "path": "episodes/projective01_infinity_line/narration.md",
+    "locator": "0–173초",
+    "notes": "대본 존재를 확인한 제작 맥락 자료. 관계의 수학적 검증은 별도 외부 문헌에 근거한다."
   }
 ]

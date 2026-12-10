@@ -1,0 +1,173 @@
+{
+  "duration": 105,
+  "frames": 3150,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "caption_coverage_seconds": 105,
+  "sentence_count": 16,
+  "caption_bounds": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 5,
+      "left": -6.33291015,
+      "right": 6.33291015,
+      "bottom": -4.0654297,
+      "top": -3.2345702999999997
+    },
+    {
+      "sentence": 2,
+      "start": 5,
+      "end": 10,
+      "left": -6.004394550000001,
+      "right": 6.004394550000001,
+      "bottom": -3.8209961000000003,
+      "top": -3.4790039
+    },
+    {
+      "sentence": 3,
+      "start": 10,
+      "end": 21,
+      "left": -6.320996100000001,
+      "right": 6.320996100000001,
+      "bottom": -4.3076172,
+      "top": -2.9923827999999997
+    },
+    {
+      "sentence": 4,
+      "start": 21,
+      "end": 24,
+      "left": -3.4583008,
+      "right": 3.4583008,
+      "bottom": -3.82246095,
+      "top": -3.47753905
+    },
+    {
+      "sentence": 5,
+      "start": 24,
+      "end": 32,
+      "left": -5.782910149999999,
+      "right": 5.782910149999999,
+      "bottom": -4.065625,
+      "top": -3.234375
+    },
+    {
+      "sentence": 6,
+      "start": 32,
+      "end": 35,
+      "left": -2.3333008,
+      "right": 2.3333008,
+      "bottom": -3.8201172,
+      "top": -3.4798827999999995
+    },
+    {
+      "sentence": 7,
+      "start": 35,
+      "end": 43,
+      "left": -6.4829101499999995,
+      "right": 6.4829101499999995,
+      "bottom": -4.063867200000001,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 8,
+      "start": 43,
+      "end": 50,
+      "left": -6.8579101499999995,
+      "right": 6.8579101499999995,
+      "bottom": -4.0638672,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 9,
+      "start": 50,
+      "end": 56,
+      "left": -6.6079101499999995,
+      "right": 6.6079101499999995,
+      "bottom": -4.063867200000001,
+      "top": -3.2361328
+    },
+    {
+      "sentence": 10,
+      "start": 56,
+      "end": 63,
+      "left": -6.0941406250000005,
+      "right": 6.0941406250000005,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 11,
+      "start": 63,
+      "end": 68,
+      "left": -6.245605475,
+      "right": 6.245605475,
+      "bottom": -4.066601575,
+      "top": -3.233398425
+    },
+    {
+      "sentence": 12,
+      "start": 68,
+      "end": 77,
+      "left": -6.50791015,
+      "right": 6.50791015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 13,
+      "start": 77,
+      "end": 81,
+      "left": -4.6558594,
+      "right": 4.6558594,
+      "bottom": -3.8202148499999997,
+      "top": -3.47978515
+    },
+    {
+      "sentence": 14,
+      "start": 81,
+      "end": 90,
+      "left": -6.733886725000001,
+      "right": 6.733886725000001,
+      "bottom": -4.0638672,
+      "top": -3.2361327999999996
+    },
+    {
+      "sentence": 15,
+      "start": 90,
+      "end": 97,
+      "left": -6.83291015,
+      "right": 6.83291015,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    },
+    {
+      "sentence": 16,
+      "start": 97,
+      "end": 105,
+      "left": -6.308886725000001,
+      "right": 6.308886725000001,
+      "bottom": -4.0647461,
+      "top": -3.2352539
+    }
+  ],
+  "sources": {
+    "longforms\\conformal_mapping\\chapter_07\\scene.py": "116e560e3c1e0cb48511cf8402f1bbf31f5c5dc9cf125f2e1038fe30eac3c1f1",
+    "longforms\\conformal_mapping\\chapter_07\\build.py": "b5e868320946ade7d44049cfe05e58bc20e4b4c5f894f8c2dad0d805493dd47c",
+    "longforms\\conformal_mapping\\chapter_07\\timing.json": "c4ed9b0ff552eeda292f33db9f2f560598f7b0f9d0b6190642df019b08a36442",
+    "longforms\\conformal_mapping\\chapter_07\\captions.srt": "5e6508b65942d3b673016a0c4e649d621e664c8c7ebb5905d96995d6d43af0d4",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "longforms\\conformal_mapping\\geometry.py": "1cb010d28c11aef0cc8a0b03c907b2dc28f3bc59191c463732235c485d80a938",
+    "longforms\\conformal_mapping\\chapter_06\\scene.py": "d6a3c32bd08ab923a5f26d1931339339afbd77ec18af8c3b3b2bcae366ad769b"
+  },
+  "output_sha256": "385b17a0e0885a91b81002b4167ee616df95dc77ee2db38db52bb72904fe3c18",
+  "math_checks": [
+    "positive derivative real part proves univalence",
+    "exact mapped orthogonal grids",
+    "contained contraction homotopy",
+    "annular winding obstruction",
+    "reused temperature inverse"
+  ]
+}

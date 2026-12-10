@@ -1,0 +1,8 @@
+{
+  "random_checks": 100,
+  "max_error": 1.4432899320127035e-14,
+  "preserved_dot": 0.5000000000000001,
+  "changed_dot": 6.123233995736766e-17,
+  "source": "https://arxiv.org/abs/2104.09864",
+  "assumption": "Fixed pre-rotation q and k; 30 degrees is illustrative."
+}

@@ -1,0 +1,34 @@
+{
+  "counterexample": true,
+  "residues": [
+    0,
+    1,
+    10,
+    1,
+    1,
+    1,
+    10,
+    10,
+    10,
+    1,
+    10
+  ],
+  "example_residues": [
+    1,
+    10,
+    0,
+    1,
+    1
+  ],
+  "signed_sums": [
+    -5,
+    -3,
+    -1,
+    1,
+    3,
+    5
+  ],
+  "duration": 170,
+  "sentences": 28,
+  "note": "Uniformity is a heuristic, not an asymptotic count of accumulated solutions."
+}
