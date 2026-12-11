@@ -1,0 +1,108 @@
+{
+  "duration": 166,
+  "frames": 4980,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": "none",
+  "sentences": 21,
+  "scenes": 21,
+  "full_decode": "passed by build.py before final installation",
+  "caption_bounds": "passed",
+  "layout_order": "main visual, equation, result, caption",
+  "layout_checks": [
+    {
+      "scene": "01",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "02",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "03",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "04",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "05",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "06",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "07",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "08",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "09",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "10",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "11",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "12",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "13",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "14",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "15",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "16",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "17",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "18",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "19",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "20",
+      "main_above_equation_above_result": true
+    },
+    {
+      "scene": "21",
+      "main_above_equation_above_result": true
+    }
+  ],
+  "hashes": {
+    "episodes\\softmax01_mathematical_world\\scene.py": "8a3ecb6a995e732832eef97b90e670412553ba627f7635c697bed5011574309c",
+    "episodes\\softmax01_mathematical_world\\timing.json": "474bc09f684540f3533e8f669e1a9ff4c85eaa78de0e086df82a4b814a5e363f",
+    "episodes\\softmax01_mathematical_world\\captions.srt": "01b956730e74469c193d9626a0a2e5a5c61ba79f0f46e99b93127ac560aa3b61",
+    "episodes\\softmax01_mathematical_world\\build.py": "afa4ff6f54e2f93df95c5e5725ce5c608dfc83f176d41827801ca4765b86243f",
+    "exports\\softmax01.mp4": "f3300adf787b5ce30046baebc295c4050db9a07b1725265c1b27f96eb64c4e93"
+  }
+}

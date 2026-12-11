@@ -1,0 +1,40 @@
+{
+  "stationarity": "passed",
+  "sampled_global_comparison": "passed",
+  "strict_concavity": "Hessian = -T diag(1/p_i), negative definite in interior for T>0",
+  "cases": [
+    {
+      "T": 0.7,
+      "probabilities": [
+        0.7709602966611171,
+        0.18476143415029564,
+        0.04427826918858726
+      ],
+      "expected_score": 2.72668202747253,
+      "entropy": 0.6505726491125593,
+      "objective": 3.182082881851321
+    },
+    {
+      "T": 1,
+      "probabilities": [
+        0.6652409557748218,
+        0.24472847105479764,
+        0.09003057317038046
+      ],
+      "expected_score": 2.5752103826044412,
+      "entropy": 0.8323955818399389,
+      "objective": 3.40760596444438
+    },
+    {
+      "T": 2.4,
+      "probabilities": [
+        0.47759167587954227,
+        0.3148478373853155,
+        0.2075604867351422
+      ],
+      "expected_score": 2.2700311891444005,
+      "entropy": 1.0431528173084008,
+      "objective": 4.773597950684563
+    }
+  ]
+}

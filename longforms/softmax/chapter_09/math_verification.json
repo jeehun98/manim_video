@@ -1,0 +1,17 @@
+{
+  "probabilities": [
+    0.6652409557748218,
+    0.24472847105479764,
+    0.09003057317038046
+  ],
+  "energy_probabilities": [
+    0.6652409557748218,
+    0.24472847105479764,
+    0.09003057317038046
+  ],
+  "optimal_value": 3.4076059644443806,
+  "shift_invariance": true,
+  "ratio_identity": true,
+  "optimal_value_identity": true,
+  "passed": true
+}

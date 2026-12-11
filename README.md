@@ -2654,3 +2654,7 @@ python scripts/render.py riemann01
 - 미리보기: `python scripts/render.py diffusion01 --preview`
 - 최종 렌더: `python scripts/render.py diffusion01` → `exports/diffusion01.mp4`
 - 9:16, 2분 2초, 한국어 자막 내장, 무음.
+
+## 소프트맥스에서 시작하는 수학적 세계
+
+[제작 자료](episodes/softmax01_mathematical_world/README.md) · 166초 세로 쇼츠. `python scripts/render.py softmax01 --preview`, `python scripts/render.py softmax01`. 결과 `exports/softmax01.mp4` 및 `.srt`.

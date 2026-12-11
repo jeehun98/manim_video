@@ -684,3 +684,23 @@ longforms/<ID>_<slug>/
 - [대수기하학 · 9장 — 대수와 기하 사이에서 발견하는 수학적 구조](algebraic_geometry/chapter_09/README.md): 확정 9문장·58초·16:9 1080p30·무음·전체 자막. `python longforms/algebraic_geometry/chapter_09/build.py`.
 
 - [대수기하학 0–9장 음성 포함 통합 롱폼](algebraic_geometry/full_00_09/README.md): 번호별 MP3와 영상을 먼저 결합한 뒤 통합. 1080p30·음성·전체 자막·MP4 챕터·유튜브 설명. `python longforms/algebraic_geometry/full_00_09/build.py`.
+
+- [Softmax · 1장 — 왜 점수를 확률로 바꿀 때 지수함수를 사용할까?](softmax/chapter_01/README.md): 확정 14문장·83초·12개 독립 씬, 1080p30, 전체 자막, 무음. `python longforms/softmax/chapter_01/build.py`.
+
+- [Softmax · 2장 — 점수의 차이를 확률의 비율로](softmax/chapter_02/README.md): 확정 12문장·79초·11개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_02/build.py`.
+
+- [Softmax · 3장 — 정보가 부족할 때 확률을 결정하는 방법](softmax/chapter_03/README.md): 확정 11문장·67초·10개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_03/build.py`.
+
+- [Softmax · 4장 — 최적화 문제에서 등장하는 지수함수](softmax/chapter_04/README.md): 확정 22문장·139초·17개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_04/build.py`.
+
+- [Softmax · 5장 — 물리학에서도 발견되는 동일한 확률분포](softmax/chapter_05/README.md): 확정 14문장·79초·14개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_05/build.py`.
+
+- [Softmax · 6장 — 인공지능에서 온도는 무엇을 의미할까?](softmax/chapter_06/README.md): 확정 11문장·74초·9개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_06/build.py`.
+
+- [Softmax · 7장 — 최댓값을 부드럽게 만드는 수학](softmax/chapter_07/README.md): 확정 20문장·105초·9개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_07/build.py`.
+
+- Softmax 8장: `softmax/chapter_08/` — 확률분포를 학습한다는 것, 116초. `python longforms/softmax/chapter_08/build.py` → `exports/softmax_08_long.mp4` (무음).
+
+- Softmax 9장: `softmax/chapter_09/` — 인공지능과 물리학에서 발견한 공통 구조, 37초. `python longforms/softmax/chapter_09/build.py` → `exports/softmax_09_long.mp4` (무음).
+
+- [소프트맥스 1–9장 음성 통합 롱폼](softmax/full_01_09/README.md): 13분 2.833초, 1080p30, 장별 MP3 결합·9개 챕터·통합 SRT·유튜브 설명문.

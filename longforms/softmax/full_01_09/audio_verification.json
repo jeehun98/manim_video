@@ -1,0 +1,333 @@
+{
+  "audio_alignment": "passed",
+  "sample_rate_for_comparison": 12000,
+  "chapters": [
+    {
+      "chapter": 1,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.999976425001803
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 39.32516666666667,
+          "correlation": 0.9999530906942535
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 78.65033333333334,
+          "correlation": 0.9999788531971936
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.999976425001803
+        },
+        {
+          "output": "longform",
+          "source_seconds": 39.32516666666667,
+          "correlation": 0.9999530906942535
+        },
+        {
+          "output": "longform",
+          "source_seconds": 78.65033333333334,
+          "correlation": 0.9999788531971877
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999823228410021
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 37.20008333333333,
+          "correlation": 0.999975954803197
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 74.40025,
+          "correlation": 0.999887390389386
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999841497527
+        },
+        {
+          "output": "longform",
+          "source_seconds": 37.20008333333333,
+          "correlation": 0.9999873866353105
+        },
+        {
+          "output": "longform",
+          "source_seconds": 74.40025,
+          "correlation": 0.999981765867121
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999744904976179
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 31.175083333333333,
+          "correlation": 0.9999825279560945
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 62.35025,
+          "correlation": 0.9999776594933462
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.999974287013053
+        },
+        {
+          "output": "longform",
+          "source_seconds": 31.175083333333333,
+          "correlation": 0.9999863048907863
+        },
+        {
+          "output": "longform",
+          "source_seconds": 62.35025,
+          "correlation": 0.9999842765781817
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999904091144707
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 67.05025,
+          "correlation": 0.9999861183053574
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 134.1005,
+          "correlation": 0.9999584229947722
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999901344220604
+        },
+        {
+          "output": "longform",
+          "source_seconds": 67.05025,
+          "correlation": 0.9999846696358874
+        },
+        {
+          "output": "longform",
+          "source_seconds": 134.1005,
+          "correlation": 0.9999820403558958
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999825859209716
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 37.150166666666664,
+          "correlation": 0.9999664922830401
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 74.30033333333333,
+          "correlation": 0.9999817023187739
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999826337133235
+        },
+        {
+          "output": "longform",
+          "source_seconds": 37.150166666666664,
+          "correlation": 0.9999659500027098
+        },
+        {
+          "output": "longform",
+          "source_seconds": 74.30033333333333,
+          "correlation": 0.9999816870496038
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999902900384326
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 34.875083333333336,
+          "correlation": 0.999942293906314
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 69.75025,
+          "correlation": 0.9999654598312288
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999897099224233
+        },
+        {
+          "output": "longform",
+          "source_seconds": 34.875083333333336,
+          "correlation": 0.9999796457918264
+        },
+        {
+          "output": "longform",
+          "source_seconds": 69.75025,
+          "correlation": 0.9999728447074083
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999807366260994
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 50.20025,
+          "correlation": 0.9999834090735514
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 100.4005,
+          "correlation": 0.999967086285599
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999874065154732
+        },
+        {
+          "output": "longform",
+          "source_seconds": 50.20025,
+          "correlation": 0.9999907398272191
+        },
+        {
+          "output": "longform",
+          "source_seconds": 100.4005,
+          "correlation": 0.9999791699732657
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999806927442167
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 55.75025,
+          "correlation": 0.999978361282214
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 111.5005,
+          "correlation": 0.9999838124128602
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999839561003566
+        },
+        {
+          "output": "longform",
+          "source_seconds": 55.75025,
+          "correlation": 0.999981128325925
+        },
+        {
+          "output": "longform",
+          "source_seconds": 111.5005,
+          "correlation": 0.999972269263749
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "full_voice_preserved": true,
+      "waveforms": [
+        {
+          "output": "chapter",
+          "source_seconds": 0.0,
+          "correlation": 0.9999712651330918
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 16.075083333333332,
+          "correlation": 0.9999842622832874
+        },
+        {
+          "output": "chapter",
+          "source_seconds": 32.150166666666664,
+          "correlation": 0.9999819845739394
+        },
+        {
+          "output": "longform",
+          "source_seconds": 0.0,
+          "correlation": 0.9999759850745603
+        },
+        {
+          "output": "longform",
+          "source_seconds": 16.075083333333332,
+          "correlation": 0.9999846614568542
+        },
+        {
+          "output": "longform",
+          "source_seconds": 32.150166666666664,
+          "correlation": 0.9999808881830204
+        }
+      ]
+    }
+  ],
+  "joined_picture_packet_hash": "SHA256=bcf9dee5a838a69f427cefb39b3023b5153fbdc1376b7ca62ed878355d6e5092",
+  "picture_packets_preserved": true,
+  "final_sha256": "8cf4b2c4402990597dd70ed826f9dec99841b46aa1dfd4091ce2fd60e29b0a72"
+}

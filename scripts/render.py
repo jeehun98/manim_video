@@ -31,6 +31,7 @@ EPISODES["unity01"] = ("episodes/unity01_roots/scene.py", "Shot01")
 EPISODES["irrational01"] = ("episodes/irrational01_boundaries/scene.py", "Shot01")
 EPISODES["genfunc02"] = ("episodes/genfunc02_catalan/scene.py", "Shot01")
 EPISODES["score01"] = ("episodes/score01_distribution_flow/scene.py", "Shot01")
+EPISODES["softmax01"] = ("episodes/softmax01_mathematical_world/scene.py", "Shot01")
 EPISODES["genfunc01"] = ("episodes/genfunc01_dice/scene.py", "Shot01")
 EPISODES["detsum01"] = ("episodes/detsum01_birth_to_algorithm/scenes/01/scene.py", "Shot01")
 EPISODES["csat22"] = ("episodes/csat22_sequence_count/scene.py", "Shot01")
@@ -440,6 +441,11 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
+    if a.episode == "softmax01":
+        command = [sys.executable, str(ROOT / "episodes/softmax01_mathematical_world/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
     if a.episode == "score01":
         command = [sys.executable, str(ROOT / "episodes/score01_distribution_flow/build.py")]
         if a.preview: command.append("--preview")

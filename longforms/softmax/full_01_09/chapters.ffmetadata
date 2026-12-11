@@ -1,0 +1,47 @@
+;FFMETADATA1
+title=왜 소프트맥스는 지수함수를 사용할까? | 확률·최적화·물리학·신경망 학습의 연결
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=2510
+title=왜 지수함수로 확률을 만들까?
+[CHAPTER]
+TIMEBASE=1/30
+START=2510
+END=4893
+title=점수의 차이를 확률의 비율로
+[CHAPTER]
+TIMEBASE=1/30
+START=4893
+END=6914
+title=불확실성을 나타내는 엔트로피
+[CHAPTER]
+TIMEBASE=1/30
+START=6914
+END=11088
+title=확률분포를 선택하는 최적화
+[CHAPTER]
+TIMEBASE=1/30
+START=11088
+END=13468
+title=물리학의 열평형과 볼츠만 분포
+[CHAPTER]
+TIMEBASE=1/30
+START=13468
+END=15711
+title=온도가 확률분포를 바꾸는 방식
+[CHAPTER]
+TIMEBASE=1/30
+START=15711
+END=18874
+title=최적값과 LogSumExp의 미분
+[CHAPTER]
+TIMEBASE=1/30
+START=18874
+END=22370
+title=확률분포를 학습한다는 것
+[CHAPTER]
+TIMEBASE=1/30
+START=22370
+END=23485
+title=인공지능과 물리학에서 발견한 공통 구조
