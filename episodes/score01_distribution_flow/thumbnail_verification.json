@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "path": "C:\\Users\\as042\\.codex\\generated_images\\01a25f50-b7a2-7391-9de3-6a31580fc788\\exec-a8f34e46-5465-4063-8534-48471fc012a7.png",
+      "size": [
+        941,
+        1672
+      ],
+      "sha256": "790e60986ce1e78aea4fb36768848837a9331bbb24bf82f1cb33bd71be94c289"
+    },
+    {
+      "path": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\episodes\\score01_distribution_flow\\thumbnail.png",
+      "size": [
+        941,
+        1672
+      ],
+      "sha256": "790e60986ce1e78aea4fb36768848837a9331bbb24bf82f1cb33bd71be94c289"
+    },
+    {
+      "path": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\score01_thumbnail.png",
+      "size": [
+        941,
+        1672
+      ],
+      "sha256": "790e60986ce1e78aea4fb36768848837a9331bbb24bf82f1cb33bd71be94c289"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "duration": 69,
+  "frames": 2070,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": "none - no narration audio supplied",
+  "full_decode": "passed",
+  "captions": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 5,
+      "text": "학습 데이터에서 하나의 점을 선택하고, 표준정규분포에서 무작위 벡터 하나를 뽑겠습니다.",
+      "class": "Shot01",
+      "bounds": [
+        -6.0267578,
+        6.0267578,
+        -4.048730475,
+        -3.2512695249999997
+      ]
+    },
+    {
+      "id": "02",
+      "start": 5,
+      "end": 11,
+      "text": "선택한 시간에 맞춰 원본의 크기를 줄이고, 무작위 벡터에도 정해진 크기를 곱해 더합니다.",
+      "class": "Shot02",
+      "bounds": [
+        -6.113476550000001,
+        6.113476550000001,
+        -4.048046875,
+        -3.251953125
+      ]
+    },
+    {
+      "id": "03",
+      "start": 11,
+      "end": 19,
+      "text": "이때 처음 뽑은 표준정규 벡터와 실제로 더한 변위는 구분하겠습니다. 실제 변위는 표준정규 벡터에 노이즈의 표준편차를 곱한 값입니다.",
+      "class": "Shot03",
+      "bounds": [
+        -6.301757800000001,
+        6.301757800000001,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "id": "04",
+      "start": 19,
+      "end": 26,
+      "text": "신경망에는 노이즈가 섞인 위치와 시간을 입력하고, 처음 뽑았던 표준정규 벡터를 예측하도록 하겠습니다.",
+      "class": "Shot04",
+      "bounds": [
+        -6.24960935,
+        6.24960935,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "id": "05",
+      "start": 26,
+      "end": 34,
+      "text": "우리가 직접 그 벡터를 뽑았으므로, 예측값과 정답 사이의 제곱오차를 계산할 수 있습니다. 그리고 이 오차가 작아지도록 신경망의 파라미터를 조정합니다.",
+      "class": "Shot05",
+      "bounds": [
+        -6.1267578,
+        6.1267578,
+        -4.050488275,
+        -3.2495117249999996
+      ]
+    },
+    {
+      "id": "06",
+      "start": 34,
+      "end": 42,
+      "text": "서로 다른 원본과 여러 시간에 대해 이 과정을 반복하면, 신경망은 위치와 노이즈 수준에 따른 벡터 함수를 학습하게 됩니다.",
+      "class": "Shot06",
+      "bounds": [
+        -6.176757800000001,
+        6.176757800000001,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "id": "07",
+      "start": 42,
+      "end": 50,
+      "text": "여기에는 데이터의 확률밀도함수가 필요하지 않습니다. 데이터 표본과 직접 생성한 노이즈만으로 입력과 정답을 만들 수 있기 때문입니다.",
+      "class": "Shot07",
+      "bounds": [
+        -6.377734375,
+        6.377734375,
+        -4.04921875,
+        -3.2507812499999997
+      ]
+    },
+    {
+      "id": "08",
+      "start": 50,
+      "end": 53,
+      "text": "하지만 이 학습에는 한 가지 문제가 숨어 있습니다.",
+      "class": "Shot08",
+      "bounds": [
+        -3.865625,
+        3.865625,
+        -3.8143554749999997,
+        -3.485644525
+      ]
+    },
+    {
+      "id": "09",
+      "start": 53,
+      "end": 65,
+      "text": "서로 다른 원본에 서로 다른 노이즈를 더해도, 같은 관측 위치가 나올 수 있습니다. 신경망은 원본을 보지 못하므로, 관측값만으로 실제 사용된 노이즈를 하나로 결정할 수 없습니다.",
+      "class": "Shot09",
+      "bounds": [
+        -6.0767578,
+        6.0767578,
+        -4.28359375,
+        -3.0164062499999997
+      ]
+    },
+    {
+      "id": "10",
+      "start": 65,
+      "end": 69,
+      "text": "그렇다면 제곱오차를 줄이는 학습은 어떤 답을 선택할까요?",
+      "class": "Shot10",
+      "bounds": [
+        -4.5598632750000005,
+        4.5598632750000005,
+        -3.8161132749999997,
+        -3.483886725
+      ]
+    }
+  ],
+  "encoded_caption_bright_pixels": [
+    12473,
+    11942,
+    18792,
+    14465,
+    20292,
+    16348,
+    18587,
+    6354,
+    19119,
+    8408
+  ],
+  "training_pairs": "passed",
+  "scaled_noise_distinction": "passed",
+  "squared_error": 0.45,
+  "ambiguous_observation": "passed",
+  "network_visualization": "conceptual - no trained network claimed",
+  "gradient_max_abs_error": 2.989802849739931e-11,
+  "sha256": {
+    "longforms\\score_diffusion\\chapter_06\\scene.py": "f96ae7a1a53c579946a727c9635a1a056249a124d1f119b60f12901d6e40ea3b",
+    "longforms\\score_diffusion\\chapter_06\\timing.json": "d1517765ac28ac8115028dafabb057b618c9be9337ac7d19217d73c52955052b",
+    "longforms\\score_diffusion\\chapter_06\\build.py": "3b2c7b6555d778d8fe1d1aaf7ec14fe7a38492462bbb45dab54c0f2fb5c6b123",
+    "longforms\\score_diffusion\\chapter_00\\scene.py": "bf52d3702208a61c1e298baad69f9692c6bae61518aedab92117f645a4b430ef",
+    "longforms\\score_diffusion\\chapter_02\\scene.py": "8f4a9ea4867dcbe345c0d076f15d6f29edca32e3200b5da8188ea4f40407e295",
+    "longforms\\score_diffusion\\chapter_04\\scene.py": "163cd8e4883866a978f0fac26df0b92f188ad1e65fe4ee69c0bb04e186683c5d",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "exports\\score_diffusion_06_long.mp4": "fcfb6f4ffa1b1f3f5c10281a3ca5711136c6f4fc9cbdd7faa518911ea4d90476"
+  }
+}

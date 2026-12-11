@@ -1,0 +1,14 @@
+{
+  "dimensions": [
+    1672,
+    941
+  ],
+  "format": "PNG",
+  "source": "C:\\Users\\as042\\.codex\\generated_images\\01a25f50-b7a2-7391-9de3-6a31580fc788\\exec-67f90608-23bb-48dc-8472-1f723edff4b4.png",
+  "targets": [
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\longforms\\score_diffusion\\full_00_11\\thumbnail-v2.png",
+    "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\score_diffusion_thumbnail_v2.png"
+  ],
+  "sha256": "04cdbeec76233ece87656bcf79babae9b0075a49262fdddda0f07ab6d76763d7",
+  "visual_check": "Korean text and formula checked; Gaussian sample cloud to two scattered clusters; photographic landscape removed"
+}

@@ -1,3 +1,23 @@
+- [확률분포의 기울기와 확산 모델 · 0~11장 음성 통합 롱폼](score_diffusion/full_00_11/README.md): 번호별 MP3 결합, 챕터·통합 자막·유튜브 설명문.
+- [Score diffusion 11장: 이미지 생성과 고차원 확률공간](score_diffusion/chapter_11/README.md) — 105초, 14개 독립 씬.
+- [Score diffusion 10장: 확률분포에서 새로운 표본 생성하기](score_diffusion/chapter_10/README.md) — 76초, 실제 신경망 학습·생성, 11개 독립 씬.
+- [Score diffusion 9장: 확산 과정을 역전시키는 수학](score_diffusion/chapter_09/README.md) — 110초, 16개 독립 씬.
+- [Score diffusion 8장: 노이즈 예측에서 스코어 함수로](score_diffusion/chapter_08/README.md) — 98초, 14개 독립 씬.
+- [Score diffusion 7장: 조건부 기댓값과 노이즈 예측](score_diffusion/chapter_07/README.md) — 97초, 14개 독립 씬.
+- [노이즈를 예측하는 학습 문제 · 6장](score_diffusion/chapter_06/README.md): 확정10구간·69초,10개독립씬,1080p30,무음·전체자막. 입력·정답·제곱오차와동일관측의모호성. `python longforms/score_diffusion/chapter_06/build.py`.
+
+- [노이즈 수준과 스코어 벡터장 · 5장](score_diffusion/chapter_05/README.md): 확정 9구간·60초, 9개 독립 씬, 1080p30, 무음·전체 자막. 고정좌표의 시간별 스코어 실제계산. `python longforms/score_diffusion/chapter_05/build.py`.
+
+- [노이즈를 이용한 확률분포의 변환 · 4장](score_diffusion/chapter_04/README.md): 확정 11구간·74초, 9개 독립 씬, 1080p30, 무음·전체 자막. 합성곱과 원본축소를 포함한 분포변환. `python longforms/score_diffusion/chapter_04/build.py`.
+
+- [기울기를 따라가는 것만으로 충분할까? · 3장](score_diffusion/chapter_03/README.md): 확정 11구간·76초, 9개 독립 씬, 1080p30, 무음·전체 자막. 실제 기울기 상승·랑주뱅 계산. `python longforms/score_diffusion/chapter_03/build.py`.
+
+- [로그 확률밀도와 스코어 · 2장](score_diffusion/chapter_02/README.md): 확정 14구간·86초, 9개 독립 씬, 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_02/build.py`.
+
+- [확률밀도와 기울기 · 1장](score_diffusion/chapter_01/README.md): 확정 10구간·71초, 9개 독립 씬, 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_01/build.py`.
+
+- [생성 AI와 확률분포의 기울기 · 0장](score_diffusion/chapter_00/README.md): 사용자 확정 8구간·53초, 8개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_00/build.py`.
+
 ## 등각사상 0–7장 음성 통합 롱폼
 
 [제작 자료](conformal_mapping/full_00_07/README.md): 15분 45.2초, 1080p30, 번호별 MP3 결합, MP4 챕터·통합 SRT·유튜브 설명문. `python longforms/conformal_mapping/full_00_07/build.py`

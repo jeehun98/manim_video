@@ -1,3 +1,5 @@
+- [확률분포의 기울기로 데이터 생성 쇼츠](episodes/score01_distribution_flow/README.md): 확정 29문장·169초, 12개 독립 씬, 1080×1920 30fps, 무음·전체 자막. `python scripts/render.py score01`.
+
 # Manim 교육 영상 프로젝트
 
 - [정보 보호의 기하학｜타원곡선 암호학](episodes/ecc01_geometry/brief.md) · 177초, 9:16, 1080×1920, 30fps, 무음 및 한국어 자막. `python scripts/render.py ecc01`.
