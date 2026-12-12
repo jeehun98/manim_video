@@ -1,0 +1,12 @@
+{
+  "modular_addition_cases": 144,
+  "max_coordinate_error": 1.0987806471729368e-15,
+  "example_8_7": [
+    1.1943401194869635e-15,
+    1.0,
+    0.0
+  ],
+  "sentence_end_times_match": true,
+  "duration": 188,
+  "measurement_data": false
+}

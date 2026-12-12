@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=인공지능은 수학 공식을 발견할 수 있을까? — Grokking
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1230
+title=인공지능은 수학 공식을 발견할 수 있을까?
+[CHAPTER]
+TIMEBASE=1/30
+START=1230
+END=3150
+title=계산 방법 없이 계산을 학습시키기
+[CHAPTER]
+TIMEBASE=1/30
+START=3150
+END=4630
+title=정답을 암기하던 인공지능의 변화
+[CHAPTER]
+TIMEBASE=1/30
+START=4630
+END=6040
+title=신경망 내부에서 발견된 원형 구조
+[CHAPTER]
+TIMEBASE=1/30
+START=6040
+END=8170
+title=덧셈을 회전으로 바꾸는 수학
+[CHAPTER]
+TIMEBASE=1/30
+START=8170
+END=10293
+title=삼각함수로 구현된 계산 회로
+[CHAPTER]
+TIMEBASE=1/30
+START=10293
+END=13653
+title=푸리에 성분으로 정답을 찾아내기
+[CHAPTER]
+TIMEBASE=1/30
+START=13653
+END=15922
+title=일반화 이전부터 형성되는 계산 구조
+[CHAPTER]
+TIMEBASE=1/30
+START=15922
+END=18172
+title=암기보다 규칙을 선호하게 만드는 조건
+[CHAPTER]
+TIMEBASE=1/30
+START=18172
+END=20108
+title=인공지능이 수학을 발견한다는 것

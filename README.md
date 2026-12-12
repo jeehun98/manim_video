@@ -2658,3 +2658,7 @@ python scripts/render.py riemann01
 ## 소프트맥스에서 시작하는 수학적 세계
 
 [제작 자료](episodes/softmax01_mathematical_world/README.md) · 166초 세로 쇼츠. `python scripts/render.py softmax01 --preview`, `python scripts/render.py softmax01`. 결과 `exports/softmax01.mp4` 및 `.srt`.
+# 가중치 감쇠 쇼츠
+
+[제작 자료](episodes/weightdecay01_memory_to_rule/README.md): 174초, 23개 독립 씬, 1080×1920 30fps, 무음. 전체 렌더: `py -3.12 episodes/weightdecay01_memory_to_rule/build.py`. 첫 씬 미리보기: `python scripts/render.py weightdecay01 --preview`.
+

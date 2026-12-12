@@ -1,0 +1,21 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\weightdecay01.mp4",
+  "duration": 174,
+  "frames": 5220,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": false,
+  "scenes": 23,
+  "sentences": 23,
+  "caption_continuity": true,
+  "caption_and_body_bounds": true,
+  "source_sha256": "e8c1a59bf40d860973539b71e7508cc6ac4225e00e19b12ceeccae75175ab4c2",
+  "caption_cues": 47,
+  "caption_bottom_min": -6.4161133,
+  "caption_subcue_timing": "Word-length subdivision within exact user sentence endpoints; no audio provided",
+  "output_sha256": "14c5180d720953ae96977ee5bc308d09cfce1a63333c135c3697a1c77aeb18a7",
+  "full_decode": "passed"
+}

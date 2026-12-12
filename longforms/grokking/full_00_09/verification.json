@@ -1,0 +1,213 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_full_00_09_longform.mp4",
+  "output_sha256": "db1b72631e2665864b72326c57cd17664decaaf841243a08cefbb4cb0bb3decd",
+  "duration_seconds": 670.2666666666667,
+  "video_frames": 20108,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "parts": [
+    {
+      "number": 0,
+      "source_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_01_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\인공지능공식_0.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_01_voiced.mp4",
+      "source_hashes": {
+        "video": "3a50363fa6748a1a74ea507d587ddb9ebb7161fee8f3ba0904a9e59ce03a49b4",
+        "audio": "9349fb561596a20641df18deed1924cc96499a3cce3064e2f35e97d9778d5330"
+      },
+      "original_duration": 154.0,
+      "audio_duration": 154.300522,
+      "frames": 4630,
+      "duration": 154.33333333333334,
+      "hold_seconds": 0.3333333333333428,
+      "start_seconds": 0.0,
+      "picture": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\grokking_full_00_09\\picture_0.mp4"
+    },
+    {
+      "number": 1,
+      "source_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_02_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\인공지능공식_1.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_02_voiced.mp4",
+      "source_hashes": {
+        "video": "52341a764cace3d6fd7a294c4eae0d2ceed35ba73f19c4c0ca026708131839df",
+        "audio": "462a9218a7cdaa21b2a96eab463b95459bcdb9d050477b4d2b1ecfb028d0b934"
+      },
+      "original_duration": 188.0,
+      "audio_duration": 188.750703,
+      "frames": 5663,
+      "duration": 188.76666666666668,
+      "hold_seconds": 0.7666666666666799,
+      "start_seconds": 154.33333333333334,
+      "picture": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\grokking_full_00_09\\picture_1.mp4"
+    },
+    {
+      "number": 2,
+      "source_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_03_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\인공지능공식_2.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_03_voiced.mp4",
+      "source_hashes": {
+        "video": "8e76a45d59158e383a23bde30ee25978e4d0e35fc2c12f18880cca57b987e69c",
+        "audio": "ac1a4ec55150337e667e9a32b5b22aea2e928af9bdd1bbb91ec8362caa41aad6"
+      },
+      "original_duration": 187.0,
+      "audio_duration": 187.60068,
+      "frames": 5629,
+      "duration": 187.63333333333333,
+      "hold_seconds": 0.6333333333333258,
+      "start_seconds": 343.1,
+      "picture": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\grokking_full_00_09\\picture_2.mp4"
+    },
+    {
+      "number": 3,
+      "source_video": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_04_long.mp4",
+      "audio": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\인공지능공식_3.mp3",
+      "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_04_voiced.mp4",
+      "source_hashes": {
+        "video": "d5a8036da49e541db8457d11f7a04a47b01695dfc3a5500b4922a54a70a4f504",
+        "audio": "2797aaa4449b1523afc0ded1596f686c9ccf9b4644300144c86a1c2bb5d56bbe"
+      },
+      "original_duration": 139.0,
+      "audio_duration": 139.500476,
+      "frames": 4186,
+      "duration": 139.53333333333333,
+      "hold_seconds": 0.5333333333333314,
+      "start_seconds": 530.7333333333333,
+      "picture": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\media\\grokking_full_00_09\\picture_3.mp4"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "인공지능은 수학 공식을 발견할 수 있을까?",
+      "start_seconds": 0.0,
+      "start_frame": 0
+    },
+    {
+      "title": "계산 방법 없이 계산을 학습시키기",
+      "start_seconds": 41.0,
+      "start_frame": 1230
+    },
+    {
+      "title": "정답을 암기하던 인공지능의 변화",
+      "start_seconds": 105.0,
+      "start_frame": 3150
+    },
+    {
+      "title": "신경망 내부에서 발견된 원형 구조",
+      "start_seconds": 154.33333333333334,
+      "start_frame": 4630
+    },
+    {
+      "title": "덧셈을 회전으로 바꾸는 수학",
+      "start_seconds": 201.33333333333334,
+      "start_frame": 6040
+    },
+    {
+      "title": "삼각함수로 구현된 계산 회로",
+      "start_seconds": 272.33333333333337,
+      "start_frame": 8170
+    },
+    {
+      "title": "푸리에 성분으로 정답을 찾아내기",
+      "start_seconds": 343.1,
+      "start_frame": 10293
+    },
+    {
+      "title": "일반화 이전부터 형성되는 계산 구조",
+      "start_seconds": 455.1,
+      "start_frame": 13653
+    },
+    {
+      "title": "암기보다 규칙을 선호하게 만드는 조건",
+      "start_seconds": 530.7333333333333,
+      "start_frame": 15922
+    },
+    {
+      "title": "인공지능이 수학을 발견한다는 것",
+      "start_seconds": 605.7333333333333,
+      "start_frame": 18172
+    }
+  ],
+  "caption_cues": 105,
+  "caption_continuity": true,
+  "complete_audio_preserved": true,
+  "full_decode": "passed",
+  "audio_order_and_alignment_checks": [
+    {
+      "part": 0,
+      "local_seconds": 5,
+      "correlation": 0.999980738962398,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 0,
+      "local_seconds": 77.0,
+      "correlation": 0.9999940684075954,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 0,
+      "local_seconds": 149.0,
+      "correlation": 0.9999869144138718,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 1,
+      "local_seconds": 5,
+      "correlation": 0.9781694604354315,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 1,
+      "local_seconds": 94.0,
+      "correlation": 0.979445432740649,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 1,
+      "local_seconds": 183.0,
+      "correlation": 0.9807123176776954,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 2,
+      "local_seconds": 5,
+      "correlation": 0.99997704847984,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 2,
+      "local_seconds": 93.5,
+      "correlation": 0.9999935904045566,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 2,
+      "local_seconds": 182.0,
+      "correlation": 0.9999911190537891,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 3,
+      "local_seconds": 5,
+      "correlation": 0.9833741852049888,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 3,
+      "local_seconds": 69.5,
+      "correlation": 0.9777665968085678,
+      "alignment_error_seconds": 0.0
+    },
+    {
+      "part": 3,
+      "local_seconds": 134.0,
+      "correlation": 0.9788058485614857,
+      "alignment_error_seconds": 0.0
+    }
+  ]
+}

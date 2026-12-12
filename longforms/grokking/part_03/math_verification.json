@@ -1,0 +1,18 @@
+{
+  "modular_addition_cases": 144,
+  "score_checks": 5184,
+  "max_error": 6.217248937900877e-15,
+  "minimum_correct_margin": 1.633974596215558,
+  "positions": [
+    12,
+    6,
+    4
+  ],
+  "dft_reconstruction_error": 2.886579864025407e-15,
+  "sentence_end_times_match": true,
+  "storyboard_narration_differences": [],
+  "measured_training_data": false,
+  "excluded_retains_constant_term": true,
+  "constant_term_preserved_in_both_filters": true,
+  "shared_dc_reconstruction_error": 1.5543122344752192e-15
+}

@@ -1,3 +1,4 @@
+- [Grokking 0–9장 음성 통합 롱폼](grokking/full_00_09/README.md): 인공지능공식_0–3 음원 결합, 전체 영상·통합 자막·유튜브 구간 설명.
 - [확률분포의 기울기와 확산 모델 · 0~11장 음성 통합 롱폼](score_diffusion/full_00_11/README.md): 번호별 MP3 결합, 챕터·통합 자막·유튜브 설명문.
 - [Score diffusion 11장: 이미지 생성과 고차원 확률공간](score_diffusion/chapter_11/README.md) — 105초, 14개 독립 씬.
 - [Score diffusion 10장: 확률분포에서 새로운 표본 생성하기](score_diffusion/chapter_10/README.md) — 76초, 실제 신경망 학습·생성, 11개 독립 씬.
@@ -704,3 +705,11 @@ longforms/<ID>_<slug>/
 - Softmax 9장: `softmax/chapter_09/` — 인공지능과 물리학에서 발견한 공통 구조, 37초. `python longforms/softmax/chapter_09/build.py` → `exports/softmax_09_long.mp4` (무음).
 
 - [소프트맥스 1–9장 음성 통합 롱폼](softmax/full_01_09/README.md): 13분 2.833초, 1080p30, 장별 MP3 결합·9개 챕터·통합 SRT·유튜브 설명문.
+
+- [Grokking · 첫 구간 0–2장](grokking/part_01/README.md): 사용자 제공 23문장·154초, 22개 독립 씬, 16:9 1080p30. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_01/build.py`.
+
+- [Grokking · 두 번째 구간 3–5장](grokking/part_02/README.md): 사용자 제공 31문장·188초, 30개 독립 씬(23–52), 16:9 1080p30. 임베딩→원→회전→삼각함수 계산 회로. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_02/build.py`.
+
+- [Grokking · 세 번째 구간 6–7장](grokking/part_03/README.md): 사용자 제공 30문장·187초, 30개 독립 씬(53–82), 16:9 1080p30. 다중 주파수·정답 로짓·푸리에 성분 분석·세 학습 단계. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_03/build.py`.
+
+- [Grokking 8–9장](grokking/part_04/README.md): 마지막 139초, Scene 83–103, 정규화와 결론.

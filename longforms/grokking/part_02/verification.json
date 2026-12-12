@@ -1,0 +1,16 @@
+{
+  "output": "C:\\Users\\as042\\OneDrive\\Desktop\\manim_video\\exports\\grokking_part_02_long.mp4",
+  "duration": 188,
+  "frames": 5640,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": false,
+  "scenes": 30,
+  "sentences": 31,
+  "caption_continuity": true,
+  "caption_and_body_bounds": true,
+  "source_sha256": "3b188cec7477b3349b90394387bafa53d1f50b6f3ff7a1df77e93e7e20fb306f"
+}

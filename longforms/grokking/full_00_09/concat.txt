@@ -1,0 +1,8 @@
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/grokking_full_00_09/picture_0.mp4'
+duration 154.333333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/grokking_full_00_09/picture_1.mp4'
+duration 188.766666666667
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/grokking_full_00_09/picture_2.mp4'
+duration 187.633333333333
+file 'C:/Users/as042/OneDrive/Desktop/manim_video/media/grokking_full_00_09/picture_3.mp4'
+duration 139.533333333333
