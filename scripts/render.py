@@ -376,6 +376,11 @@ EPISODES["schrodmap01"] = ("episodes/schrodmap01_mathematical_world/scene.py", "
 
 EPISODES["shor01"] = ("episodes/shor01_period_qft/scene.py", "Shot01")
 
+EPISODES["tensor01"] = ("episodes/tensor01_triangle/scene.py", "TriangleShort")
+
+EPISODES["tensor01r"] = ("episodes/tensor01_revised/scene.py", "TriangleRevision")
+EPISODES["tensor02"] = ("episodes/tensor02_rank/build.py", "RankDistance")
+EPISODES["tensor03"] = ("episodes/tensor03_width/build.py", "MeanWidth")
 def main():
     p = argparse.ArgumentParser()
     quantum_projects = {
@@ -990,6 +995,9 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
+    if a.episode in ("tensor01r", "tensor02", "tensor03"):
+        subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
+        return
     if a.episode == "unity01":
         command = [sys.executable, str(ROOT / "episodes/unity01_roots/build.py")]
         if a.preview:
@@ -1012,6 +1020,12 @@ def main():
     latest = max((media / "videos").rglob(scene + ".mp4"), key=lambda p: p.stat().st_mtime)
     output = ROOT / "exports" / (a.episode + ("_preview" if a.preview else "") + ".mp4")
     output.parent.mkdir(exist_ok=True)
+    if a.episode == "tensor01":
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(latest), "-c", "copy",
+                        "-bsf:v", "setts=pts=round(PTS/512)*512:dts=round(DTS/512)*512:duration=512",
+                        "-movflags", "+faststart", str(output)], check=True)
+        print("Export:", output)
+        return
     if a.episode == "sqrt01":
         finish = (ROOT / source).with_name("finish.py")
         command = [sys.executable, str(finish), str(latest), str(output)]

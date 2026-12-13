@@ -2662,3 +2662,11 @@ python scripts/render.py riemann01
 
 [제작 자료](episodes/weightdecay01_memory_to_rule/README.md): 174초, 23개 독립 씬, 1080×1920 30fps, 무음. 전체 렌더: `py -3.12 episodes/weightdecay01_memory_to_rule/build.py`. 첫 씬 미리보기: `python scripts/render.py weightdecay01 --preview`.
 
+
+- tensor01 · 삼각형과 행렬 곱셈 하한 — [소스](episodes/tensor01_triangle/scene.py) · `python scripts/render.py tensor01`
+
+- tensor01r · 171초 수정판 [소스](episodes/tensor01_revised/scene.py) · `python scripts/render.py tensor01r` · [연출 기준](SHORTS_DIRECTION.md)
+
+- tensor02 · 행렬의 랭크로 공간의 거리를 측정할 수 있을까? · `python scripts/render.py tensor02`
+
+- tensor03 · 두 점 사이의 거리를 넘어 | 정사영의 기하학 · `python scripts/render.py tensor03`
