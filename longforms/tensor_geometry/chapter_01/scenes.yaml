@@ -1,0 +1,75 @@
+{
+  "id": "tensor_geometry_01",
+  "duration": 87,
+  "scenes": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 10,
+      "directory": "scenes/01",
+      "duration_seconds": 10,
+      "class": "Shot01"
+    },
+    {
+      "id": "02",
+      "start": 10,
+      "end": 22,
+      "directory": "scenes/02",
+      "duration_seconds": 12,
+      "class": "Shot02"
+    },
+    {
+      "id": "03",
+      "start": 22,
+      "end": 40,
+      "directory": "scenes/03",
+      "duration_seconds": 18,
+      "class": "Shot03"
+    },
+    {
+      "id": "04",
+      "start": 40,
+      "end": 53,
+      "directory": "scenes/04",
+      "duration_seconds": 13,
+      "class": "Shot04"
+    },
+    {
+      "id": "05",
+      "start": 53,
+      "end": 63,
+      "directory": "scenes/05",
+      "duration_seconds": 10,
+      "class": "Shot05"
+    },
+    {
+      "id": "06",
+      "start": 63,
+      "end": 69,
+      "directory": "scenes/06",
+      "duration_seconds": 6,
+      "class": "Shot06"
+    },
+    {
+      "id": "07",
+      "start": 69,
+      "end": 79,
+      "directory": "scenes/07",
+      "duration_seconds": 10,
+      "class": "Shot07"
+    },
+    {
+      "id": "08",
+      "start": 79,
+      "end": 87,
+      "directory": "scenes/08",
+      "duration_seconds": 8,
+      "class": "Shot08"
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  }
+}
