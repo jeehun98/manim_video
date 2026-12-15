@@ -1,3 +1,5 @@
+- [고전 확률론은 왜 양자역학이 될 수 없을까?](continuous_swap/README.md) · 97문장, 20개 씬, 560초. [수학 롱폼 공통 연출 기준](MANIM_LONGFORM.md)
+
 - [Grokking 0–9장 음성 통합 롱폼](grokking/full_00_09/README.md): 인공지능공식_0–3 음원 결합, 전체 영상·통합 자막·유튜브 구간 설명.
 - [확률분포의 기울기와 확산 모델 · 0~11장 음성 통합 롱폼](score_diffusion/full_00_11/README.md): 번호별 MP3 결합, 챕터·통합 자막·유튜브 설명문.
 - [Score diffusion 11장: 이미지 생성과 고차원 확률공간](score_diffusion/chapter_11/README.md) — 105초, 14개 독립 씬.

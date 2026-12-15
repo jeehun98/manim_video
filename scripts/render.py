@@ -380,7 +380,13 @@ EPISODES["tensor01"] = ("episodes/tensor01_triangle/scene.py", "TriangleShort")
 
 EPISODES["tensor01r"] = ("episodes/tensor01_revised/scene.py", "TriangleRevision")
 EPISODES["tensor02"] = ("episodes/tensor02_rank/build.py", "RankDistance")
+EPISODES["quantum14"] = ("quantum_series/episodes/ep14_interference/build.py", "Interference")
 EPISODES["tensor03"] = ("episodes/tensor03_width/build.py", "MeanWidth")
+EPISODES["tau01"] = ("episodes/tau01_width/build.py", "TauWidth")
+EPISODES["flip01"] = ("episodes/flip01_orientation/build.py", "Orientation")
+EPISODES["inverse01"] = ("episodes/inverse01_probability/build.py", "ProbabilityInverse")
+EPISODES["vote01"] = ("episodes/vote01_arrow/build.py", "VoteArrow")
+EPISODES["bhinfo01"] = ("episodes/bhinfo01_paradox/build.py", "BlackHoleInfo")
 def main():
     p = argparse.ArgumentParser()
     quantum_projects = {
@@ -995,7 +1001,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
-    if a.episode in ("tensor01r", "tensor02", "tensor03"):
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "flip01", "inverse01", "vote01", "bhinfo01"):
         subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
         return
     if a.episode == "unity01":
