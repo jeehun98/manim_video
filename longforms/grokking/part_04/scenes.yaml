@@ -1,0 +1,64 @@
+scenes:
+  - id: '83'
+    class: Shot83
+    duration: 7
+  - id: '84'
+    class: Shot84
+    duration: 4
+  - id: '85'
+    class: Shot85
+    duration: 8
+  - id: '86'
+    class: Shot86
+    duration: 5
+  - id: '87'
+    class: Shot87
+    duration: 5
+  - id: '88'
+    class: Shot88
+    duration: 8
+  - id: '89'
+    class: Shot89
+    duration: 4
+  - id: '90'
+    class: Shot90
+    duration: 11
+  - id: '91'
+    class: Shot91
+    duration: 6
+  - id: '92'
+    class: Shot92
+    duration: 9
+  - id: '93'
+    class: Shot93
+    duration: 8
+  - id: '94'
+    class: Shot94
+    duration: 2
+  - id: '95'
+    class: Shot95
+    duration: 6
+  - id: '96'
+    class: Shot96
+    duration: 7
+  - id: '97'
+    class: Shot97
+    duration: 12
+  - id: '98'
+    class: Shot98
+    duration: 8
+  - id: '99'
+    class: Shot99
+    duration: 6
+  - id: '100'
+    class: Shot100
+    duration: 9
+  - id: '101'
+    class: Shot101
+    duration: 3
+  - id: '102'
+    class: Shot102
+    duration: 5
+  - id: '103'
+    class: Shot103
+    duration: 6

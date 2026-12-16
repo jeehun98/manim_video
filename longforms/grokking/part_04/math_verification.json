@@ -1,0 +1,99 @@
+{
+  "weight_space": [
+    {
+      "w": [
+        2,
+        0
+      ],
+      "prediction": 2,
+      "norm_squared": 4
+    },
+    {
+      "w": [
+        0,
+        2
+      ],
+      "prediction": 2,
+      "norm_squared": 4
+    },
+    {
+      "w": [
+        1,
+        1
+      ],
+      "prediction": 2,
+      "norm_squared": 2
+    },
+    {
+      "w": [
+        3,
+        -1
+      ],
+      "prediction": 2,
+      "norm_squared": 10
+    }
+  ],
+  "minimum_norm_squared": 2,
+  "minimum_at": [
+    1,
+    1
+  ],
+  "proof": "w1^2+(2-w1)^2=2(w1-1)^2+2",
+  "same_function_parameterizations": [
+    {
+      "weights": [
+        1,
+        1
+      ],
+      "product": 1,
+      "norm_squared": 2
+    },
+    {
+      "weights": [
+        10,
+        0.1
+      ],
+      "product": 1,
+      "norm_squared": 100.01
+    }
+  ],
+  "bias_training_x": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "bias_functions": "x+a*sin(pi*x), a in {-0.45,0,0.45}",
+  "new_input": 0.5,
+  "new_predictions": [
+    0.05,
+    0.5,
+    0.95
+  ],
+  "illustrative_only": true,
+  "narration_end_seconds": [
+    7,
+    11,
+    19,
+    24,
+    29,
+    37,
+    41,
+    52,
+    58,
+    67,
+    75,
+    77,
+    83,
+    90,
+    102,
+    110,
+    116,
+    125,
+    128,
+    133,
+    139
+  ],
+  "total_frames": 4170
+}

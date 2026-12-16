@@ -1,0 +1,224 @@
+{
+  "duration": 105,
+  "frames": 3150,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": "none - no narration audio supplied",
+  "full_decode": "passed",
+  "captions": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "가로와 세로가 각각 512픽셀인 컬러 이미지 하나를 생각해 보겠습니다.",
+      "bounds": [
+        -5.4387695250000005,
+        5.4387695250000005,
+        -3.8134765749999997,
+        -3.486523425
+      ]
+    },
+    {
+      "start": 4,
+      "end": 16,
+      "text": "각 픽셀에는 빨강, 초록, 파랑을 나타내는 세 개의 값이 있습니다. 이 값들을 순서대로 나열하면, 하나의 이미지를 786,432개의 좌표를 가진 벡터로 표현할 수 있습니다.",
+      "bounds": [
+        -5.977734375000001,
+        5.977734375000001,
+        -4.282226575,
+        -3.0177734249999997
+      ]
+    },
+    {
+      "start": 16,
+      "end": 20,
+      "text": "따라서 이미지 하나는 약 79만 차원 공간 위의 한 점에 해당합니다.",
+      "bounds": [
+        -5.085058575000001,
+        5.085058575000001,
+        -3.815820325,
+        -3.484179675
+      ]
+    },
+    {
+      "start": 20,
+      "end": 27,
+      "text": "여러 이미지가 가진 공통적인 구조는 이 고차원 공간에서 데이터가 어떤 위치에 분포하는지에 반영됩니다.",
+      "bounds": [
+        -6.06464845,
+        6.06464845,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "text": "각 좌표에 가우시안 노이즈를 더하는 것은 화면에서는 픽셀에 잡음을 섞는 과정이고, 공간에서는 이미지에 해당하는 점을 무작위로 이동시키는 과정입니다.",
+      "bounds": [
+        -6.196875,
+        6.196875,
+        -4.055664075,
+        -3.2443359249999997
+      ]
+    },
+    {
+      "start": 36,
+      "end": 44,
+      "text": "여기에서도 신경망은 노이즈가 섞인 이미지와 시간을 입력받아, 처음 사용한 표준정규 노이즈 벡터를 예측하도록 학습할 수 있습니다.",
+      "bounds": [
+        -5.852734375000001,
+        5.852734375000001,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "start": 44,
+      "end": 49,
+      "text": "그 예측값을 이용하면 노이즈가 섞인 이미지 분포의 스코어를 추정할 수 있습니다.",
+      "bounds": [
+        -6.2923828,
+        6.2923828,
+        -3.8163085999999997,
+        -3.4836914
+      ]
+    },
+    {
+      "start": 49,
+      "end": 56,
+      "text": "생성할 때는 고차원 표준정규분포에서 점 하나를 뽑고, 학습한 스코어가 정하는 운동에 따라 그 위치를 변화시킵니다.",
+      "bounds": [
+        -6.077246075000001,
+        6.077246075000001,
+        -4.050488275,
+        -3.2495117249999996
+      ]
+    },
+    {
+      "start": 56,
+      "end": 66,
+      "text": "화면에서 보면 무작위 잡음이 점차 이미지로 바뀌는 과정입니다. 공간에서 보면 단순한 분포가 이미지 데이터의 복잡한 분포로 변하는 과정입니다.",
+      "bounds": [
+        -6.068554675,
+        6.068554675,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    },
+    {
+      "start": 66,
+      "end": 79,
+      "text": "실제 모델은 픽셀을 직접 다루기도 하고, 이미지를 압축한 잠재공간에서 이 과정을 수행하기도 합니다. 어느 경우든 여기서 살펴본 핵심은 분포의 구조를 학습하고 그 구조를 이용해 표본을 생성한다는 데 있습니다.",
+      "bounds": [
+        -6.301757800000001,
+        6.301757800000001,
+        -4.28359375,
+        -3.0164062499999997
+      ]
+    },
+    {
+      "start": 79,
+      "end": 82,
+      "text": "이제 처음의 두 질문에 답할 수 있습니다.",
+      "bounds": [
+        -3.1080078,
+        3.1080078,
+        -3.8161132749999997,
+        -3.483886725
+      ]
+    },
+    {
+      "start": 82,
+      "end": 89,
+      "text": "확률밀도함수를 직접 알지 못해도, 데이터에 더한 노이즈를 예측하는 학습으로 로그밀도의 기울기를 추정할 수 있습니다.",
+      "bounds": [
+        -6.0269531,
+        6.0269531,
+        -4.04921875,
+        -3.2507812499999997
+      ]
+    },
+    {
+      "start": 89,
+      "end": 97,
+      "text": "그리고 노이즈 수준마다 달라지는 이 기울기를 적절한 운동 방정식에 결합하면, 무작위 점들의 분포를 데이터의 분포로 바꿀 수 있습니다.",
+      "bounds": [
+        -6.0658203,
+        6.0658203,
+        -4.050195325,
+        -3.249804675
+      ]
+    },
+    {
+      "start": 97,
+      "end": 105,
+      "text": "화면에서 노이즈가 이미지로 바뀌는 동안, 그 뒤에서는 확률분포를 따라 점들을 이동시키는 기하학적 변화가 일어나고 있는 것입니다.",
+      "bounds": [
+        -6.079199200000001,
+        6.079199200000001,
+        -4.04921875,
+        -3.2507812499999997
+      ]
+    }
+  ],
+  "encoded_caption_bright_pixels": [
+    9386,
+    17378,
+    8390,
+    13408,
+    20715,
+    17620,
+    10205,
+    15719,
+    19528,
+    22664,
+    5403,
+    16375,
+    18162,
+    17397
+  ],
+  "rgb_shape": [
+    512,
+    512,
+    3
+  ],
+  "dimension": 786432,
+  "selected_rgb": [
+    44,
+    70,
+    91
+  ],
+  "forward_noise_reconstruction_error": 8.881784197001252e-16,
+  "pixel_roundtrip": "exact",
+  "image_generation_visual": "explicit concept transition - not actual image-model generation",
+  "particle_visual": "chapter 10 actual 2D learned generation; not a projection of image space",
+  "latent_shape_example": [
+    64,
+    64,
+    4
+  ],
+  "latent_dimension": 16384,
+  "sha256": {
+    "longforms\\score_diffusion\\chapter_11\\scene.py": "3eb00faefff33676583a09e5b8ea1254e1d4d5b5d3a4100784537d95bb7d785f",
+    "longforms\\score_diffusion\\chapter_11\\timing.json": "7a19b96e6d5bb5197035d8effb46f669caf3f46cc94fdae85cc2fd529d0cabd2",
+    "longforms\\score_diffusion\\chapter_11\\build.py": "cba712236f8d1b48f7a8f81c837206a4e56c57b9503e4608e1ff8a3116d51ecd",
+    "longforms\\score_diffusion\\chapter_00\\scene.py": "bf52d3702208a61c1e298baad69f9692c6bae61518aedab92117f645a4b430ef",
+    "longforms\\score_diffusion\\chapter_02\\scene.py": "8f4a9ea4867dcbe345c0d076f15d6f29edca32e3200b5da8188ea4f40407e295",
+    "longforms\\score_diffusion\\chapter_04\\scene.py": "163cd8e4883866a978f0fac26df0b92f188ad1e65fe4ee69c0bb04e186683c5d",
+    "longforms\\score_diffusion\\chapter_06\\scene.py": "f96ae7a1a53c579946a727c9635a1a056249a124d1f119b60f12901d6e40ea3b",
+    "longforms\\score_diffusion\\chapter_07\\scene.py": "cfe359a0c4c102f77dd5bbabb78bf8b5079a732d8e4bf97ba97994e9d53aec54",
+    "longforms\\score_diffusion\\chapter_08\\scene.py": "5b072fd647b218ac789e76624b5d69df224b02488e16fac58468f267daf2e9fe",
+    "longforms\\score_diffusion\\chapter_09\\scene.py": "7a94a55aad664677bfd00bcd97ac7e65e1d2f126b98b4f671dae456e02ba309e",
+    "longforms\\score_diffusion\\chapter_10\\scene.py": "70f1d7f7c368e96081318197098da53aef555bd3ea177342ea0c95b1c4079ca7",
+    "longforms\\score_diffusion\\chapter_09\\simulation.py": "2177716325ded55ca3343aa779692b9b0be57b4541ee4bd737b0fc2ef7844b97",
+    "longforms\\score_diffusion\\chapter_09\\simulation.npz": "e0018d07f3e200d96c49dcdac7b8f96c77a18a65ecdab2699956bb7395528c66",
+    "longforms\\score_diffusion\\chapter_10\\generation.npz": "ddce9a8e490ba7ba41a392a4330c6990a4799125a74631fda5cb3c416c083c06",
+    "longforms\\score_diffusion\\chapter_10\\weights.npz": "78d392a691ea1fa56581de2fec5b280511f3c116f5d40cf4a17a39eef918a285",
+    "longforms\\score_diffusion\\chapter_10\\training_report.json": "71cc141f7b81cbabfadf2b5e874bb734be7ae93f4ef03e925fca9dc31a427087",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "exports\\score_diffusion_11_long.mp4": "f72b6544c932f9c02809757693086301851b1184271c4bfd6a7109e26e443416"
+  }
+}

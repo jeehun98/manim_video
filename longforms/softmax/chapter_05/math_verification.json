@@ -1,0 +1,33 @@
+{
+  "normalization": "passed",
+  "mean_energy_constraint": "passed",
+  "entropy_stationarity_on_constraint": "passed",
+  "free_energy_minimum_comparison": "20000 sampled distributions passed",
+  "affine_identity": "J = 3 - F/epsilon when T_AI = theta",
+  "cases": [
+    {
+      "theta": 1,
+      "probabilities": [
+        0.6652409557748218,
+        0.24472847105479764,
+        0.09003057317038046
+      ],
+      "mean_energy": 0.42478961739555854,
+      "entropy": 0.8323955818399389,
+      "free_energy": -0.40760596444438035,
+      "ai_objective": 3.40760596444438
+    },
+    {
+      "theta": 3.2,
+      "probabilities": [
+        0.4411355246225835,
+        0.32274164429745816,
+        0.23612283107995824
+      ],
+      "mean_energy": 0.7949873064573747,
+      "entropy": 1.0668366719445521,
+      "free_energy": -2.618890043765192,
+      "ai_objective": 5.618890043765192
+    }
+  ]
+}

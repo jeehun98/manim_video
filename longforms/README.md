@@ -1,3 +1,26 @@
+- [고전 확률론은 왜 양자역학이 될 수 없을까?](continuous_swap/README.md) · 97문장, 20개 씬, 560초. [수학 롱폼 공통 연출 기준](MANIM_LONGFORM.md)
+
+- [Grokking 0–9장 음성 통합 롱폼](grokking/full_00_09/README.md): 인공지능공식_0–3 음원 결합, 전체 영상·통합 자막·유튜브 구간 설명.
+- [확률분포의 기울기와 확산 모델 · 0~11장 음성 통합 롱폼](score_diffusion/full_00_11/README.md): 번호별 MP3 결합, 챕터·통합 자막·유튜브 설명문.
+- [Score diffusion 11장: 이미지 생성과 고차원 확률공간](score_diffusion/chapter_11/README.md) — 105초, 14개 독립 씬.
+- [Score diffusion 10장: 확률분포에서 새로운 표본 생성하기](score_diffusion/chapter_10/README.md) — 76초, 실제 신경망 학습·생성, 11개 독립 씬.
+- [Score diffusion 9장: 확산 과정을 역전시키는 수학](score_diffusion/chapter_09/README.md) — 110초, 16개 독립 씬.
+- [Score diffusion 8장: 노이즈 예측에서 스코어 함수로](score_diffusion/chapter_08/README.md) — 98초, 14개 독립 씬.
+- [Score diffusion 7장: 조건부 기댓값과 노이즈 예측](score_diffusion/chapter_07/README.md) — 97초, 14개 독립 씬.
+- [노이즈를 예측하는 학습 문제 · 6장](score_diffusion/chapter_06/README.md): 확정10구간·69초,10개독립씬,1080p30,무음·전체자막. 입력·정답·제곱오차와동일관측의모호성. `python longforms/score_diffusion/chapter_06/build.py`.
+
+- [노이즈 수준과 스코어 벡터장 · 5장](score_diffusion/chapter_05/README.md): 확정 9구간·60초, 9개 독립 씬, 1080p30, 무음·전체 자막. 고정좌표의 시간별 스코어 실제계산. `python longforms/score_diffusion/chapter_05/build.py`.
+
+- [노이즈를 이용한 확률분포의 변환 · 4장](score_diffusion/chapter_04/README.md): 확정 11구간·74초, 9개 독립 씬, 1080p30, 무음·전체 자막. 합성곱과 원본축소를 포함한 분포변환. `python longforms/score_diffusion/chapter_04/build.py`.
+
+- [기울기를 따라가는 것만으로 충분할까? · 3장](score_diffusion/chapter_03/README.md): 확정 11구간·76초, 9개 독립 씬, 1080p30, 무음·전체 자막. 실제 기울기 상승·랑주뱅 계산. `python longforms/score_diffusion/chapter_03/build.py`.
+
+- [로그 확률밀도와 스코어 · 2장](score_diffusion/chapter_02/README.md): 확정 14구간·86초, 9개 독립 씬, 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_02/build.py`.
+
+- [확률밀도와 기울기 · 1장](score_diffusion/chapter_01/README.md): 확정 10구간·71초, 9개 독립 씬, 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_01/build.py`.
+
+- [생성 AI와 확률분포의 기울기 · 0장](score_diffusion/chapter_00/README.md): 사용자 확정 8구간·53초, 8개 독립 씬, 16:9 1080p30, 무음·전체 자막. `python longforms/score_diffusion/chapter_00/build.py`.
+
 ## 등각사상 0–7장 음성 통합 롱폼
 
 [제작 자료](conformal_mapping/full_00_07/README.md): 15분 45.2초, 1080p30, 번호별 MP3 결합, MP4 챕터·통합 SRT·유튜브 설명문. `python longforms/conformal_mapping/full_00_07/build.py`
@@ -664,3 +687,31 @@ longforms/<ID>_<slug>/
 - [대수기하학 · 9장 — 대수와 기하 사이에서 발견하는 수학적 구조](algebraic_geometry/chapter_09/README.md): 확정 9문장·58초·16:9 1080p30·무음·전체 자막. `python longforms/algebraic_geometry/chapter_09/build.py`.
 
 - [대수기하학 0–9장 음성 포함 통합 롱폼](algebraic_geometry/full_00_09/README.md): 번호별 MP3와 영상을 먼저 결합한 뒤 통합. 1080p30·음성·전체 자막·MP4 챕터·유튜브 설명. `python longforms/algebraic_geometry/full_00_09/build.py`.
+
+- [Softmax · 1장 — 왜 점수를 확률로 바꿀 때 지수함수를 사용할까?](softmax/chapter_01/README.md): 확정 14문장·83초·12개 독립 씬, 1080p30, 전체 자막, 무음. `python longforms/softmax/chapter_01/build.py`.
+
+- [Softmax · 2장 — 점수의 차이를 확률의 비율로](softmax/chapter_02/README.md): 확정 12문장·79초·11개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_02/build.py`.
+
+- [Softmax · 3장 — 정보가 부족할 때 확률을 결정하는 방법](softmax/chapter_03/README.md): 확정 11문장·67초·10개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_03/build.py`.
+
+- [Softmax · 4장 — 최적화 문제에서 등장하는 지수함수](softmax/chapter_04/README.md): 확정 22문장·139초·17개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_04/build.py`.
+
+- [Softmax · 5장 — 물리학에서도 발견되는 동일한 확률분포](softmax/chapter_05/README.md): 확정 14문장·79초·14개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_05/build.py`.
+
+- [Softmax · 6장 — 인공지능에서 온도는 무엇을 의미할까?](softmax/chapter_06/README.md): 확정 11문장·74초·9개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_06/build.py`.
+
+- [Softmax · 7장 — 최댓값을 부드럽게 만드는 수학](softmax/chapter_07/README.md): 확정 20문장·105초·9개 독립 씬, 1080p30·전체 자막·무음. `python longforms/softmax/chapter_07/build.py`.
+
+- Softmax 8장: `softmax/chapter_08/` — 확률분포를 학습한다는 것, 116초. `python longforms/softmax/chapter_08/build.py` → `exports/softmax_08_long.mp4` (무음).
+
+- Softmax 9장: `softmax/chapter_09/` — 인공지능과 물리학에서 발견한 공통 구조, 37초. `python longforms/softmax/chapter_09/build.py` → `exports/softmax_09_long.mp4` (무음).
+
+- [소프트맥스 1–9장 음성 통합 롱폼](softmax/full_01_09/README.md): 13분 2.833초, 1080p30, 장별 MP3 결합·9개 챕터·통합 SRT·유튜브 설명문.
+
+- [Grokking · 첫 구간 0–2장](grokking/part_01/README.md): 사용자 제공 23문장·154초, 22개 독립 씬, 16:9 1080p30. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_01/build.py`.
+
+- [Grokking · 두 번째 구간 3–5장](grokking/part_02/README.md): 사용자 제공 31문장·188초, 30개 독립 씬(23–52), 16:9 1080p30. 임베딩→원→회전→삼각함수 계산 회로. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_02/build.py`.
+
+- [Grokking · 세 번째 구간 6–7장](grokking/part_03/README.md): 사용자 제공 30문장·187초, 30개 독립 씬(53–82), 16:9 1080p30. 다중 주파수·정답 로짓·푸리에 성분 분석·세 학습 단계. 설명용 시각화, 음원 미제공으로 무음·전체 자막. `py -3.12 longforms/grokking/part_03/build.py`.
+
+- [Grokking 8–9장](grokking/part_04/README.md): 마지막 139초, Scene 83–103, 정규화와 결론.

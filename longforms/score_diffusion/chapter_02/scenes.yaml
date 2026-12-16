@@ -1,0 +1,28 @@
+scenes:
+  - id: "01"
+    duration: 4
+    spec: scenes/01/spec.md
+  - id: "02"
+    duration: 10
+    spec: scenes/02/spec.md
+  - id: "03"
+    duration: 10
+    spec: scenes/03/spec.md
+  - id: "04"
+    duration: 8
+    spec: scenes/04/spec.md
+  - id: "05"
+    duration: 13
+    spec: scenes/05/spec.md
+  - id: "06"
+    duration: 5
+    spec: scenes/06/spec.md
+  - id: "07"
+    duration: 16
+    spec: scenes/07/spec.md
+  - id: "08"
+    duration: 16
+    spec: scenes/08/spec.md
+  - id: "09"
+    duration: 4
+    spec: scenes/09/spec.md

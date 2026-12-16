@@ -7296,5 +7296,51 @@
     "questions": [
       "시점별 주변분포가 같을 때 개별 경로와 결합분포는 어떻게 달라질 수 있는가?"
     ]
+  },
+  {
+    "id": "fokker-planck-equation",
+    "name": "포커–플랑크 방정식",
+    "aliases": [
+      "Fokker–Planck equation",
+      "Kolmogorov forward equation",
+      "콜모고로프 전진 방정식"
+    ],
+    "type": "Concept",
+    "domain": "확률론",
+    "description": "확률미분방정식이 유도하는 시점별 확률밀도의 변화를 기술한다. 아래 식은 공간에 무관한 등방 확산계수 g(t)를 쓰는 경우다.",
+    "formula": "\\partial_t p_t=-\\nabla\\cdot(f p_t)+\\tfrac12 g(t)^2\\Delta p_t",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "개별 경로의 무작위성이 밀도 방정식에서는 어떤 항으로 나타나는가?"
+    ]
+  },
+  {
+    "id": "probability-continuity-equation",
+    "name": "확률밀도의 연속 방정식",
+    "aliases": [
+      "Probability continuity equation",
+      "Liouville equation",
+      "확률 보존 방정식"
+    ],
+    "type": "Concept",
+    "domain": "확률론",
+    "description": "속도장에 따른 확률질량의 이동을 발산으로 기술한다. 점의 이동 방향뿐 아니라 속도장의 압축과 팽창이 밀도에 영향을 준다.",
+    "formula": "\\partial_t p_t=-\\nabla\\cdot(p_t v_t)",
+    "tags": [
+      "확산 모델"
+    ],
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "learningStatus": "unassessed",
+    "questions": [
+      "스코어 방향으로 이동하는 것만으로 목표 분포의 퍼짐이 보존되지 않는 이유는 무엇인가?"
+    ]
   }
 ]

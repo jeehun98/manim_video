@@ -1,0 +1,25 @@
+{
+  "frames": 14460,
+  "seconds": 482,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30.0,
+  "sentences": 78,
+  "subtitles": 140,
+  "chapters": [
+    0,
+    73,
+    116,
+    182,
+    248,
+    306,
+    337,
+    398,
+    442,
+    482
+  ],
+  "full_decode": true,
+  "audio": 0
+}

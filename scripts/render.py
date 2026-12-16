@@ -3,6 +3,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = {"20": ("episodes/20_softmax_attention_finale/scene.py", "SoftmaxAttentionFinale"), "19": ("episodes/19_softmax_entropy/scene.py", "SoftmaxEntropy"), "18": ("episodes/18_softmax_lse/scene.py", "SoftmaxLSE"), "17": ("episodes/17_softmax_sigmoid/scene.py", "SoftmaxSigmoid"), "16": ("episodes/16_softmax_jacobian/scene.py", "SoftmaxJacobian"), "15": ("episodes/15_softmax_temperature/scene.py", "SoftmaxTemperature"), "14": ("episodes/14_softmax_ratio/scene.py", "SoftmaxRatio"), "13": ("episodes/13_softmax_shift/scene.py", "SoftmaxShift"), "12": ("episodes/12_softmax_intro/scene.py", "SoftmaxIntroduction"), "11": ("episodes/11_sigmoid_finale/scene.py", "SigmoidFinale"), "10": ("episodes/10_sigmoid_cdf/scene.py", "SigmoidCDF"), "09": ("episodes/09_sigmoid_distribution/scene.py", "SigmoidDistribution"), "08": ("episodes/08_sigmoid_saturation/scene.py", "SigmoidSaturation"), "07": ("episodes/07_sigmoid_derivative/scene.py", "SigmoidDerivative"), "06": ("episodes/06_sigmoid_intro/scene.py", "SigmoidIntroduction"), "05": ("episodes/05_computation_simplification/scene.py", "ComputationSimplification"), "04": ("episodes/04_irreversibility/scene.py", "Irreversibility"), "03": ("episodes/03_relu_change_magnitude/scene.py", "ReLUChangeMagnitude"), "01": ("episodes/01_relu/scene.py", "ReLUIntroduction"), "02": ("episodes/02_relu_information_loss/scene.py", "ReLUInformationLoss"), "legacy": ("archive/relu_short.py", "ReLUShort")}
 EPISODES["ssm01"] = ("episodes/ssm01_matrix_memory/scene.py", "StateSpaceFilm")
+EPISODES["weightdecay01"] = ("episodes/weightdecay01_memory_to_rule/scene.py", "Shot01")
 EPISODES["hopfield02"] = ("episodes/hopfield02_attention/scene.py", "HopfieldFilm")
 EPISODES["poincare01"] = ("episodes/poincare01_hierarchy/scene.py", "PoincareFilm")
 EPISODES["rope01"] = ("episodes/rope01_complex_rotation/scene.py", "RopeFilm")
@@ -30,6 +31,8 @@ EPISODES["solitary01"] = ("episodes/solitary01_kdv/scene.py", "SolitaryWaveShort
 EPISODES["unity01"] = ("episodes/unity01_roots/scene.py", "Shot01")
 EPISODES["irrational01"] = ("episodes/irrational01_boundaries/scene.py", "Shot01")
 EPISODES["genfunc02"] = ("episodes/genfunc02_catalan/scene.py", "Shot01")
+EPISODES["score01"] = ("episodes/score01_distribution_flow/scene.py", "Shot01")
+EPISODES["softmax01"] = ("episodes/softmax01_mathematical_world/scene.py", "Shot01")
 EPISODES["genfunc01"] = ("episodes/genfunc01_dice/scene.py", "Shot01")
 EPISODES["detsum01"] = ("episodes/detsum01_birth_to_algorithm/scenes/01/scene.py", "Shot01")
 EPISODES["csat22"] = ("episodes/csat22_sequence_count/scene.py", "Shot01")
@@ -373,6 +376,17 @@ EPISODES["schrodmap01"] = ("episodes/schrodmap01_mathematical_world/scene.py", "
 
 EPISODES["shor01"] = ("episodes/shor01_period_qft/scene.py", "Shot01")
 
+EPISODES["tensor01"] = ("episodes/tensor01_triangle/scene.py", "TriangleShort")
+
+EPISODES["tensor01r"] = ("episodes/tensor01_revised/scene.py", "TriangleRevision")
+EPISODES["tensor02"] = ("episodes/tensor02_rank/build.py", "RankDistance")
+EPISODES["quantum14"] = ("quantum_series/episodes/ep14_interference/build.py", "Interference")
+EPISODES["tensor03"] = ("episodes/tensor03_width/build.py", "MeanWidth")
+EPISODES["tau01"] = ("episodes/tau01_width/build.py", "TauWidth")
+EPISODES["flip01"] = ("episodes/flip01_orientation/build.py", "Orientation")
+EPISODES["inverse01"] = ("episodes/inverse01_probability/build.py", "ProbabilityInverse")
+EPISODES["vote01"] = ("episodes/vote01_arrow/build.py", "VoteArrow")
+EPISODES["bhinfo01"] = ("episodes/bhinfo01_paradox/build.py", "BlackHoleInfo")
 def main():
     p = argparse.ArgumentParser()
     quantum_projects = {
@@ -439,6 +453,16 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
+    if a.episode == "softmax01":
+        command = [sys.executable, str(ROOT / "episodes/softmax01_mathematical_world/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
+    if a.episode == "score01":
+        command = [sys.executable, str(ROOT / "episodes/score01_distribution_flow/build.py")]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
     if a.episode == "shor01":
         command = [sys.executable, str(ROOT / "episodes/shor01_period_qft/build.py")]
         if a.preview: command.append("--preview")
@@ -977,6 +1001,9 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "flip01", "inverse01", "vote01", "bhinfo01"):
+        subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
+        return
     if a.episode == "unity01":
         command = [sys.executable, str(ROOT / "episodes/unity01_roots/build.py")]
         if a.preview:
@@ -999,6 +1026,12 @@ def main():
     latest = max((media / "videos").rglob(scene + ".mp4"), key=lambda p: p.stat().st_mtime)
     output = ROOT / "exports" / (a.episode + ("_preview" if a.preview else "") + ".mp4")
     output.parent.mkdir(exist_ok=True)
+    if a.episode == "tensor01":
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(latest), "-c", "copy",
+                        "-bsf:v", "setts=pts=round(PTS/512)*512:dts=round(DTS/512)*512:duration=512",
+                        "-movflags", "+faststart", str(output)], check=True)
+        print("Export:", output)
+        return
     if a.episode == "sqrt01":
         finish = (ROOT / source).with_name("finish.py")
         command = [sys.executable, str(finish), str(latest), str(output)]

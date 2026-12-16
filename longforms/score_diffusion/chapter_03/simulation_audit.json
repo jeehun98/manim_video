@@ -1,0 +1,39 @@
+{
+  "eta": 0.01,
+  "n": 600,
+  "initial_left": 300,
+  "initial_right": 300,
+  "trajectory_seed": 507,
+  "checkpoints": {
+    "0": {
+      "left": 299,
+      "right": 301,
+      "vertical_std": 0.0009842805725418782
+    },
+    "100": {
+      "left": 300,
+      "right": 300,
+      "vertical_std": 0.5925375025341982
+    },
+    "250": {
+      "left": 299,
+      "right": 301,
+      "vertical_std": 0.6216544618264322
+    },
+    "500": {
+      "left": 293,
+      "right": 307,
+      "vertical_std": 0.6340979716643441
+    },
+    "1000": {
+      "left": 290,
+      "right": 310,
+      "vertical_std": 0.59748048495515
+    },
+    "2000": {
+      "left": 288,
+      "right": 312,
+      "vertical_std": 0.6006044887596875
+    }
+  }
+}

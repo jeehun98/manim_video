@@ -1,0 +1,154 @@
+id: grokking_part_03
+title: Grokking · 6–7장
+video: {width: 1920, height: 1080, fps: 30}
+scenes:
+  - id: '53'
+    directory: scenes/53
+    class: Shot53
+    duration_seconds: 5
+    transition: matched_state
+  - id: '54'
+    directory: scenes/54
+    class: Shot54
+    duration_seconds: 5
+    transition: matched_state
+  - id: '55'
+    directory: scenes/55
+    class: Shot55
+    duration_seconds: 8
+    transition: matched_state
+  - id: '56'
+    directory: scenes/56
+    class: Shot56
+    duration_seconds: 6
+    transition: matched_state
+  - id: '57'
+    directory: scenes/57
+    class: Shot57
+    duration_seconds: 5
+    transition: matched_state
+  - id: '58'
+    directory: scenes/58
+    class: Shot58
+    duration_seconds: 8
+    transition: matched_state
+  - id: '59'
+    directory: scenes/59
+    class: Shot59
+    duration_seconds: 7
+    transition: matched_state
+  - id: '60'
+    directory: scenes/60
+    class: Shot60
+    duration_seconds: 3
+    transition: matched_state
+  - id: '61'
+    directory: scenes/61
+    class: Shot61
+    duration_seconds: 9
+    transition: matched_state
+  - id: '62'
+    directory: scenes/62
+    class: Shot62
+    duration_seconds: 4
+    transition: matched_state
+  - id: '63'
+    directory: scenes/63
+    class: Shot63
+    duration_seconds: 6
+    transition: matched_state
+  - id: '64'
+    directory: scenes/64
+    class: Shot64
+    duration_seconds: 5
+    transition: matched_state
+  - id: '65'
+    directory: scenes/65
+    class: Shot65
+    duration_seconds: 6
+    transition: matched_state
+  - id: '66'
+    directory: scenes/66
+    class: Shot66
+    duration_seconds: 6
+    transition: matched_state
+  - id: '67'
+    directory: scenes/67
+    class: Shot67
+    duration_seconds: 7
+    transition: matched_state
+  - id: '68'
+    directory: scenes/68
+    class: Shot68
+    duration_seconds: 7
+    transition: matched_state
+  - id: '69'
+    directory: scenes/69
+    class: Shot69
+    duration_seconds: 6
+    transition: matched_state
+  - id: '70'
+    directory: scenes/70
+    class: Shot70
+    duration_seconds: 9
+    transition: matched_state
+  - id: '71'
+    directory: scenes/71
+    class: Shot71
+    duration_seconds: 5
+    transition: matched_state
+  - id: '72'
+    directory: scenes/72
+    class: Shot72
+    duration_seconds: 7
+    transition: matched_state
+  - id: '73'
+    directory: scenes/73
+    class: Shot73
+    duration_seconds: 6
+    transition: matched_state
+  - id: '74'
+    directory: scenes/74
+    class: Shot74
+    duration_seconds: 8
+    transition: matched_state
+  - id: '75'
+    directory: scenes/75
+    class: Shot75
+    duration_seconds: 9
+    transition: matched_state
+  - id: '76'
+    directory: scenes/76
+    class: Shot76
+    duration_seconds: 4
+    transition: matched_state
+  - id: '77'
+    directory: scenes/77
+    class: Shot77
+    duration_seconds: 4
+    transition: matched_state
+  - id: '78'
+    directory: scenes/78
+    class: Shot78
+    duration_seconds: 6
+    transition: matched_state
+  - id: '79'
+    directory: scenes/79
+    class: Shot79
+    duration_seconds: 5
+    transition: matched_state
+  - id: '80'
+    directory: scenes/80
+    class: Shot80
+    duration_seconds: 8
+    transition: matched_state
+  - id: '81'
+    directory: scenes/81
+    class: Shot81
+    duration_seconds: 3
+    transition: matched_state
+  - id: '82'
+    directory: scenes/82
+    class: Shot82
+    duration_seconds: 10
+    transition: matched_state

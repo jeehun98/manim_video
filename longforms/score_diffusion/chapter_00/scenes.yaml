@@ -1,0 +1,33 @@
+scenes:
+  - id: "01"
+    class: Shot01
+    duration: 7
+    spec: scenes/01/spec.md
+  - id: "02"
+    class: Shot02
+    duration: 10
+    spec: scenes/02/spec.md
+  - id: "03"
+    class: Shot03
+    duration: 6
+    spec: scenes/03/spec.md
+  - id: "04"
+    class: Shot04
+    duration: 11
+    spec: scenes/04/spec.md
+  - id: "05"
+    class: Shot05
+    duration: 5
+    spec: scenes/05/spec.md
+  - id: "06"
+    class: Shot06
+    duration: 5
+    spec: scenes/06/spec.md
+  - id: "07"
+    class: Shot07
+    duration: 5
+    spec: scenes/07/spec.md
+  - id: "08"
+    class: Shot08
+    duration: 4
+    spec: scenes/08/spec.md

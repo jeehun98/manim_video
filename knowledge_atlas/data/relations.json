@@ -3471,11 +3471,12 @@
     "sourceIds": [
       "ref-song-score-sde"
     ],
-    "verificationStatus": "proposed",
-    "provenance": "ai_suggestion",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
     "questions": [],
     "limitations": "주변분포의 일치는 경로 분포의 일치를 의미하지 않는다.",
-    "sourceLocator": "§4.3 식 (13), 부록 D.1"
+    "sourceLocator": "§4.3 식 (13), 부록 D.1",
+    "reviewNote": "2026-12-11: Song et al. arXiv:2011.13456v2 §4.3 및 부록 D.1 식 (35)–(37), D.3 식 (42) 원문 검토. 공간에 무관한 g(t), 정확한 스코어 및 같은 초기분포 조건의 주변분포 일치로 한정."
   },
   {
     "id": "heat-equation--related_to--forward-diffusion",
@@ -3494,5 +3495,81 @@
     "questions": [],
     "limitations": "원본을 감쇠하는 DDPM의 연속시간 VP SDE에는 드리프트 항도 있다.",
     "sourceLocator": "§3.1, 부록 B 및 D.1"
+  },
+  {
+    "id": "forward-diffusion--representation--fokker-planck-equation",
+    "source": "forward-diffusion",
+    "target": "fokker-planck-equation",
+    "type": "representation",
+    "directed": true,
+    "description": "순방향 SDE의 주변밀도 변화는 포커–플랑크 방정식으로 표현된다.",
+    "conditions": "dX=f(X,t)dt+g(t)dW이며 밀도 및 필요한 미분이 존재.",
+    "evidence": "부록 D.1 식 (35)에 G=g(t)I를 대입하면 드리프트 발산과 라플라시안 항을 얻는다.",
+    "limitations": "공간 의존 확산행렬에는 이 단순 라플라시안 식을 그대로 쓸 수 없다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "sourceLocator": "부록 D.1 식 (35)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "reviewNote": "2026-12-11: Song et al. arXiv:2011.13456v2 부록 D.1 식 (35)–(37), (42)를 원문 대조. 공간에 무관한 등방 확산계수의 경우 및 정칙성과 동일 초기분포 조건으로 검토 범위를 한정.",
+    "questions": []
+  },
+  {
+    "id": "fokker-planck-equation--transformation--probability-continuity-equation",
+    "source": "fokker-planck-equation",
+    "target": "probability-continuity-equation",
+    "type": "transformation",
+    "directed": true,
+    "description": "확산항을 스코어를 포함하는 확률 흐름 속도로 흡수해 확률 보존 형태로 쓴다.",
+    "conditions": "p_t>0인 영역에서 미분 가능하고 g는 공간에 무관.",
+    "evidence": "∇p=p∇log p를 사용하면 v=f−(g²/2)∇log p로 ∂_t p=−∇·(pv)를 얻는다.",
+    "limitations": "공간 의존 확산행렬에서는 추가 발산 보정이 필요하다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "sourceLocator": "부록 D.1 식 (35)–(37), D.3 식 (42)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "reviewNote": "2026-12-11: Song et al. arXiv:2011.13456v2 부록 D.1 식 (35)–(37), (42)를 원문 대조. 공간에 무관한 등방 확산계수의 경우 및 정칙성과 동일 초기분포 조건으로 검토 범위를 한정.",
+    "questions": []
+  },
+  {
+    "id": "probability-continuity-equation--derivation--probability-flow-ode",
+    "source": "probability-continuity-equation",
+    "target": "probability-flow-ode",
+    "type": "derivation",
+    "directed": true,
+    "description": "밀도의 연속 방정식으로 확률 흐름 ODE와 순방향 SDE의 주변분포 일치를 설명한다.",
+    "conditions": "정확한 스코어, 같은 초기분포, 흐름 및 밀도 방정식의 적절한 존재·유일성 조건.",
+    "evidence": "부록 D.1은 동일한 전진 밀도 방정식을 갖는 결정론적 속도장을 구성한다.",
+    "limitations": "시점별 주변분포 일치이며 개별 경로나 경로의 결합분포 일치는 아니다. 근사 스코어와 수치 적분에는 오차가 있다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "sourceLocator": "부록 D.1 식 (37) 및 결론",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "reviewNote": "2026-12-11: Song et al. arXiv:2011.13456v2 부록 D.1 식 (35)–(37), (42)를 원문 대조. 공간에 무관한 등방 확산계수의 경우 및 정칙성과 동일 초기분포 조건으로 검토 범위를 한정.",
+    "questions": []
+  },
+  {
+    "id": "fokker-planck-equation--specialization--heat-equation",
+    "source": "fokker-planck-equation",
+    "target": "heat-equation",
+    "type": "specialization",
+    "directed": true,
+    "description": "상수 확산계수와 영 드리프트에서는 밀도 방정식이 열방정식이 된다.",
+    "conditions": "f=0, g는 상수, 적절한 초기·경계조건.",
+    "evidence": "식 (35)에 f=0, G=gI를 대입하면 ∂_t p=(g²/2)Δp다.",
+    "limitations": "원본을 감쇠하는 VP 확산에는 영이 아닌 드리프트가 있어 순수 열방정식과 다르다.",
+    "sourceIds": [
+      "ref-song-score-sde"
+    ],
+    "sourceLocator": "부록 D.1 식 (35)",
+    "verificationStatus": "verified",
+    "provenance": "literature_review",
+    "reviewNote": "2026-12-11: Song et al. arXiv:2011.13456v2 부록 D.1 식 (35)–(37), (42)를 원문 대조. 공간에 무관한 등방 확산계수의 경우 및 정칙성과 동일 초기분포 조건으로 검토 범위를 한정.",
+    "questions": []
   }
 ]

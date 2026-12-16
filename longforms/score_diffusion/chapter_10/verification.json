@@ -1,0 +1,348 @@
+{
+  "duration": 76,
+  "frames": 2280,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": "none - no narration audio supplied",
+  "full_decode": "passed",
+  "captions": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "두 군집 데이터로 학습한 신경망을 고정하고, 화면에서 원본 점들을 지우겠습니다.",
+      "bounds": [
+        -6.2923828,
+        6.2923828,
+        -3.8221679749999997,
+        -3.477832025
+      ]
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "이제 표준정규분포에서 새로운 점들을 뽑습니다. 이 점들이 생성의 출발점입니다.",
+      "bounds": [
+        -6.2330078,
+        6.2330078,
+        -3.815820325,
+        -3.484179675
+      ]
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "순방향 확산의 마지막 분포는 표준정규분포에 충분히 가까워지도록 설계했다고 하겠습니다.",
+      "bounds": [
+        -6.101757800000001,
+        6.101757800000001,
+        -4.04921875,
+        -3.2507812499999997
+      ]
+    },
+    {
+      "start": 16,
+      "end": 26,
+      "text": "각 점의 위치와 시간을 신경망에 입력하면 노이즈 예측값이 나옵니다. 이를 스코어로 변환하고, 확률 흐름 상미분방정식에 넣어 이동 속도를 계산합니다.",
+      "bounds": [
+        -5.8923828,
+        5.8923828,
+        -4.05703125,
+        -3.2429687499999997
+      ]
+    },
+    {
+      "start": 26,
+      "end": 29,
+      "text": "시간을 거꾸로 진행하면서 이 과정을 반복해 보겠습니다.",
+      "bounds": [
+        -4.3425781,
+        4.3425781,
+        -3.8134765749999997,
+        -3.486523425
+      ]
+    },
+    {
+      "start": 29,
+      "end": 38,
+      "text": "처음에는 원점 주변에 하나의 덩어리로 퍼져 있던 점들이 점차 두 군집의 형태를 드러냅니다. 노이즈 수준이 낮아질수록 각 군집 안의 세부적인 구조도 나타납니다.",
+      "bounds": [
+        -6.2923828,
+        6.2923828,
+        -4.048730475,
+        -3.2512695249999997
+      ]
+    },
+    {
+      "start": 38,
+      "end": 47,
+      "text": "이때 목표는 단순히 두 봉우리의 위치를 맞추는 것이 아닙니다. 각 군집의 폭과 모양, 그리고 두 군집이 차지하는 비율까지 재현하는 것입니다.",
+      "bounds": [
+        -6.006933600000001,
+        6.006933600000001,
+        -4.058300775,
+        -3.2416992249999996
+      ]
+    },
+    {
+      "start": 47,
+      "end": 52,
+      "text": "충분히 정확한 스코어와 계산을 사용하면, 이러한 특징들을 함께 근사할 수 있습니다.",
+      "bounds": [
+        -5.726757800000001,
+        5.726757800000001,
+        -4.050488275,
+        -3.2495117249999996
+      ]
+    },
+    {
+      "start": 52,
+      "end": 59,
+      "text": "생성 중에 원본 점을 하나씩 골라 옮길 필요는 없습니다. 새로운 난수와 학습한 벡터장을 이용해 표본을 만들어내기 때문입니다.",
+      "bounds": [
+        -6.0032226500000005,
+        6.0032226500000005,
+        -4.048730475,
+        -3.2512695249999997
+      ]
+    },
+    {
+      "start": 59,
+      "end": 69,
+      "text": "다만 새로운 난수에서 출발한다는 사실만으로 학습 데이터의 암기가 배제되는 것은 아닙니다. 이 방법의 학습 목표는 데이터가 나타나는 확률적 구조를 추정하는 데 있습니다.",
+      "bounds": [
+        -6.3696289,
+        6.3696289,
+        -4.284570325,
+        -3.015429675
+      ]
+    },
+    {
+      "start": 69,
+      "end": 76,
+      "text": "그렇다면 점 하나가 두 개가 아니라 수십만 개의 좌표를 가진다면, 같은 과정은 무엇을 만들어낼까요?",
+      "bounds": [
+        -6.0017578,
+        6.0017578,
+        -4.047851575,
+        -3.2521484249999997
+      ]
+    }
+  ],
+  "encoded_caption_bright_pixels": [
+    11135,
+    11685,
+    12808,
+    19964,
+    7387,
+    20645,
+    17789,
+    11343,
+    17601,
+    17037,
+    12919
+  ],
+  "training": {
+    "seed_training": 1010,
+    "seed_generation": 1011,
+    "seed_second": 1012,
+    "device": "cuda",
+    "updates": 10000,
+    "batch": 512,
+    "architecture": [
+      3,
+      64,
+      64,
+      64,
+      2
+    ],
+    "activation": "SiLU",
+    "parameter_count": 8706,
+    "residual": "sqrt(r)*x + sqrt(1-r)*F(x,r)",
+    "ema": true,
+    "validation_noise_mse": 0.4130052924156189,
+    "optimizer": "Adam with cosine learning rate",
+    "source": {
+      "n": 24000,
+      "left": 0.29925,
+      "mean": [
+        0.8844016194343567,
+        0.006412118207663298
+      ],
+      "variance": [
+        4.439696788787842,
+        0.35707879066467285
+      ],
+      "clusters": [
+        {
+          "n": 7182,
+          "mean": [
+            -2.2057881355285645,
+            0.01467997394502163
+          ],
+          "std": [
+            0.599872887134552,
+            0.5950429439544678
+          ]
+        },
+        {
+          "n": 16818,
+          "mean": [
+            2.204038619995117,
+            0.0028813700191676617
+          ],
+          "std": [
+            0.6021457314491272,
+            0.5985991358757019
+          ]
+        }
+      ]
+    },
+    "generated": {
+      "n": 6000,
+      "left": 0.313,
+      "mean": [
+        0.8159393668174744,
+        0.016462713479995728
+      ],
+      "variance": [
+        4.892392158508301,
+        0.33297333121299744
+      ],
+      "clusters": [
+        {
+          "n": 1878,
+          "mean": [
+            -2.337400436401367,
+            0.03165634721517563
+          ],
+          "std": [
+            0.5995880365371704,
+            0.5621523261070251
+          ]
+        },
+        {
+          "n": 4122,
+          "mean": [
+            2.252615451812744,
+            0.009540443308651447
+          ],
+          "std": [
+            0.602706789970398,
+            0.5835636258125305
+          ]
+        }
+      ]
+    },
+    "second": {
+      "n": 6000,
+      "left": 0.323,
+      "mean": [
+        0.7752609252929688,
+        0.0026664554607123137
+      ],
+      "variance": [
+        4.99830961227417,
+        0.3363724648952484
+      ],
+      "clusters": [
+        {
+          "n": 1938,
+          "mean": [
+            -2.3347935676574707,
+            0.011368117295205593
+          ],
+          "std": [
+            0.6259915828704834,
+            0.5616042613983154
+          ]
+        },
+        {
+          "n": 4062,
+          "mean": [
+            2.259082794189453,
+            -0.0014851298183202744
+          ],
+          "std": [
+            0.6160997748374939,
+            0.5884942412376404
+          ]
+        }
+      ]
+    },
+    "T": 5,
+    "t_min": 0.005,
+    "steps": 500,
+    "solver": "explicit midpoint",
+    "generation_inputs": "fresh N(0,I) and frozen learned network only",
+    "elapsed_seconds": 28.939897060394287,
+    "training_log": [
+      {
+        "step": 1000,
+        "loss": 0.3776485323905945
+      },
+      {
+        "step": 2000,
+        "loss": 0.3753228187561035
+      },
+      {
+        "step": 3000,
+        "loss": 0.4158940315246582
+      },
+      {
+        "step": 4000,
+        "loss": 0.38074296712875366
+      },
+      {
+        "step": 5000,
+        "loss": 0.39323049783706665
+      },
+      {
+        "step": 6000,
+        "loss": 0.40079188346862793
+      },
+      {
+        "step": 7000,
+        "loss": 0.38740143179893494
+      },
+      {
+        "step": 8000,
+        "loss": 0.43308454751968384
+      },
+      {
+        "step": 9000,
+        "loss": 0.47520971298217773
+      },
+      {
+        "step": 10000,
+        "loss": 0.4280937910079956
+      }
+    ]
+  },
+  "numpy_vs_torch_prediction_max_abs_error": 5.960464477539062e-07,
+  "independent_ode_replay_max_abs_error": 6.1426432332867265e-06,
+  "memorization_claim": "not inferred from independent random seeds",
+  "sha256": {
+    "longforms\\score_diffusion\\chapter_10\\scene.py": "70f1d7f7c368e96081318197098da53aef555bd3ea177342ea0c95b1c4079ca7",
+    "longforms\\score_diffusion\\chapter_10\\timing.json": "6f8d633ce1781bba0498113e17c3c8f5c7d8df1b23a0bd66f4eae2422105d6d9",
+    "longforms\\score_diffusion\\chapter_10\\build.py": "8deea77572654ccc4f98a88fe235c80171560659b8e73bea4e67a5832ae62ae7",
+    "longforms\\score_diffusion\\chapter_10\\train_generate.py": "4dc4f06a6449981086d50572503e31c08c8bec7f09e34edcddcd40899d0602e4",
+    "longforms\\score_diffusion\\chapter_10\\noise_predictor.pt": "e86ff5eb87daf16e8d7d6cba9f0cde44c3a57baa5bc58cc90d62a08838da19ed",
+    "longforms\\score_diffusion\\chapter_10\\weights.npz": "78d392a691ea1fa56581de2fec5b280511f3c116f5d40cf4a17a39eef918a285",
+    "longforms\\score_diffusion\\chapter_10\\generation.npz": "ddce9a8e490ba7ba41a392a4330c6990a4799125a74631fda5cb3c416c083c06",
+    "longforms\\score_diffusion\\chapter_10\\training_report.json": "71cc141f7b81cbabfadf2b5e874bb734be7ae93f4ef03e925fca9dc31a427087",
+    "longforms\\score_diffusion\\chapter_00\\scene.py": "bf52d3702208a61c1e298baad69f9692c6bae61518aedab92117f645a4b430ef",
+    "longforms\\score_diffusion\\chapter_02\\scene.py": "8f4a9ea4867dcbe345c0d076f15d6f29edca32e3200b5da8188ea4f40407e295",
+    "longforms\\score_diffusion\\chapter_04\\scene.py": "163cd8e4883866a978f0fac26df0b92f188ad1e65fe4ee69c0bb04e186683c5d",
+    "longforms\\score_diffusion\\chapter_06\\scene.py": "f96ae7a1a53c579946a727c9635a1a056249a124d1f119b60f12901d6e40ea3b",
+    "longforms\\score_diffusion\\chapter_07\\scene.py": "cfe359a0c4c102f77dd5bbabb78bf8b5079a732d8e4bf97ba97994e9d53aec54",
+    "longforms\\score_diffusion\\chapter_08\\scene.py": "5b072fd647b218ac789e76624b5d69df224b02488e16fac58468f267daf2e9fe",
+    "longforms\\score_diffusion\\chapter_09\\scene.py": "7a94a55aad664677bfd00bcd97ac7e65e1d2f126b98b4f671dae456e02ba309e",
+    "longforms\\score_diffusion\\chapter_09\\simulation.py": "2177716325ded55ca3343aa779692b9b0be57b4541ee4bd737b0fc2ef7844b97",
+    "longforms\\score_diffusion\\chapter_09\\simulation.npz": "e0018d07f3e200d96c49dcdac7b8f96c77a18a65ecdab2699956bb7395528c66",
+    "quantum_series\\shared\\theme.py": "fcdad41dd56dddcef8fc9000f85e2ad6dd95788c18e651fd9de2be26b726b73b",
+    "exports\\score_diffusion_10_long.mp4": "d2d1cb4604d4c1ab53a5390702eb315b03db831dbe0a57007d392ed5235b0cbe"
+  }
+}

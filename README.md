@@ -1,3 +1,13 @@
+- [두 책과 블랙홀 정보 역설](episodes/bhinfo01_paradox/brief.md) · 29문장, 176초, 무음 쇼츠. `py -3.12 scripts/render.py bhinfo01 --preview`로 대표 프레임을 검수하고 `py -3.12 scripts/render.py bhinfo01`로 렌더한다.
+
+- [세 표가 만드는 순환](episodes/vote01_arrow/brief.md) · 26문장, 171초, 무음 쇼츠. `py -3.12 scripts/render.py vote01 --preview`로 대표 프레임을 검수하고 `py -3.12 scripts/render.py vote01`로 렌더한다.
+
+- [역행렬이 확률을 되돌리지 못할 때](episodes/inverse01_probability/brief.md) · 28문장, 175초, 무음 쇼츠. `py -3.12 scripts/render.py inverse01 --preview`로 대표 프레임 검수 후 `py -3.12 scripts/render.py inverse01`.
+
+- [방향을 뒤집는 순간](episodes/flip01_orientation/brief.md) · 24문장, 162초, 무음 쇼츠. `py -3.12 scripts/render.py flip01 --preview`로 대표 프레임 검수 후 `py -3.12 scripts/render.py flip01`.
+
+- [확률분포의 기울기로 데이터 생성 쇼츠](episodes/score01_distribution_flow/README.md): 확정 29문장·169초, 12개 독립 씬, 1080×1920 30fps, 무음·전체 자막. `python scripts/render.py score01`.
+
 # Manim 교육 영상 프로젝트
 
 - [정보 보호의 기하학｜타원곡선 암호학](episodes/ecc01_geometry/brief.md) · 177초, 9:16, 1080×1920, 30fps, 무음 및 한국어 자막. `python scripts/render.py ecc01`.
@@ -2652,3 +2662,27 @@ python scripts/render.py riemann01
 - 미리보기: `python scripts/render.py diffusion01 --preview`
 - 최종 렌더: `python scripts/render.py diffusion01` → `exports/diffusion01.mp4`
 - 9:16, 2분 2초, 한국어 자막 내장, 무음.
+
+## 소프트맥스에서 시작하는 수학적 세계
+
+[제작 자료](episodes/softmax01_mathematical_world/README.md) · 166초 세로 쇼츠. `python scripts/render.py softmax01 --preview`, `python scripts/render.py softmax01`. 결과 `exports/softmax01.mp4` 및 `.srt`.
+# 가중치 감쇠 쇼츠
+
+[제작 자료](episodes/weightdecay01_memory_to_rule/README.md): 174초, 23개 독립 씬, 1080×1920 30fps, 무음. 전체 렌더: `py -3.12 episodes/weightdecay01_memory_to_rule/build.py`. 첫 씬 미리보기: `python scripts/render.py weightdecay01 --preview`.
+
+
+- tensor01 · 삼각형과 행렬 곱셈 하한 — [소스](episodes/tensor01_triangle/scene.py) · `python scripts/render.py tensor01`
+
+- tensor01r · 171초 수정판 [소스](episodes/tensor01_revised/scene.py) · `python scripts/render.py tensor01r` · [연출 기준](SHORTS_DIRECTION.md)
+
+- tensor02 · 행렬의 랭크로 공간의 거리를 측정할 수 있을까? · `python scripts/render.py tensor02`
+
+- tensor03 · 두 점 사이의 거리를 넘어 | 정사영의 기하학 · `python scripts/render.py tensor03`
+정폭도형과 π·τ 쇼츠는 `episodes/tau01_width/scene.py`와 `build.py`에서 제작한다. `python scripts/render.py tau01 --preview`로 대표 화면을 확인하고 `python scripts/render.py tau01`로 164초 무음 영상을 출력한다.
+
+
+### 양자 간섭 쇼츠 (quantum14)
+[EP14 제작 자료](quantum_series/episodes/ep14_interference/) · 35문장, 170초, 무음. `script.txt`와 `prepare.py`로 원고 및 자막 생성. `scene.py`는 Manim 글자와 프레임별 도형을 합성한다.
+- `python scripts/render.py quantum14 --preview` 대표 화면 모음
+- `python scripts/render.py quantum14` → `exports/quantum14.mp4`, `exports/quantum14.srt`
+- `python quantum_series/episodes/ep14_interference/verify.py` 전체 디코딩 및 타이밍 검사

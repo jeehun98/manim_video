@@ -1,0 +1,68 @@
+{
+  "initial_norm_squared": 120,
+  "rule_norm_squared": 4,
+  "after_decay_loss": 0.6,
+  "gradient": [
+    -5.999999999999998,
+    -0.19999999999999996,
+    -0.3999999999999999,
+    -0.5999999999999996,
+    -0.7999999999999998
+  ],
+  "corrected": [
+    0.17999999999999994,
+    1.806,
+    3.612,
+    5.418,
+    7.224
+  ],
+  "corrected_prediction": [
+    1.986,
+    3.972,
+    5.958,
+    7.944
+  ],
+  "zero_loss_minimizer": 1.935483870967742,
+  "minimum_zero_loss_norm_squared": 3.870967741935484,
+  "learning_rate": 0.03,
+  "weight_decay": 0.1,
+  "trace": [
+    {
+      "step": 0,
+      "w": 0.17999999999999994,
+      "norm_squared": 97.88148000000001
+    },
+    {
+      "step": 100,
+      "w": 0.639384643220513,
+      "norm_squared": 55.42328159792964
+    },
+    {
+      "step": 300,
+      "w": 1.2219996964913131,
+      "norm_squared": 19.352865064820172
+    },
+    {
+      "step": 600,
+      "w": 1.6420983948994028,
+      "norm_squared": 6.402437506146296
+    },
+    {
+      "step": 1000,
+      "w": 1.8429247575010803,
+      "norm_squared": 4.077183487344251
+    },
+    {
+      "step": 2000,
+      "w": 1.9249813870748855,
+      "norm_squared": 3.846681702514044
+    }
+  ],
+  "new_input_5_prediction": 9.624906935374428,
+  "unseen_memory_default": 0,
+  "source": "https://arxiv.org/html/2301.05217v3",
+  "note": "Toy model computed directly; research scene is a labeled schematic, not a rerun of transformer training.",
+  "finite_difference_gradient_max_error": 2.6955437881781563e-11,
+  "zero_loss_minimum_proof": "w^2+30(2-w)^2=31(w-60/31)^2+120/31",
+  "penalized_trace_note": "Repeated updates minimize data loss plus a penalty; its near-perfect predictions are not the exact zero-loss family."
+}

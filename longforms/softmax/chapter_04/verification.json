@@ -1,0 +1,22 @@
+{
+  "duration": 139,
+  "frames": 4170,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "audio": "none",
+  "captions": 22,
+  "independent_scenes": 17,
+  "full_decode": "passed",
+  "caption_bounds": "passed",
+  "sentence_timing": "passed",
+  "hashes": {
+    "scene.py": "0ad615c07f03f0521e54c9e6300ff8ae4aecdc420225d526084345170d1d251f",
+    "build.py": "d4d03fd7835877b0dc68f7983af5ba57c35cf0f6252b4428f4417186e335d56c",
+    "timing.json": "2a6eb6a63323cd4344667ca3817fcdf544aca2c4ee24876b43e1b0a43ea9f584",
+    "captions.srt": "73017f8fe5f6c72e8041e48a285bb69aab0eac5624be305e0796311b5f8d2ab6",
+    "softmax_04_long.mp4": "d8828b6e49a46515fd778e20da9a55b2327e528c15c07d6e44d0cd6cc6430821"
+  }
+}
