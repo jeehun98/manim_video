@@ -380,6 +380,7 @@ EPISODES["tensor01"] = ("episodes/tensor01_triangle/scene.py", "TriangleShort")
 
 EPISODES["tensor01r"] = ("episodes/tensor01_revised/scene.py", "TriangleRevision")
 EPISODES["tensor02"] = ("episodes/tensor02_rank/build.py", "RankDistance")
+EPISODES["quantum15"] = ("quantum_series/episodes/ep15_teleportation/build.py", "Teleportation")
 EPISODES["quantum14"] = ("quantum_series/episodes/ep14_interference/build.py", "Interference")
 EPISODES["tensor03"] = ("episodes/tensor03_width/build.py", "MeanWidth")
 EPISODES["tau01"] = ("episodes/tau01_width/build.py", "TauWidth")
@@ -387,6 +388,8 @@ EPISODES["flip01"] = ("episodes/flip01_orientation/build.py", "Orientation")
 EPISODES["inverse01"] = ("episodes/inverse01_probability/build.py", "ProbabilityInverse")
 EPISODES["vote01"] = ("episodes/vote01_arrow/build.py", "VoteArrow")
 EPISODES["bhinfo01"] = ("episodes/bhinfo01_paradox/build.py", "BlackHoleInfo")
+EPISODES["bloch01"] = ("quantum_series/episodes/bloch01_disk/scene.py", "Camera")
+
 def main():
     p = argparse.ArgumentParser()
     quantum_projects = {
@@ -453,6 +456,11 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
+    if a.episode == "bloch01":
+        command = [sys.executable, str(ROOT / EPISODES[a.episode][0])]
+        if a.preview: command.append("--preview")
+        subprocess.run(command, cwd=ROOT, check=True)
+        return
     if a.episode == "softmax01":
         command = [sys.executable, str(ROOT / "episodes/softmax01_mathematical_world/build.py")]
         if a.preview: command.append("--preview")
@@ -1001,7 +1009,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
-    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "flip01", "inverse01", "vote01", "bhinfo01"):
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01"):
         subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
         return
     if a.episode == "unity01":

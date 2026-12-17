@@ -2686,3 +2686,10 @@ python scripts/render.py riemann01
 - `python scripts/render.py quantum14 --preview` 대표 화면 모음
 - `python scripts/render.py quantum14` → `exports/quantum14.mp4`, `exports/quantum14.srt`
 - `python quantum_series/episodes/ep14_interference/verify.py` 전체 디코딩 및 타이밍 검사
+
+- [양자 순간이동](quantum_series/episodes/ep15_teleportation/brief.md) · `python scripts/render.py quantum15` (검토용 `--preview`) · exports/양자순간이동.mp3 결합 → exports/양자순간이동.mp4
+
+### 블로흐 공 쇼츠 ① · 확률을 계산했더니 120.7%가 나왔다
+
+[제작 폴더](quantum_series/episodes/bloch01_disk/)의 scene.py는 롱폼과 같은 Manim Camera·Cairo 방식으로 렌더한다. captions.srt와 timing.json은 제공된 29문장의 시각을 보존한다.
+Windows 맑은 고딕, FFmpeg NVENC 환경에서 `python scripts/render.py bloch01`로 음성 포함 `exports/bloch01.mp4`를 생성한다. `--preview`는 360×640이다. 음원 기본 경로는 `~/Downloads/블로흐_구_쇼츠.mp3`이며 BLOCH_AUDIO로 지정할 수 있다.
