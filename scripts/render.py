@@ -388,6 +388,8 @@ EPISODES["flip01"] = ("episodes/flip01_orientation/build.py", "Orientation")
 EPISODES["inverse01"] = ("episodes/inverse01_probability/build.py", "ProbabilityInverse")
 EPISODES["vote01"] = ("episodes/vote01_arrow/build.py", "VoteArrow")
 EPISODES["bhinfo01"] = ("episodes/bhinfo01_paradox/build.py", "BlackHoleInfo")
+EPISODES["density01"] = ("quantum_series/episodes/density01_probability/scene.py", "Camera")
+EPISODES["spin01"] = ("quantum_series/episodes/spin01_measurement/scene.py", "Camera")
 EPISODES["bloch01"] = ("quantum_series/episodes/bloch01_disk/scene.py", "Camera")
 
 def main():
@@ -456,7 +458,7 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
-    if a.episode == "bloch01":
+    if a.episode in ("bloch01", "spin01", "density01"):
         command = [sys.executable, str(ROOT / EPISODES[a.episode][0])]
         if a.preview: command.append("--preview")
         subprocess.run(command, cwd=ROOT, check=True)

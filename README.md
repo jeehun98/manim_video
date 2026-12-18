@@ -2693,3 +2693,11 @@ python scripts/render.py riemann01
 
 [제작 폴더](quantum_series/episodes/bloch01_disk/)의 scene.py는 롱폼과 같은 Manim Camera·Cairo 방식으로 렌더한다. captions.srt와 timing.json은 제공된 29문장의 시각을 보존한다.
 Windows 맑은 고딕, FFmpeg NVENC 환경에서 `python scripts/render.py bloch01`로 음성 포함 `exports/bloch01.mp4`를 생성한다. `--preview`는 360×640이다. 음원 기본 경로는 `~/Downloads/블로흐_구_쇼츠.mp3`이며 BLOCH_AUDIO로 지정할 수 있다.
+
+### 양자역학의 기본 원리｜스핀과 측정 확률
+
+[spin01 제작 폴더](quantum_series/episodes/spin01_measurement/)의 scene.py와 captions.srt, exports/양자_기본_스핀.mp3를 사용한다. Windows 맑은 고딕, Manim Camera, FFmpeg NVENC 환경에서 `python scripts/render.py spin01`로 음성 포함 `exports/spin01.mp4`를 만든다. 저해상도 확인은 `--preview`를 붙인다.
+
+### 확률에서 사라진 부호와 밀도행렬
+
+[density01 제작 폴더](quantum_series/episodes/density01_probability/)의 scene.py, captions.srt와 exports/확률.mp3를 사용한다. 맑은 고딕, Manim Camera, FFmpeg NVENC 환경에서 `python scripts/render.py density01`로 음성 포함 `exports/density01.mp4`를 생성한다. 저해상도는 `--preview`를 붙인다.
