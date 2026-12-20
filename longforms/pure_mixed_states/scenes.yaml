@@ -1,0 +1,112 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": 0,
+      "title": "두 장치의 Z축 통계 비교",
+      "duration_seconds": 34.05
+    },
+    {
+      "id": 1,
+      "title": "동전과 중첩의 준비 과정",
+      "duration_seconds": 29.45
+    },
+    {
+      "id": 2,
+      "title": "측정축 회전과 확률의 변화",
+      "duration_seconds": 37.4
+    },
+    {
+      "id": 3,
+      "title": "정사영에서 내적으로",
+      "duration_seconds": 26.55
+    },
+    {
+      "id": 4,
+      "title": "괄호 이동과 외적의 네 성분",
+      "duration_seconds": 38.401
+    },
+    {
+      "id": 5,
+      "title": "두 경로에서 밀도행렬 가중평균으로",
+      "duration_seconds": 39.05
+    },
+    {
+      "id": 6,
+      "title": "대각 성분과 교차항 비교",
+      "duration_seconds": 25.15
+    },
+    {
+      "id": 7,
+      "title": "네 항을 합산한 X축 확률",
+      "duration_seconds": 32.3
+    },
+    {
+      "id": 8,
+      "title": "자기 정사영과 반례",
+      "duration_seconds": 39.95
+    },
+    {
+      "id": 9,
+      "title": "상태벡터와 기저 의존성",
+      "duration_seconds": 37.0
+    },
+    {
+      "id": 10,
+      "title": "행렬 제곱과 멱등성",
+      "duration_seconds": 27.5
+    },
+    {
+      "id": 11,
+      "title": "대각합과 순도",
+      "duration_seconds": 31.251
+    },
+    {
+      "id": 12,
+      "title": "준비 확률에 따른 포물선",
+      "duration_seconds": 33.55
+    },
+    {
+      "id": 13,
+      "title": "측정 평균을 세 좌표로",
+      "duration_seconds": 39.0
+    },
+    {
+      "id": 14,
+      "title": "세 좌표에서 행렬 복원",
+      "duration_seconds": 29.8
+    },
+    {
+      "id": 15,
+      "title": "순도와 거리의 제곱",
+      "duration_seconds": 38.3
+    },
+    {
+      "id": 16,
+      "title": "벡터 길이와 동심구",
+      "duration_seconds": 51.35
+    },
+    {
+      "id": 17,
+      "title": "지름에서 포물선으로",
+      "duration_seconds": 43.55
+    },
+    {
+      "id": 18,
+      "title": "교차항의 상쇄와 볼록결합",
+      "duration_seconds": 39.901
+    },
+    {
+      "id": 19,
+      "title": "고정점을 지나는 현의 회전",
+      "duration_seconds": 48.6
+    },
+    {
+      "id": 20,
+      "title": "두 장치의 투영과 실제 길이",
+      "duration_seconds": 61.3
+    }
+  ]
+}
