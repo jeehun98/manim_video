@@ -1,3 +1,5 @@
+- [중력렌즈의 수학｜반전기하학에서 특이점까지](gravitational_lensing/README.md) · 192개 발화, 23개 씬, 15분 36초. 점질량 렌즈 사상과 실제 은하 사진을 이용한 시뮬레이션. 1080p30 음성 결합본.
+
 - [고전 확률론은 왜 양자역학이 될 수 없을까?](continuous_swap/README.md) · 97문장, 20개 씬, 560초. [수학 롱폼 공통 연출 기준](MANIM_LONGFORM.md)
 
 - [Grokking 0–9장 음성 통합 롱폼](grokking/full_00_09/README.md): 인공지능공식_0–3 음원 결합, 전체 영상·통합 자막·유튜브 구간 설명.

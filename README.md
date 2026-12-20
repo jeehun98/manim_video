@@ -1,3 +1,10 @@
+- [복소함수 하나로 비행기의 날개를 설계할 수 있을까?](episodes/complex_flow02/brief.md) · 주코프스키 변환, 25문장, 179초, 1080×1920. `python scripts/render.py complexflow02 --preview`로 주요 화면을 확인하고 `python scripts/render.py complexflow02`로 음성 포함 렌더. 원본 `exports/제목_없음.mp3`와 같은 이름의 SRT에서 자료를 다시 만들 때는 `python episodes/complex_flow02/prepare.py`를 실행한다.
+
+- [과학자들은 수학 문제를 거꾸로 푼다](episodes/inverse02_observation/brief.md) · 역문제, 38개 발화, 177.651초, 1080×1920. `python scripts/render.py inverse02 --preview`로 대표 화면 확인, `python scripts/render.py inverse02`로 렌더 및 음성 결합.
+- [행렬식이 0에 가까워지면 은하가 밝아진다](episodes/lens01_flux/brief.md) · 35개 발화, 170.901초, 1080×1920. `python scripts/render.py lens01 --preview`로 대표 화면을 확인하고 `python scripts/render.py lens01`로 렌더 및 음성 결합.
+
+- [공간을 무한히 확대하면 행렬이 나타난다](episodes/jacobian01_local_linearization/brief.md) · 41개 발화, 157.201초, 9:16. `python scripts/render.py jacobian01 --preview`로 주요 장면을 확인하고 `python scripts/render.py jacobian01`로 음성을 결합한다.
+
 - [두 책과 블랙홀 정보 역설](episodes/bhinfo01_paradox/brief.md) · 29문장, 176초, 무음 쇼츠. `py -3.12 scripts/render.py bhinfo01 --preview`로 대표 프레임을 검수하고 `py -3.12 scripts/render.py bhinfo01`로 렌더한다.
 
 - [세 표가 만드는 순환](episodes/vote01_arrow/brief.md) · 26문장, 171초, 무음 쇼츠. `py -3.12 scripts/render.py vote01 --preview`로 대표 프레임을 검수하고 `py -3.12 scripts/render.py vote01`로 렌더한다.
