@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 - [원자를 줄이면 우리 몸도 작아질까?](episodes/antman01_hydrogen/brief.md) · 수소 원자와 파동 묶음, 33문장, 179초, 1080×1920. `py episodes/antman01_hydrogen/prepare.py`로 원본 MP3와 SRT를 반영하고 `py scripts/render.py antman01 --preview`로 대표 화면 확인, `py scripts/render.py antman01`로 음성 포함 렌더.
+=======
+- [얼룩말 문양의 수학｜튜링 패턴](episodes/turing01_patterns/brief.md) · 34문장, 180초, 1080×1920. 원본 exports/튜링_패턴.mp3와 SRT 사용. `python scripts/render.py turing01 --preview`로 대표 화면 확인, `python scripts/render.py turing01`로 NVENC 렌더, `python episodes/turing01_patterns/verify.py`로 검증.
+>>>>>>> e85e0767a107f9147a078335249ca755153a28cd
 
 - [복소함수 하나로 비행기의 날개를 설계할 수 있을까?](episodes/complex_flow02/brief.md) · 주코프스키 변환, 25문장, 179초, 1080×1920. `python scripts/render.py complexflow02 --preview`로 주요 화면을 확인하고 `python scripts/render.py complexflow02`로 음성 포함 렌더. 원본 `exports/제목_없음.mp3`와 같은 이름의 SRT에서 자료를 다시 만들 때는 `python episodes/complex_flow02/prepare.py`를 실행한다.
 
