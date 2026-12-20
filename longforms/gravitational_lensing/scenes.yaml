@@ -1,0 +1,217 @@
+{
+  "id": "gravitational_lensing",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "slug": "sky",
+      "title": "두 상과 고리",
+      "start": 0.0,
+      "end": 59.7,
+      "duration_seconds": 59.7,
+      "frames": 1791
+    },
+    {
+      "id": 2,
+      "slug": "inverse",
+      "title": "켤레와 역수",
+      "start": 59.7,
+      "end": 109.551,
+      "duration_seconds": 49.851,
+      "frames": 1496
+    },
+    {
+      "id": 3,
+      "slug": "line",
+      "title": "직선의 반전",
+      "start": 109.551,
+      "end": 170.451,
+      "duration_seconds": 60.9,
+      "frames": 1827
+    },
+    {
+      "id": 4,
+      "slug": "grid",
+      "title": "격자의 반전",
+      "start": 170.451,
+      "end": 193.801,
+      "duration_seconds": 23.35,
+      "frames": 700
+    },
+    {
+      "id": 5,
+      "slug": "subtract",
+      "title": "두 위치의 차",
+      "start": 193.801,
+      "end": 222.351,
+      "duration_seconds": 28.55,
+      "frames": 857
+    },
+    {
+      "id": 6,
+      "slug": "radial",
+      "title": "방향이 바뀌는 경계",
+      "start": 222.351,
+      "end": 260.551,
+      "duration_seconds": 38.2,
+      "frames": 1146
+    },
+    {
+      "id": 7,
+      "slug": "pair",
+      "title": "하나의 값과 두 입력",
+      "start": 260.551,
+      "end": 294.251,
+      "duration_seconds": 33.7,
+      "frames": 1011
+    },
+    {
+      "id": 8,
+      "slug": "symmetry",
+      "title": "반전과 반 바퀴 회전",
+      "start": 294.251,
+      "end": 340.602,
+      "duration_seconds": 46.351,
+      "frames": 1390
+    },
+    {
+      "id": 9,
+      "slug": "roots",
+      "title": "두 개의 해",
+      "start": 340.602,
+      "end": 391.502,
+      "duration_seconds": 50.9,
+      "frames": 1527
+    },
+    {
+      "id": 10,
+      "slug": "circle",
+      "title": "원점에서 사라지는 방향의 제약",
+      "start": 391.502,
+      "end": 424.652,
+      "duration_seconds": 33.15,
+      "frames": 995
+    },
+    {
+      "id": 11,
+      "slug": "preimage",
+      "title": "원점의 역상",
+      "start": 424.652,
+      "end": 486.452,
+      "duration_seconds": 61.8,
+      "frames": 1854
+    },
+    {
+      "id": 12,
+      "slug": "zoom",
+      "title": "국소 선형화",
+      "start": 486.452,
+      "end": 524.702,
+      "duration_seconds": 38.25,
+      "frames": 1147
+    },
+    {
+      "id": 13,
+      "slug": "rates",
+      "title": "두 방향의 변화율",
+      "start": 524.702,
+      "end": 569.853,
+      "duration_seconds": 45.151,
+      "frames": 1355
+    },
+    {
+      "id": 14,
+      "slug": "matrix",
+      "title": "야코비 행렬",
+      "start": 569.853,
+      "end": 610.403,
+      "duration_seconds": 40.55,
+      "frames": 1216
+    },
+    {
+      "id": 15,
+      "slug": "kernel",
+      "title": "복원할 수 없는 정보",
+      "start": 610.403,
+      "end": 640.253,
+      "duration_seconds": 29.85,
+      "frames": 896
+    },
+    {
+      "id": 16,
+      "slug": "flip",
+      "title": "방향 반전",
+      "start": 640.253,
+      "end": 681.903,
+      "duration_seconds": 41.65,
+      "frames": 1249
+    },
+    {
+      "id": 17,
+      "slug": "critical",
+      "title": "임계곡선과 카우스틱",
+      "start": 681.903,
+      "end": 703.553,
+      "duration_seconds": 21.65,
+      "frames": 650
+    },
+    {
+      "id": 18,
+      "slug": "area",
+      "title": "확대율의 역수 관계",
+      "start": 703.553,
+      "end": 756.504,
+      "duration_seconds": 52.951,
+      "frames": 1588
+    },
+    {
+      "id": 19,
+      "slug": "finite",
+      "title": "유한한 크기의 광원",
+      "start": 756.504,
+      "end": 774.454,
+      "duration_seconds": 17.95,
+      "frames": 539
+    },
+    {
+      "id": 20,
+      "slug": "compose",
+      "title": "밝기 함수의 합성",
+      "start": 774.454,
+      "end": 805.254,
+      "duration_seconds": 30.8,
+      "frames": 924
+    },
+    {
+      "id": 21,
+      "slug": "disk",
+      "title": "원반과 고리",
+      "start": 805.254,
+      "end": 863.604,
+      "duration_seconds": 58.35,
+      "frames": 1750
+    },
+    {
+      "id": 22,
+      "slug": "galaxy",
+      "title": "은하의 밝기 분포",
+      "start": 863.604,
+      "end": 887.104,
+      "duration_seconds": 23.5,
+      "frames": 705
+    },
+    {
+      "id": 23,
+      "slug": "end",
+      "title": "같은 원을 찾는 세 조건",
+      "start": 887.104,
+      "end": 936.004,
+      "duration_seconds": 48.9,
+      "frames": 1467
+    }
+  ]
+}

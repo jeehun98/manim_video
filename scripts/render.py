@@ -277,6 +277,7 @@ EPISODES["science14"] = ("episodes/science14_attosecond_pulses/scene.py", "Attos
 EPISODES["science15"] = ("episodes/science15_hopfield_memory/scene.py", "HopfieldMemoryDiscovery")
 EPISODES["diffusion01"] = ("episodes/diffusion01_noise/scene.py", "DiffusionNoiseShort")
 EPISODES["complexflow01"] = ("episodes/complex_flow01/scene.py", "ComplexFlowShort")
+EPISODES["complexflow02"] = ("episodes/complex_flow02/scene.py", "JoukowskiShort")
 EPISODES["science16"] = ("episodes/science16_chiral_amplification/scene.py", "ChiralAmplificationDiscovery")
 EPISODES["science17"] = ("episodes/science17_why_chiral_nobel/scene.py", "WhyChiralNobel")
 EPISODES["science18"] = ("episodes/science18_optogenetics/scene.py", "OptogeneticsDiscovery")
@@ -391,6 +392,9 @@ EPISODES["bhinfo01"] = ("episodes/bhinfo01_paradox/build.py", "BlackHoleInfo")
 EPISODES["density01"] = ("quantum_series/episodes/density01_probability/scene.py", "Camera")
 EPISODES["spin01"] = ("quantum_series/episodes/spin01_measurement/scene.py", "Camera")
 EPISODES["bloch01"] = ("quantum_series/episodes/bloch01_disk/scene.py", "Camera")
+EPISODES["jacobian01"] = ("episodes/jacobian01_local_linearization/scene.py", "JacobianShort")
+EPISODES["inverse02"] = ("episodes/inverse02_observation/scene.py", "InverseShort")
+EPISODES["lens01"] = ("episodes/lens01_flux/scene.py", "LensFluxShort")
 
 def main():
     p = argparse.ArgumentParser()
@@ -458,7 +462,7 @@ def main():
     p.add_argument("episode", choices=[*EPISODES, *projects, *quantum_projects, "science22", "qcs01", "qcs02", "qcs03", "idea01", "symmetry01", "idea02", "expression01", "aiwork01", "sgd01", "euler01", "eulerh01", "gausspi01", "godel01", "basis01", "qtier01", "lagrange01", "legendre01", "complex01", "samemath01", "samemath02", "samemath03", "cone01"])
     p.add_argument("--preview", action="store_true")
     a = p.parse_args()
-    if a.episode in ("bloch01", "spin01", "density01"):
+    if a.episode in ("bloch01", "spin01", "density01", "jacobian01", "lens01", "inverse02"):
         command = [sys.executable, str(ROOT / EPISODES[a.episode][0])]
         if a.preview: command.append("--preview")
         subprocess.run(command, cwd=ROOT, check=True)
@@ -1011,7 +1015,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
-    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01"):
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02"):
         subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
         return
     if a.episode == "unity01":
