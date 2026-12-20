@@ -1,3 +1,5 @@
+- [원자를 줄이면 우리 몸도 작아질까?](episodes/antman01_hydrogen/brief.md) · 수소 원자와 파동 묶음, 33문장, 179초, 1080×1920. `py episodes/antman01_hydrogen/prepare.py`로 원본 MP3와 SRT를 반영하고 `py scripts/render.py antman01 --preview`로 대표 화면 확인, `py scripts/render.py antman01`로 음성 포함 렌더.
+
 - [복소함수 하나로 비행기의 날개를 설계할 수 있을까?](episodes/complex_flow02/brief.md) · 주코프스키 변환, 25문장, 179초, 1080×1920. `python scripts/render.py complexflow02 --preview`로 주요 화면을 확인하고 `python scripts/render.py complexflow02`로 음성 포함 렌더. 원본 `exports/제목_없음.mp3`와 같은 이름의 SRT에서 자료를 다시 만들 때는 `python episodes/complex_flow02/prepare.py`를 실행한다.
 
 - [과학자들은 수학 문제를 거꾸로 푼다](episodes/inverse02_observation/brief.md) · 역문제, 38개 발화, 177.651초, 1080×1920. `python scripts/render.py inverse02 --preview`로 대표 화면 확인, `python scripts/render.py inverse02`로 렌더 및 음성 결합.
