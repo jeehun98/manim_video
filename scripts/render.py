@@ -280,8 +280,16 @@ EPISODES["complexflow01"] = ("episodes/complex_flow01/scene.py", "ComplexFlowSho
 EPISODES["complexflow02"] = ("episodes/complex_flow02/scene.py", "JoukowskiShort")
 EPISODES["antman01"] = ("episodes/antman01_hydrogen/scene.py", "HydrogenShort")
 EPISODES["turing01"] = ("episodes/turing01_patterns/scene.py", "TuringShort")
+<<<<<<< HEAD
 EPISODES["koopman01"] = ("episodes/koopman01_lift/scene.py", "KoopmanShort")
 EPISODES["bloom01"] = ("episodes/bloom01_filter/scene.py", "BloomShort")
+=======
+<<<<<<< HEAD
+EPISODES["blackhole01"] = ("episodes/blackhole01_radius/scene.py", "RadiusShort")
+=======
+>>>>>>> e85e0767a107f9147a078335249ca755153a28cd
+>>>>>>> 6ea0fcf3aec960d39d28623cea00749415914df3
+>>>>>>> 01b9569417beb703fca341b5d72dff3754517016
 EPISODES["science16"] = ("episodes/science16_chiral_amplification/scene.py", "ChiralAmplificationDiscovery")
 EPISODES["science17"] = ("episodes/science17_why_chiral_nobel/scene.py", "WhyChiralNobel")
 EPISODES["science18"] = ("episodes/science18_optogenetics/scene.py", "OptogeneticsDiscovery")
@@ -1019,7 +1027,19 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
+<<<<<<< HEAD
     if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "antman01", "turing01", "bloom01", "koopman01"):
+=======
+<<<<<<< HEAD
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "turing01", "blackhole01"):
+=======
+<<<<<<< HEAD
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "antman01"):
+=======
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "turing01"):
+>>>>>>> e85e0767a107f9147a078335249ca755153a28cd
+>>>>>>> 6ea0fcf3aec960d39d28623cea00749415914df3
+>>>>>>> 01b9569417beb703fca341b5d72dff3754517016
         subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
         return
     if a.episode == "unity01":
