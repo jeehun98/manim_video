@@ -279,6 +279,7 @@ EPISODES["diffusion01"] = ("episodes/diffusion01_noise/scene.py", "DiffusionNois
 EPISODES["complexflow01"] = ("episodes/complex_flow01/scene.py", "ComplexFlowShort")
 EPISODES["complexflow02"] = ("episodes/complex_flow02/scene.py", "JoukowskiShort")
 EPISODES["turing01"] = ("episodes/turing01_patterns/scene.py", "TuringShort")
+EPISODES["blackhole01"] = ("episodes/blackhole01_radius/scene.py", "RadiusShort")
 EPISODES["science16"] = ("episodes/science16_chiral_amplification/scene.py", "ChiralAmplificationDiscovery")
 EPISODES["science17"] = ("episodes/science17_why_chiral_nobel/scene.py", "WhyChiralNobel")
 EPISODES["science18"] = ("episodes/science18_optogenetics/scene.py", "OptogeneticsDiscovery")
@@ -1016,7 +1017,7 @@ def main():
         subprocess.run(command, cwd=ROOT, check=True)
         return
     source, scene = EPISODES[a.episode]
-    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "turing01"):
+    if a.episode in ("tensor01r", "tensor02", "tensor03", "tau01", "quantum14", "quantum15", "flip01", "inverse01", "vote01", "bhinfo01", "complexflow02", "turing01", "blackhole01"):
         subprocess.run([sys.executable, source] + (["--preview"] if a.preview else []),cwd=ROOT,check=True)
         return
     if a.episode == "unity01":
